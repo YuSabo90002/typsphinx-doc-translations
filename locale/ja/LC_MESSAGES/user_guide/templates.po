@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: typsphinx 0.4.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-03 13:52+0000\n"
+"POT-Creation-Date: 2026-12-12 21:50+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: ja\n"
@@ -17,7 +17,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: ../../source/user_guide/templates.rst:2
 msgid "Templates"
@@ -89,66 +89,66 @@ msgstr ""
 
 #: ../../source/user_guide/templates.rst:53
 msgid ""
-"A ``typst_package`` configuration **requires** "
+"A ``typst_template_package`` configuration **requires** "
 "``typst_template_function`` in its dictionary form with a ``params`` key:"
 " the ``params`` dict becomes the complete set of named arguments passed "
 "to the package function (the same exclusivity rule `Custom Parameters`_ "
 "below documents). Naming only the function -- the plain string form, or a"
-" dict with no ``params`` key -- is **deprecated**: typsphinx cannot "
-"introspect a third-party Typst Universe function's signature, so handing "
-"it the default parameter set a custom template would receive is misuse, "
-"not a defect typsphinx works around in code. A reader who ignores this "
-"rule reaches a real Typst compile failure the first time the build "
-"supplies an argument the package function never declared -- for example "
-"``unexpected argument: toctree_maxdepth`` once the master document has a "
-"toctree, or ``unexpected argument: papersize`` once ``typst_elements`` "
-"sets one."
+" dict with no ``params`` key -- is **deprecated** and will be removed in "
+"typsphinx 2.0.0: typsphinx cannot introspect a third-party Typst Universe"
+" function's signature, so handing it the default parameter set a custom "
+"template would receive is misuse, not a defect typsphinx works around in "
+"code. A reader who ignores this rule reaches a real Typst compile failure"
+" the first time the build supplies an argument the package function never"
+" declared -- for example ``unexpected argument: toctree_maxdepth`` once "
+"the master document has a toctree, or ``unexpected argument: papersize`` "
+"once ``typst_elements`` sets one."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:66
+#: ../../source/user_guide/templates.rst:67
 msgid "Advantages:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:68
+#: ../../source/user_guide/templates.rst:69
 msgid "No custom files needed"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:69
+#: ../../source/user_guide/templates.rst:70
 msgid "Declarative configuration"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:70
+#: ../../source/user_guide/templates.rst:71
 msgid "Easy to maintain"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:72
+#: ../../source/user_guide/templates.rst:73
 msgid "See :doc:`/examples/advanced` for complete examples."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:75
+#: ../../source/user_guide/templates.rst:76
 msgid "Custom Template Files"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:77
+#: ../../source/user_guide/templates.rst:78
 msgid "For full control, create a custom template file."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:80
+#: ../../source/user_guide/templates.rst:81
 msgid "Template Assets"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:82
+#: ../../source/user_guide/templates.rst:83
 msgid ""
 "When using custom templates, you often need additional assets like fonts,"
 " logos, or images. typsphinx automatically copies these assets to the "
 "output directory."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:84
+#: ../../source/user_guide/templates.rst:85
 msgid "**Automatic Bundle Copying**"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:86
+#: ../../source/user_guide/templates.rst:87
 msgid ""
 "Your template's whole bundle directory (the directory containing the "
 "resolved template file) is copied wholesale to the output directory -- no"
@@ -160,29 +160,29 @@ msgid ""
 "just the template file itself:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:94
+#: ../../source/user_guide/templates.rst:95
 msgid "Directory structure:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:106
+#: ../../source/user_guide/templates.rst:107
 msgid "Reference assets in your template using relative paths:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:117
+#: ../../source/user_guide/templates.rst:118
 msgid ""
 "Bundle copying applies to every used registry key with no exceptions -- "
 "including the built-in ``\"typst\"`` key, which is copied by the same "
 "rule as any custom key. A definition using a Typst Universe package "
-"(``typst_package``) instead has no local bundle to copy: the wrapper "
-"imports the package directly and Typst fetches its own assets, so there "
-"is nothing for typsphinx to copy."
+"(``typst_template_package``) instead has no local bundle to copy: the "
+"wrapper imports the package directly and Typst fetches its own assets, so"
+" there is nothing for typsphinx to copy."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:125
+#: ../../source/user_guide/templates.rst:126
 msgid "Package Dependencies (``deps.typ``)"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:127
+#: ../../source/user_guide/templates.rst:128
 msgid ""
 "typsphinx's generated markup calls functions from five Typst Universe "
 "packages. Their imports live in one file per build, "
@@ -190,105 +190,105 @@ msgid ""
 "wrapper starts with the same two lines:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:137
+#: ../../source/user_guide/templates.rst:138
 msgid ""
 "The path ``/_typsphinx/deps.typ`` is root-absolute: it resolves against "
 "the compile root, which is the output directory -- the same rule as the "
 "``/_template/`` bundle imports (see :doc:`output_layout`)."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:141
+#: ../../source/user_guide/templates.rst:142
 msgid ""
 "**The public contract.** The path ``/_typsphinx/deps.typ``, the names it "
 "exports, and ``typsphinx-init`` are a public contract that template "
 "authors may rely on. ``deps.typ`` exports these names:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:149
+#: ../../source/user_guide/templates.rst:150
 msgid "Package"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:150
+#: ../../source/user_guide/templates.rst:151
 msgid "Default version"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:151
+#: ../../source/user_guide/templates.rst:152
 msgid "Exported names typsphinx relies on"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:152
+#: ../../source/user_guide/templates.rst:153
 msgid "codly"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:153
+#: ../../source/user_guide/templates.rst:154
 msgid "2.0.0"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:154
+#: ../../source/user_guide/templates.rst:155
 msgid ""
 "``codly``, imported as a module (``codly.new``, ``codly.set_``, ``codly"
 ".lang-set_``, ...)"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:156
+#: ../../source/user_guide/templates.rst:157
 msgid "codly-languages"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:157
+#: ../../source/user_guide/templates.rst:158
 msgid "0.1.10"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:158
+#: ../../source/user_guide/templates.rst:159
 msgid "``codly-languages``"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:159
+#: ../../source/user_guide/templates.rst:160
 msgid "mitex"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:160
+#: ../../source/user_guide/templates.rst:161
 msgid "0.2.7"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:161
+#: ../../source/user_guide/templates.rst:162
 msgid "``mi``, ``mitex``"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:162
+#: ../../source/user_guide/templates.rst:163
 msgid "gentle-clues"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:163
+#: ../../source/user_guide/templates.rst:164
 msgid "1.3.1"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:164
+#: ../../source/user_guide/templates.rst:165
 msgid ""
 "``abstract``, ``danger``, ``error``, ``info``, ``memo``, ``notify``, "
 "``task``, ``tip``, ``warning``"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:166
+#: ../../source/user_guide/templates.rst:167
 msgid "diagraph"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:167
+#: ../../source/user_guide/templates.rst:168
 msgid "0.3.7"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:168
+#: ../../source/user_guide/templates.rst:169
 msgid "``render``"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:169
+#: ../../source/user_guide/templates.rst:170
 msgid "(defined by ``deps.typ`` itself)"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:171
+#: ../../source/user_guide/templates.rst:172
 msgid "``typsphinx-init``"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:173
+#: ../../source/user_guide/templates.rst:174
 msgid ""
 "``typsphinx-init`` is a show function that registers ``codly-languages`` "
 "as codly's language table for the content it wraps, through ``show: codly"
@@ -304,7 +304,7 @@ msgid ""
 " already does."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:186
+#: ../../source/user_guide/templates.rst:187
 msgid ""
 "**Migrating from codly 1.3.** Earlier releases imported codly 1.3.0 with "
 "``*`` and exported ``codly-init`` and the state-style ``codly`` "
@@ -312,32 +312,32 @@ msgid ""
 "as follows:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:191
+#: ../../source/user_guide/templates.rst:192
 msgid "Remove ``#show: codly-init.with()`` -- codly 2.0 needs no initialisation."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:193
+#: ../../source/user_guide/templates.rst:194
 msgid ""
 "Replace a state-style ``codly`` configuration call with a scoped show "
 "rule, ``#show: codly.set_(...)``, or pass the fields to one block, "
 "``#codly.new(raw(...), ...)``."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:196
+#: ../../source/user_guide/templates.rst:197
 msgid ""
 "A ``typst_dependencies`` file must import codly as a module, ``#import "
 "\"@preview/codly:2.0.0\" as codly``, because the generated markup calls "
 "``codly.new``."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:200
+#: ../../source/user_guide/templates.rst:201
 msgid ""
 "**Take package names from deps.typ, do not pin versions.** A template "
 "that needs one of these functions imports it from the shared file instead"
 " of pinning its own ``@preview/`` version:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:209
+#: ../../source/user_guide/templates.rst:210
 msgid ""
 "A template that pins its own version loads a second copy of the package "
 "next to the one the generated markup uses: Typst has no version "
@@ -345,7 +345,7 @@ msgid ""
 "mixes two versions."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:214
+#: ../../source/user_guide/templates.rst:215
 msgid ""
 "**Drift warning.** typsphinx scans every ``.typ`` file of each used "
 "template bundle after copying it. When a file pins one of the five "
@@ -353,7 +353,7 @@ msgid ""
 "build prints one warning per file and package, and still succeeds:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:223
+#: ../../source/user_guide/templates.rst:224
 msgid ""
 "The warning is a best-effort aid, not a guarantee. It reads literal "
 "``@preview/<package>:<version>`` text with comments removed, so it cannot"
@@ -361,7 +361,7 @@ msgid ""
 "file outside the bundle."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:228
+#: ../../source/user_guide/templates.rst:229
 msgid ""
 "**Replacing deps.typ.** The ``typst_dependencies`` configuration value "
 "(see :doc:`configuration`) replaces the generated file with your own, "
@@ -373,31 +373,31 @@ msgid ""
 "above."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:238
+#: ../../source/user_guide/templates.rst:239
 msgid "Basic Structure"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:240
+#: ../../source/user_guide/templates.rst:241
 msgid "Create a file ``_typst/custom.typ``:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:279
+#: ../../source/user_guide/templates.rst:280
 msgid "Configuration"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:281
+#: ../../source/user_guide/templates.rst:282
 msgid "Reference your custom template in ``conf.py``:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:288
+#: ../../source/user_guide/templates.rst:289
 msgid "Template Parameters"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:291
+#: ../../source/user_guide/templates.rst:292
 msgid "Standard Parameters"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:293
+#: ../../source/user_guide/templates.rst:294
 msgid ""
 "When ``typst_template_function[\"params\"]`` is **not** declared (see "
 "`Custom Parameters`_ below for what changes once it is), your template "
@@ -405,7 +405,7 @@ msgid ""
 "``body``, each under its own emission condition:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:298
+#: ../../source/user_guide/templates.rst:299
 msgid ""
 "``title`` -- the document title (from ``typst_documents``, or Sphinx's "
 "``project``). Arrives unconditionally on every non-package route -- the "
@@ -413,7 +413,7 @@ msgid ""
 "``<srcdir>/_typst/base.typ`` shadow alike."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:301
+#: ../../source/user_guide/templates.rst:302
 msgid ""
 "``authors`` -- always a Typst **array**, never a bare string. A string "
 "source (Sphinx's ``author``, or the entry's own author element) is split "
@@ -422,21 +422,21 @@ msgid ""
 "unconditionally, on the same routes as ``title``."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:305
+#: ../../source/user_guide/templates.rst:306
 msgid ""
 "``date`` -- the document date (Sphinx's ``release``). Arrives "
 "unconditionally, on the same routes as ``title``."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:307
+#: ../../source/user_guide/templates.rst:308
 msgid "``papersize`` -- only when ``papersize`` is set in ``typst_elements``."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:308
+#: ../../source/user_guide/templates.rst:309
 msgid "``fontsize`` -- only when ``fontsize`` is set in ``typst_elements``."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:309
+#: ../../source/user_guide/templates.rst:310
 msgid ""
 "``lang`` -- on every non-package route, auto-derived from Sphinx's own "
 "``language`` setting; an explicit ``typst_elements[\"lang\"]`` value "
@@ -444,14 +444,14 @@ msgid ""
 "derivation rule (Document Language section)."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:313
+#: ../../source/user_guide/templates.rst:314
 msgid ""
 "``toctree_maxdepth``, ``toctree_numbered``, ``toctree_caption`` -- only "
 "when the master document's own toctree is present. A master with no "
 "toctree receives none of these three."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:317
+#: ../../source/user_guide/templates.rst:318
 msgid ""
 "A master document with **no toctree and no** ``typst_elements`` therefore"
 " receives only the unconditional subset: ``title``, ``authors``, "
@@ -465,7 +465,7 @@ msgid ""
 "always receive."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:328
+#: ../../source/user_guide/templates.rst:329
 msgid ""
 "Adding a template parameter is a **breaking change** for a correctly-"
 "written custom template. Typst rejects a named argument a function never "
@@ -475,28 +475,28 @@ msgid ""
 "routine one."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:334
+#: ../../source/user_guide/templates.rst:335
 msgid ""
-"On the ``typst_package`` route with no ``params`` declared, the picture "
-"is different again: ``title``/``authors``/``date`` are **not** back-"
-"filled -- a third-party Typst Universe function's own signature decides "
-"what it accepts -- and ``lang`` is withheld for the same reason. See "
-"`Configuration-Based Templates`_ above."
+"On the ``typst_template_package`` route with no ``params`` declared, the "
+"picture is different again: ``title``/``authors``/``date`` are **not** "
+"back-filled -- a third-party Typst Universe function's own signature "
+"decides what it accepts -- and ``lang`` is withheld for the same reason. "
+"See `Configuration-Based Templates`_ above."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:340
+#: ../../source/user_guide/templates.rst:341
 msgid "Custom Parameters"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:342
+#: ../../source/user_guide/templates.rst:343
 msgid "Add custom parameters using ``typst_template_function``:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:355
+#: ../../source/user_guide/templates.rst:356
 msgid "Access in template:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:373
+#: ../../source/user_guide/templates.rst:374
 msgid ""
 "Once ``params`` is declared -- even naming a single key -- it is the "
 "**complete** parameter set: none of ``title``/``authors``/``date``, "
@@ -509,39 +509,39 @@ msgid ""
 " full exclusivity rule."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:382
+#: ../../source/user_guide/templates.rst:383
 msgid "Wrapping External Packages"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:384
+#: ../../source/user_guide/templates.rst:385
 msgid "You can wrap Typst Universe packages in custom templates:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:418
+#: ../../source/user_guide/templates.rst:419
 msgid "This approach gives you:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:420
+#: ../../source/user_guide/templates.rst:421
 msgid "Parameter transformation"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:421
+#: ../../source/user_guide/templates.rst:422
 msgid "Custom preprocessing"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:422
+#: ../../source/user_guide/templates.rst:423
 msgid "Multiple package integration"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:425
+#: ../../source/user_guide/templates.rst:426
 msgid "Examples"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:428
+#: ../../source/user_guide/templates.rst:429
 msgid "Minimal Template"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:430
+#: ../../source/user_guide/templates.rst:431
 msgid ""
 "This template declares only ``title`` -- one parameter short of the "
 "unconditional subset -- so it needs a ``params`` dict naming exactly that"
@@ -550,68 +550,68 @@ msgid ""
 "as undeclared arguments and abort the compile."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:459
+#: ../../source/user_guide/templates.rst:460
 msgid "Academic Paper Template"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:461
+#: ../../source/user_guide/templates.rst:462
 msgid ""
 "This template declares four parameters -- ``title``, ``authors``, "
 "``abstract`` and ``keywords`` -- none of which is the auto-derived "
 "default set on its own, so it needs a ``params`` dict naming all four."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:525
+#: ../../source/user_guide/templates.rst:526
 msgid "Best Practices"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:527
+#: ../../source/user_guide/templates.rst:528
 msgid ""
 "**Start simple**: Use the default template or configuration-based "
 "approach first"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:528
+#: ../../source/user_guide/templates.rst:529
 msgid "**Reuse packages**: Leverage Typst Universe packages when possible"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:529
+#: ../../source/user_guide/templates.rst:530
 msgid "**Test incrementally**: Build frequently to catch errors early"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:530
+#: ../../source/user_guide/templates.rst:531
 msgid "**Document parameters**: Comment your template parameters clearly"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:531
+#: ../../source/user_guide/templates.rst:532
 msgid "**Keep it maintainable**: Don't over-complicate templates"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:534
+#: ../../source/user_guide/templates.rst:535
 msgid "Debugging Templates"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:536
+#: ../../source/user_guide/templates.rst:537
 msgid "If you encounter errors:"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:538
+#: ../../source/user_guide/templates.rst:539
 msgid "**Check syntax**: Typst errors are reported in build output"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:539
+#: ../../source/user_guide/templates.rst:540
 msgid "**Test standalone**: Compile your template with test data"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:540
+#: ../../source/user_guide/templates.rst:541
 msgid "**Use typst builder**: Generate ``.typ`` files to inspect output"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:541
+#: ../../source/user_guide/templates.rst:542
 msgid "**Simplify**: Remove customizations until it works"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:552
+#: ../../source/user_guide/templates.rst:553
 msgid ""
 "The docname-named content file (``index.typ`` in this example) holds the "
 "body only and carries no template application at all, so a template "
@@ -619,27 +619,27 @@ msgid ""
 "the full wrapper/content contract."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:558
+#: ../../source/user_guide/templates.rst:559
 msgid "See Also"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:560
+#: ../../source/user_guide/templates.rst:561
 msgid ":doc:`output_layout` - The wrapper/content output contract"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:561
+#: ../../source/user_guide/templates.rst:562
 msgid ":doc:`configuration` - Template configuration options"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:562
+#: ../../source/user_guide/templates.rst:563
 msgid ":doc:`/examples/advanced` - Advanced template examples"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:563
+#: ../../source/user_guide/templates.rst:564
 msgid "`Typst Documentation <https://typst.app/docs>`_ - Official Typst docs"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:564
+#: ../../source/user_guide/templates.rst:565
 msgid "`Typst Universe <https://typst.app/universe>`_ - Template packages"
 msgstr ""
 
@@ -705,5 +705,59 @@ msgstr ""
 #~ "package route -- the bundled default,"
 #~ " an explicit ``typst_template``, and a "
 #~ "``<srcdir>/base.typ`` shadow alike."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "A ``typst_package`` configuration **requires** "
+#~ "``typst_template_function`` in its dictionary "
+#~ "form with a ``params`` key: the "
+#~ "``params`` dict becomes the complete set"
+#~ " of named arguments passed to the "
+#~ "package function (the same exclusivity "
+#~ "rule `Custom Parameters`_ below documents)."
+#~ " Naming only the function -- the "
+#~ "plain string form, or a dict with"
+#~ " no ``params`` key -- is "
+#~ "**deprecated**: typsphinx cannot introspect a"
+#~ " third-party Typst Universe function's "
+#~ "signature, so handing it the default "
+#~ "parameter set a custom template would"
+#~ " receive is misuse, not a defect "
+#~ "typsphinx works around in code. A "
+#~ "reader who ignores this rule reaches "
+#~ "a real Typst compile failure the "
+#~ "first time the build supplies an "
+#~ "argument the package function never "
+#~ "declared -- for example ``unexpected "
+#~ "argument: toctree_maxdepth`` once the master"
+#~ " document has a toctree, or "
+#~ "``unexpected argument: papersize`` once "
+#~ "``typst_elements`` sets one."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Bundle copying applies to every used "
+#~ "registry key with no exceptions -- "
+#~ "including the built-in ``\"typst\"`` "
+#~ "key, which is copied by the same"
+#~ " rule as any custom key. A "
+#~ "definition using a Typst Universe "
+#~ "package (``typst_package``) instead has no "
+#~ "local bundle to copy: the wrapper "
+#~ "imports the package directly and Typst"
+#~ " fetches its own assets, so there "
+#~ "is nothing for typsphinx to copy."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "On the ``typst_package`` route with no"
+#~ " ``params`` declared, the picture is "
+#~ "different again: ``title``/``authors``/``date`` are"
+#~ " **not** back-filled -- a third-"
+#~ "party Typst Universe function's own "
+#~ "signature decides what it accepts -- "
+#~ "and ``lang`` is withheld for the "
+#~ "same reason. See `Configuration-Based "
+#~ "Templates`_ above."
 #~ msgstr ""
 
