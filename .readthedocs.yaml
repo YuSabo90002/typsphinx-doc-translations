@@ -28,6 +28,10 @@ build:
   # explicitly out of this phase's scope.
   apt_packages:
     - fonts-noto-cjk
+    # Same as the parent's manifest: `sphinx.ext.graphviz` shells out to the
+    # system `dot` binary for HTML. Without it the build still succeeds, but
+    # the diagrams page shows the DOT source as text instead of a picture.
+    - graphviz
   jobs:
     # Runs after the environment is created but before `python.install`, per
     # RTD's build lifecycle: post_checkout -> pre_create_environment ->
