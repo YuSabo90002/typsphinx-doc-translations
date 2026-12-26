@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: typsphinx 0.4.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-24 13:30+0000\n"
+"POT-Creation-Date: 2026-12-26 12:40+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: ja\n"
@@ -146,7 +146,7 @@ msgstr ""
 #: typsphinx.builder.TypstBuilder.write_doc:13
 #: typsphinx.builder.TypstPDFBuilder.finish:23
 #: typsphinx.pdf.check_typst_available:8
-#: typsphinx.translator.TypstTranslator.add_text:6
+#: typsphinx.translator.TypstTranslator.add_text:10
 #: typsphinx.translator.TypstTranslator.depart_Text:6
 #: typsphinx.translator.TypstTranslator.depart_abbreviation:19
 #: typsphinx.translator.TypstTranslator.depart_admonition:3
@@ -167,10 +167,10 @@ msgstr ""
 #: typsphinx.translator.TypstTranslator.depart_definition:8
 #: typsphinx.translator.TypstTranslator.depart_definition_list:8
 #: typsphinx.translator.TypstTranslator.depart_definition_list_item:6
-#: typsphinx.translator.TypstTranslator.depart_desc:82
+#: typsphinx.translator.TypstTranslator.depart_desc:68
 #: typsphinx.translator.TypstTranslator.depart_desc_addname:3
 #: typsphinx.translator.TypstTranslator.depart_desc_annotation:5
-#: typsphinx.translator.TypstTranslator.depart_desc_content:47
+#: typsphinx.translator.TypstTranslator.depart_desc_content:35
 #: typsphinx.translator.TypstTranslator.depart_desc_inline:3
 #: typsphinx.translator.TypstTranslator.depart_desc_name:9
 #: typsphinx.translator.TypstTranslator.depart_desc_optional:30
@@ -195,7 +195,7 @@ msgstr ""
 #: typsphinx.translator.TypstTranslator.depart_error:3
 #: typsphinx.translator.TypstTranslator.depart_field:19
 #: typsphinx.translator.TypstTranslator.depart_field_body:37
-#: typsphinx.translator.TypstTranslator.depart_field_list:11
+#: typsphinx.translator.TypstTranslator.depart_field_list:6
 #: typsphinx.translator.TypstTranslator.depart_field_name:3
 #: typsphinx.translator.TypstTranslator.depart_figure:6
 #: typsphinx.translator.TypstTranslator.depart_glossary:3
@@ -242,7 +242,7 @@ msgstr ""
 #: typsphinx.translator.TypstTranslator.depart_tgroup:6
 #: typsphinx.translator.TypstTranslator.depart_thead:6
 #: typsphinx.translator.TypstTranslator.depart_tip:3
-#: typsphinx.translator.TypstTranslator.depart_title:17
+#: typsphinx.translator.TypstTranslator.depart_title:16
 #: typsphinx.translator.TypstTranslator.depart_title_reference:3
 #: typsphinx.translator.TypstTranslator.depart_toctree:6
 #: typsphinx.translator.TypstTranslator.depart_todo_node:3
@@ -276,7 +276,7 @@ msgstr ""
 #: typsphinx.translator.TypstTranslator.visit_desc:16
 #: typsphinx.translator.TypstTranslator.visit_desc_addname:8
 #: typsphinx.translator.TypstTranslator.visit_desc_annotation:13
-#: typsphinx.translator.TypstTranslator.visit_desc_content:36
+#: typsphinx.translator.TypstTranslator.visit_desc_content:34
 #: typsphinx.translator.TypstTranslator.visit_desc_inline:10
 #: typsphinx.translator.TypstTranslator.visit_desc_name:14
 #: typsphinx.translator.TypstTranslator.visit_desc_optional:11
@@ -301,11 +301,11 @@ msgstr ""
 #: typsphinx.translator.TypstTranslator.visit_error:3
 #: typsphinx.translator.TypstTranslator.visit_field:3
 #: typsphinx.translator.TypstTranslator.visit_field_body:36
-#: typsphinx.translator.TypstTranslator.visit_field_list:22
+#: typsphinx.translator.TypstTranslator.visit_field_list:19
 #: typsphinx.translator.TypstTranslator.visit_field_name:5
 #: typsphinx.translator.TypstTranslator.visit_figure:20
 #: typsphinx.translator.TypstTranslator.visit_footnote:14
-#: typsphinx.translator.TypstTranslator.visit_footnote_reference:39
+#: typsphinx.translator.TypstTranslator.visit_footnote_reference:42
 #: typsphinx.translator.TypstTranslator.visit_glossary:13
 #: typsphinx.translator.TypstTranslator.visit_graphviz:37
 #: typsphinx.translator.TypstTranslator.visit_hint:6
@@ -335,7 +335,7 @@ msgstr ""
 #: typsphinx.translator.TypstTranslator.visit_paragraph:40
 #: typsphinx.translator.TypstTranslator.visit_pending_xref:17
 #: typsphinx.translator.TypstTranslator.visit_productionlist:15
-#: typsphinx.translator.TypstTranslator.visit_raw:10
+#: typsphinx.translator.TypstTranslator.visit_raw:14
 #: typsphinx.translator.TypstTranslator.visit_reference:8
 #: typsphinx.translator.TypstTranslator.visit_row:6
 #: typsphinx.translator.TypstTranslator.visit_rubric:37
@@ -349,13 +349,13 @@ msgstr ""
 #: typsphinx.translator.TypstTranslator.visit_superscript:9
 #: typsphinx.translator.TypstTranslator.visit_table:6
 #: typsphinx.translator.TypstTranslator.visit_tabular_col_spec:8
-#: typsphinx.translator.TypstTranslator.visit_target:6
+#: typsphinx.translator.TypstTranslator.visit_target:9
 #: typsphinx.translator.TypstTranslator.visit_tbody:6
 #: typsphinx.translator.TypstTranslator.visit_term:8
 #: typsphinx.translator.TypstTranslator.visit_tgroup:6
 #: typsphinx.translator.TypstTranslator.visit_thead:6
 #: typsphinx.translator.TypstTranslator.visit_tip:3
-#: typsphinx.translator.TypstTranslator.visit_title:22
+#: typsphinx.translator.TypstTranslator.visit_title:19
 #: typsphinx.translator.TypstTranslator.visit_title_reference:5
 #: typsphinx.translator.TypstTranslator.visit_toctree:52
 #: typsphinx.translator.TypstTranslator.visit_todo_node:23
@@ -1215,10 +1215,17 @@ msgid "The translated Typst markup"
 msgstr ""
 
 #: of typsphinx.translator.TypstTranslator.add_text:1
-msgid "Add text to the output body or table cell content."
+msgid "Add text to the output body."
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.add_text:4
+#: of typsphinx.translator.TypstTranslator.add_text:3
+msgid ""
+"``self.body`` is the only destination: whatever has to be placed later (a"
+" table cell, a caption, a title, a definition, a footnote) is captured by"
+" swapping it."
+msgstr ""
+
+#: of typsphinx.translator.TypstTranslator.add_text:8
 msgid "The text to add"
 msgstr ""
 
@@ -1294,14 +1301,12 @@ msgid ""
 "contents::` topic (D-05) additionally records the insertion point for its"
 " box-less bold label. A `.. table::`/csv-table/list-table CAPTION "
 "(TBL-01, Phase 25) is ALSO a title -- docutils stores it as a `title` "
-"child of nodes.table -- and is buffered here too, self-contained and "
-"checked FIRST (before the admonition/topic/section paths), since it must "
-"reuse `self.table_cell_content` as its buffer rather than a `self.body` "
-"swap (see the docstring on the branch below)."
+"child of nodes.table -- and is buffered here too, for `depart_table` to "
+"place."
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.depart_title:15
-#: typsphinx.translator.TypstTranslator.visit_title:20
+#: of typsphinx.translator.TypstTranslator.depart_title:14
+#: typsphinx.translator.TypstTranslator.visit_title:17
 msgid "The title node"
 msgstr ""
 
@@ -1319,9 +1324,9 @@ msgid ""
 "content as the pending title and restore the main output stream. A `.. "
 "contents::` topic (D-05) inserts its buffered title as a bold label ahead"
 " of its already-streamed bullet_list instead of consuming it as a box "
-"title argument. A table caption (TBL-01, Phase 25) captures the buffered "
-"`table_cell_content` into `self.table_caption` for `depart_table` to "
-"consume, instead of emitting a heading() close."
+"title argument. A table caption (TBL-01, Phase 25) goes into "
+"`self.table_caption` for `depart_table` to consume, instead of emitting a"
+" heading() close."
 msgstr ""
 
 #: of typsphinx.translator.TypstTranslator.visit_subtitle:1
@@ -1519,13 +1524,20 @@ msgstr ""
 msgid "Pass through content if format is 'typst', otherwise skip."
 msgstr ""
 
+#: of typsphinx.translator.TypstTranslator.visit_raw:5
+msgid ""
+"The content is Typst code of the author. As an operand of an inline "
+"concat context it is put in a code block, so that it stays one expression"
+" whatever it holds; the newline ends a trailing comment."
+msgstr ""
+
 #: of typsphinx.translator.TypstTranslator.depart_raw:4
-#: typsphinx.translator.TypstTranslator.visit_raw:6
+#: typsphinx.translator.TypstTranslator.visit_raw:10
 msgid "The raw node"
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.visit_raw:8
-msgid "When format is not 'typst'"
+#: of typsphinx.translator.TypstTranslator.visit_raw:12
+msgid "Always; the content is written here or not at all"
 msgstr ""
 
 #: of typsphinx.translator.TypstTranslator.depart_raw:1
@@ -2294,14 +2306,16 @@ msgid ""
 "the buffer-swap idiom (never node.astext() -- mirrors depart_caption "
 "above), skipping the footnote node's leading `label` child (D-06), and "
 "emits the bracket-wrapped, label-attached definition form "
-"`[#footnote({body}) <fn-id>]`. The bracket-wrap is required because "
-"Typst's `<label>` attachment postfix is markup-mode syntax and is a parse"
-" error as a bare statement inside this translator's unified `#{ ... }` "
-"code-mode wrapper (mirrors visit_figure's `[#figure(...) <label>]`; "
-"14-RESEARCH.md Verified Mechanism 1)."
+"`[#footnote({body})<fn-id>]`. There is no space before the label, because"
+" Typst would print it after the mark. In content that Typst can repeat, "
+"only the reuse form below is written and the definition is collected. The"
+" bracket-wrap is required because Typst's `<label>` attachment postfix is"
+" markup-mode syntax and is a parse error as a bare statement inside this "
+"translator's unified `#{ ... }` code-mode wrapper (mirrors visit_figure's"
+" `[#figure(...) <label>]`; 14-RESEARCH.md Verified Mechanism 1)."
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:14
+#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:17
 msgid ""
 "Every REPEAT reference to an already-emitted id emits the bare reuse form"
 " `footnote(<fn-id>)` -- no bracket-wrap, since `<label>` used as a plain "
@@ -2311,7 +2325,7 @@ msgid ""
 "number/symbol is ever forced."
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:21
+#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:24
 msgid ""
 "A dangling refid (not present in the D-01 index) logs a logger.warning "
 "naming the refid and skips emitting anything -- emitting a footnote"
@@ -2322,20 +2336,20 @@ msgid ""
 " are untouched (D-07)."
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:29
+#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:32
 msgid ""
 "The footnote_reference node's own child (docutils' rendered marker "
 "number, e.g. \"1\"/\"2\") is never rendered -- Typst supplies its own "
 "marker via footnote()'s auto-numbering."
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:33
+#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:36
 msgid ""
 "No depart_footnote_reference is defined: SkipNode guarantees it never "
 "fires."
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:37
+#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:40
 msgid "The footnote_reference node"
 msgstr ""
 
@@ -2699,8 +2713,14 @@ msgstr ""
 msgid "Visit a target node (label definition)."
 msgstr ""
 
+#: of typsphinx.translator.TypstTranslator.visit_target:3
+msgid ""
+"Emits the anchor. An inline target has text of its own, which follows it:"
+" the children are visited as siblings of the anchor."
+msgstr ""
+
 #: of typsphinx.translator.TypstTranslator.depart_target:4
-#: typsphinx.translator.TypstTranslator.visit_target:4
+#: typsphinx.translator.TypstTranslator.visit_target:7
 msgid "The target node"
 msgstr ""
 
@@ -3540,27 +3560,11 @@ msgstr ""
 
 #: of typsphinx.translator.TypstTranslator.depart_desc:62
 msgid ""
-"Inside a table cell, add_text routes into table_cell_content rather than "
-"self.body (see add_text), so len(self.body) would not advance between two"
-" departures there and the marker-based suppression would fire wrongly. "
-"The `not self.in_table` guard retains the pre-phase unconditional "
-"behaviour inside tables."
-msgstr ""
-
-#: of typsphinx.translator.TypstTranslator.depart_desc:68
-msgid ""
-"Buffer-swap hazard (D-10, 38-EMISSION-CONTRACT.md section 6.4, closing "
-"the folded todo .planning/todos/pending/2026-08-01-desc-break-marker-"
-"stale-across-body-buffer-swaps.md): self.body is reassigned at multiple "
-"sites beyond the table-cell one above -- visit_term/visit_definition (via"
-" _saved_body_stack), the admonition-title save/restore, and the figure-"
-"caption save/restore. A marker recorded as a bare position integer could "
-"compare against a DIFFERENT list after such a swap, spuriously "
-"suppressing a needed break or spuriously letting a duplicate through. "
-"self._desc_break_marker is therefore a (id(self.body), len(self.body)) "
-"pair, not a bare int -- comparing both halves closes the hazard without "
-"adding a sixth per-site guard, since the existing table-cell guard "
-"already demonstrates that per-site guards do not generalise."
+"Buffer-swap hazard (D-10, 38-EMISSION-CONTRACT.md section 6.4): self.body"
+" is reassigned wherever output is captured (a table cell, a definition, a"
+" title, a caption). A bare position could match a position in a DIFFERENT"
+" list after such a swap, so the marker holds the list as well, see "
+"_desc_break_marker_matches."
 msgstr ""
 
 #: of typsphinx.translator.TypstTranslator.visit_desc_signature:1
@@ -3694,16 +3698,14 @@ msgid ""
 "SHARED_INDENT_STEP, {`` -- the exact block-quote analog "
 "(visit_block_quote, above) applied to a run of code-mode body statements,"
 " reusing that pattern's own reasoning for why the body must be a ``{ ... "
-"}`` content block (bug #15). Routed through self.add_text (D-12), never "
-"self.body.append: add_text routes into table_cell_content when "
-"self.in_table, and the 38-01 fixture proved a direct append breaks a desc"
-" inside a table cell. Nesting composes with NO depth counter (D-01) -- "
-"each pad closes structurally when its own node's depart_desc_content "
-"runs, so IND-05 (depth cannot leak to a following sibling) is asserted by"
-" that closure, not implemented by resetting anything."
+"}`` content block (bug #15). Routed through self.add_text (D-12). Nesting"
+" composes with NO depth counter (D-01) -- each pad closes structurally "
+"when its own node's depart_desc_content runs, so IND-05 (depth cannot "
+"leak to a following sibling) is asserted by that closure, not implemented"
+" by resetting anything."
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.visit_desc_content:17
+#: of typsphinx.translator.TypstTranslator.visit_desc_content:15
 msgid ""
 "Separator bookkeeping (D-12, decided by the fixture, section 2.6): "
 "desc_content structurally always follows a desc_signature departure, "
@@ -3764,22 +3766,7 @@ msgid ""
 msgstr ""
 
 #: of typsphinx.translator.TypstTranslator.depart_desc_content:33
-msgid ""
-"The `not self.in_table` guard mirrors depart_desc's own: inside a table "
-"cell, add_text routes into table_cell_content rather than self.body, so "
-"len(self.body) does not advance there and comparing against it would be "
-"meaningless (and is never read, since depart_desc's own check is guarded "
-"the same way)."
-msgstr ""
-
-#: of typsphinx.translator.TypstTranslator.depart_desc_content:39
-msgid ""
-"The marker is a (id(self.body), len(self.body)) pair, not a bare position"
-" integer (D-10, 38-EMISSION-CONTRACT.md section 6.4) -- self.body is "
-"reassigned at several sites (visit_term/ visit_definition, the "
-"admonition-title and figure-caption save/restores) and a bare integer "
-"could otherwise be compared against a different buffer after a swap. See "
-"depart_desc's own docstring for the buffer-swap hazard this closes."
+msgid "The marker names the buffer as well as the position, see depart_desc."
 msgstr ""
 
 #: of typsphinx.translator.TypstTranslator.visit_desc_inline:1
@@ -4038,13 +4025,10 @@ msgid ""
 "shared constant desc_content's body wrapper uses, so under that wrapper's"
 " composition (no depth counter, D-01) a field list nested inside a "
 "description body simply lands one further step in. Emitted AFTER the "
-"existing bug #4 leading-separator guard below, which is unchanged, and "
-"routed through self.add_text (D-12), never self.body.append -- a field "
-"list inside a table cell misroutes without it (38-EMISSION-CONTRACT.md "
-"section 3.1)."
+"existing bug #4 leading-separator guard below."
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.visit_field_list:13
+#: of typsphinx.translator.TypstTranslator.visit_field_list:10
 msgid ""
 "Separator bookkeeping (D-12, decided by the fixture): this handler keeps "
 "the SAME leading-guard shape as visit_desc_content's own decision "
@@ -4063,12 +4047,7 @@ msgstr ""
 #: of typsphinx.translator.TypstTranslator.depart_field_list:3
 msgid ""
 "Closes the indent step opened in visit_field_list: ``})\\n`` (38"
-"-EMISSION-CONTRACT.md section 3), replacing the pre-phase bare "
-"``self.body.append(\"\\n\")``. Routed through self.add_text (D-12) -- the"
-" pre-phase direct append bypassed table-cell routing entirely, so a field"
-" list inside a table cell misroutes today regardless of the wrapper "
-"(section 3.1); this conversion fixes that byte-identically outside a "
-"table."
+"-EMISSION-CONTRACT.md section 3)."
 msgstr ""
 
 #: of typsphinx.translator.TypstTranslator.visit_field:1
@@ -5827,5 +5806,192 @@ msgstr ""
 #~ msgstr ""
 
 #~ msgid "``typst_package`` when the package route applies, otherwise ``None``"
+#~ msgstr ""
+
+#~ msgid "Add text to the output body or table cell content."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Exception: Inside an admonition or a "
+#~ "topic (D-02), the title is not a"
+#~ " section heading -- buffer its "
+#~ "rendered inline content (via the "
+#~ "standard inline visitors) so it can "
+#~ "be attached as a code-block title"
+#~ " argument at depart time instead of"
+#~ " emitted here (see _depart_admonition). A"
+#~ " `.. contents::` topic (D-05) additionally"
+#~ " records the insertion point for its"
+#~ " box-less bold label. A `.. "
+#~ "table::`/csv-table/list-table CAPTION (TBL-01,"
+#~ " Phase 25) is ALSO a title --"
+#~ " docutils stores it as a `title` "
+#~ "child of nodes.table -- and is "
+#~ "buffered here too, self-contained and"
+#~ " checked FIRST (before the "
+#~ "admonition/topic/section paths), since it must"
+#~ " reuse `self.table_cell_content` as its "
+#~ "buffer rather than a `self.body` swap"
+#~ " (see the docstring on the branch "
+#~ "below)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Exception: Inside an admonition or "
+#~ "topic, capture the buffered inline "
+#~ "content as the pending title and "
+#~ "restore the main output stream. A "
+#~ "`.. contents::` topic (D-05) inserts its"
+#~ " buffered title as a bold label "
+#~ "ahead of its already-streamed "
+#~ "bullet_list instead of consuming it as"
+#~ " a box title argument. A table "
+#~ "caption (TBL-01, Phase 25) captures the"
+#~ " buffered `table_cell_content` into "
+#~ "`self.table_caption` for `depart_table` to "
+#~ "consume, instead of emitting a heading()"
+#~ " close."
+#~ msgstr ""
+
+#~ msgid "When format is not 'typst'"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The FIRST reference to a given id"
+#~ " renders the footnote body lazily via"
+#~ " the buffer-swap idiom (never "
+#~ "node.astext() -- mirrors depart_caption "
+#~ "above), skipping the footnote node's "
+#~ "leading `label` child (D-06), and emits"
+#~ " the bracket-wrapped, label-attached "
+#~ "definition form `[#footnote({body}) <fn-id>]`."
+#~ " The bracket-wrap is required because"
+#~ " Typst's `<label>` attachment postfix is"
+#~ " markup-mode syntax and is a "
+#~ "parse error as a bare statement "
+#~ "inside this translator's unified `#{ ..."
+#~ " }` code-mode wrapper (mirrors "
+#~ "visit_figure's `[#figure(...) <label>]`; "
+#~ "14-RESEARCH.md Verified Mechanism 1)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Inside a table cell, add_text routes "
+#~ "into table_cell_content rather than self.body"
+#~ " (see add_text), so len(self.body) would"
+#~ " not advance between two departures "
+#~ "there and the marker-based suppression"
+#~ " would fire wrongly. The `not "
+#~ "self.in_table` guard retains the pre-"
+#~ "phase unconditional behaviour inside tables."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Buffer-swap hazard (D-10, 38-EMISSION-"
+#~ "CONTRACT.md section 6.4, closing the "
+#~ "folded todo .planning/todos/pending/2026-08-01-desc-"
+#~ "break-marker-stale-across-body-buffer-"
+#~ "swaps.md): self.body is reassigned at "
+#~ "multiple sites beyond the table-cell "
+#~ "one above -- visit_term/visit_definition (via"
+#~ " _saved_body_stack), the admonition-title "
+#~ "save/restore, and the figure-caption "
+#~ "save/restore. A marker recorded as a "
+#~ "bare position integer could compare "
+#~ "against a DIFFERENT list after such "
+#~ "a swap, spuriously suppressing a needed"
+#~ " break or spuriously letting a "
+#~ "duplicate through. self._desc_break_marker is "
+#~ "therefore a (id(self.body), len(self.body)) "
+#~ "pair, not a bare int -- comparing"
+#~ " both halves closes the hazard "
+#~ "without adding a sixth per-site "
+#~ "guard, since the existing table-cell "
+#~ "guard already demonstrates that per-site"
+#~ " guards do not generalise."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Opens the shared indent step around "
+#~ "the description body (IND-01/02/03/05, D-01,"
+#~ " 38-EMISSION-CONTRACT.md section 2): "
+#~ "``pad(left: SHARED_INDENT_STEP, {`` -- the "
+#~ "exact block-quote analog (visit_block_quote,"
+#~ " above) applied to a run of "
+#~ "code-mode body statements, reusing that "
+#~ "pattern's own reasoning for why the "
+#~ "body must be a ``{ ... }`` "
+#~ "content block (bug #15). Routed through"
+#~ " self.add_text (D-12), never self.body.append:"
+#~ " add_text routes into table_cell_content "
+#~ "when self.in_table, and the 38-01 "
+#~ "fixture proved a direct append breaks"
+#~ " a desc inside a table cell. "
+#~ "Nesting composes with NO depth counter"
+#~ " (D-01) -- each pad closes "
+#~ "structurally when its own node's "
+#~ "depart_desc_content runs, so IND-05 (depth "
+#~ "cannot leak to a following sibling) "
+#~ "is asserted by that closure, not "
+#~ "implemented by resetting anything."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The `not self.in_table` guard mirrors "
+#~ "depart_desc's own: inside a table cell,"
+#~ " add_text routes into table_cell_content "
+#~ "rather than self.body, so len(self.body) "
+#~ "does not advance there and comparing "
+#~ "against it would be meaningless (and "
+#~ "is never read, since depart_desc's own"
+#~ " check is guarded the same way)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The marker is a (id(self.body), "
+#~ "len(self.body)) pair, not a bare "
+#~ "position integer (D-10, 38-EMISSION-"
+#~ "CONTRACT.md section 6.4) -- self.body is"
+#~ " reassigned at several sites (visit_term/"
+#~ " visit_definition, the admonition-title and"
+#~ " figure-caption save/restores) and a "
+#~ "bare integer could otherwise be compared"
+#~ " against a different buffer after a"
+#~ " swap. See depart_desc's own docstring "
+#~ "for the buffer-swap hazard this "
+#~ "closes."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Opens the field list's own indent "
+#~ "step (FLD-01, D-03, 38-EMISSION-CONTRACT.md"
+#~ " section 3): ``pad(left: SHARED_INDENT_STEP, "
+#~ "{`` -- the SAME shared constant "
+#~ "desc_content's body wrapper uses, so "
+#~ "under that wrapper's composition (no "
+#~ "depth counter, D-01) a field list "
+#~ "nested inside a description body simply"
+#~ " lands one further step in. Emitted"
+#~ " AFTER the existing bug #4 "
+#~ "leading-separator guard below, which is "
+#~ "unchanged, and routed through self.add_text"
+#~ " (D-12), never self.body.append -- a "
+#~ "field list inside a table cell "
+#~ "misroutes without it (38-EMISSION-CONTRACT.md"
+#~ " section 3.1)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Closes the indent step opened in "
+#~ "visit_field_list: ``})\\n`` (38-EMISSION-CONTRACT.md"
+#~ " section 3), replacing the pre-phase"
+#~ " bare ``self.body.append(\"\\n\")``. Routed "
+#~ "through self.add_text (D-12) -- the "
+#~ "pre-phase direct append bypassed table-"
+#~ "cell routing entirely, so a field "
+#~ "list inside a table cell misroutes "
+#~ "today regardless of the wrapper (section"
+#~ " 3.1); this conversion fixes that "
+#~ "byte-identically outside a table."
 #~ msgstr ""
 
