@@ -11,184 +11,202 @@ msgstr ""
 "POT-Creation-Date: 2026-12-12 21:50+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language: ja\n"
 "Language-Team: ja <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/user_guide/templates.rst:2
 msgid "Templates"
-msgstr ""
+msgstr "テンプレート"
 
 #: ../../source/user_guide/templates.rst:4
 msgid ""
 "Customize the appearance and structure of your Typst output using "
 "templates."
-msgstr ""
+msgstr "テンプレートを使って、Typst出力の見た目と構成をカスタマイズします。"
 
 #: ../../source/user_guide/templates.rst:7
 msgid "Template System Overview"
-msgstr ""
+msgstr "テンプレートの仕組み"
 
 #: ../../source/user_guide/templates.rst:9
 msgid ""
 "typsphinx uses Typst templates to control document layout and styling. "
 "There are three ways to customize templates:"
 msgstr ""
+"typsphinxは、文書のレイアウトとスタイルをTypstのテンプレートで制御します。テンプレートをカスタマイズする方法は3つあります："
 
 #: ../../source/user_guide/templates.rst:12
 msgid "**Default template**: Built-in template (no configuration needed)"
-msgstr ""
+msgstr "**既定のテンプレート**: 組み込みのテンプレート（設定は不要）"
 
 #: ../../source/user_guide/templates.rst:13
 msgid "**Configuration-based**: Use ``typst_template_function`` dict format"
-msgstr ""
+msgstr "**設定によるカスタマイズ**: 辞書形式の ``typst_template_function`` を使用"
 
 #: ../../source/user_guide/templates.rst:14
 msgid "**Custom template file**: Provide your own ``.typ`` template"
-msgstr ""
+msgstr "**カスタムテンプレートファイル**: 自作の ``.typ`` テンプレートを使用"
 
 #: ../../source/user_guide/templates.rst:17
 msgid "Default Template"
-msgstr ""
+msgstr "既定のテンプレート"
 
 #: ../../source/user_guide/templates.rst:19
 msgid "The default template provides a clean, professional layout:"
-msgstr ""
+msgstr "既定のテンプレートは、すっきりとした本格的なレイアウトを提供します："
 
 #: ../../source/user_guide/templates.rst:28
 msgid "Features:"
-msgstr ""
+msgstr "特徴："
 
 #: ../../source/user_guide/templates.rst:30
 msgid "Title page with project name and author"
-msgstr ""
+msgstr "プロジェクト名と著者を記載したタイトルページ"
 
 #: ../../source/user_guide/templates.rst:31
 msgid "Table of contents"
-msgstr ""
+msgstr "目次"
 
 #: ../../source/user_guide/templates.rst:32
 msgid "Section numbering"
-msgstr ""
+msgstr "セクション番号"
 
 #: ../../source/user_guide/templates.rst:33
 msgid "Professional styling"
-msgstr ""
+msgstr "本格的なスタイル"
 
 #: ../../source/user_guide/templates.rst:36
 msgid "Configuration-Based Templates"
-msgstr ""
+msgstr "設定によるテンプレート"
 
 #: ../../source/user_guide/templates.rst:38
 msgid "Use Typst Universe packages with configuration:"
-msgstr ""
+msgstr "Typst Universeのパッケージを設定だけで利用できます："
 
 #: ../../source/user_guide/templates.rst:53
 msgid ""
 "A ``typst_template_package`` configuration **requires** "
-"``typst_template_function`` in its dictionary form with a ``params`` key:"
-" the ``params`` dict becomes the complete set of named arguments passed "
-"to the package function (the same exclusivity rule `Custom Parameters`_ "
-"below documents). Naming only the function -- the plain string form, or a"
-" dict with no ``params`` key -- is **deprecated** and will be removed in "
-"typsphinx 2.0.0: typsphinx cannot introspect a third-party Typst Universe"
-" function's signature, so handing it the default parameter set a custom "
+"``typst_template_function`` in its dictionary form with a ``params`` key: "
+"the ``params`` dict becomes the complete set of named arguments passed to "
+"the package function (the same exclusivity rule `Custom Parameters`_ below"
+" documents). Naming only the function -- the plain string form, or a dict "
+"with no ``params`` key -- is **deprecated** and will be removed in "
+"typsphinx 2.0.0: typsphinx cannot introspect a third-party Typst Universe "
+"function's signature, so handing it the default parameter set a custom "
 "template would receive is misuse, not a defect typsphinx works around in "
-"code. A reader who ignores this rule reaches a real Typst compile failure"
-" the first time the build supplies an argument the package function never"
-" declared -- for example ``unexpected argument: toctree_maxdepth`` once "
-"the master document has a toctree, or ``unexpected argument: papersize`` "
-"once ``typst_elements`` sets one."
+"code. A reader who ignores this rule reaches a real Typst compile failure "
+"the first time the build supplies an argument the package function never "
+"declared -- for example ``unexpected argument: toctree_maxdepth`` once the"
+" master document has a toctree, or ``unexpected argument: papersize`` once"
+" ``typst_elements`` sets one."
 msgstr ""
+"``typst_template_package`` を設定する場合は、``params`` キーを含む辞書形式の "
+"``typst_template_function`` が **必要です**。``params`` "
+"辞書の内容が、パッケージの関数に渡される名前付き引数のすべてになります（後述の `カスタムパラメーター`_ "
+"で説明している排他の規則と同じです）。関数名だけを指定する書き方、つまり単なる文字列の形式や ``params`` キーのない辞書は **非推奨**"
+" で、typsphinx 2.0.0で削除されます。typsphinxは、サードパーティのTypst "
+"Universeパッケージにある関数のシグネチャを調べられません。そのため、カスタムテンプレート向けの既定のパラメーター一式をその関数に渡すのは誤った使い方であり、typsphinxがコード側で回避すべき不具合ではありません。この規則を守らないと、パッケージの関数が宣言していない引数がビルドで初めて渡された時点で、実際にTypstのコンパイルが失敗します。たとえば、マスター文書にtoctreeがあると"
+" ``unexpected argument: toctree_maxdepth``、``typst_elements`` で用紙サイズを設定すると"
+" ``unexpected argument: papersize`` というエラーになります。 # noqa"
 
 #: ../../source/user_guide/templates.rst:67
 msgid "Advantages:"
-msgstr ""
+msgstr "利点："
 
 #: ../../source/user_guide/templates.rst:69
 msgid "No custom files needed"
-msgstr ""
+msgstr "カスタムファイルが不要"
 
 #: ../../source/user_guide/templates.rst:70
 msgid "Declarative configuration"
-msgstr ""
+msgstr "宣言的な設定"
 
 #: ../../source/user_guide/templates.rst:71
 msgid "Easy to maintain"
-msgstr ""
+msgstr "保守が容易"
 
 #: ../../source/user_guide/templates.rst:73
 msgid "See :doc:`/examples/advanced` for complete examples."
-msgstr ""
+msgstr "完全な例は :doc:`/examples/advanced` を参照してください。"
 
 #: ../../source/user_guide/templates.rst:76
 msgid "Custom Template Files"
-msgstr ""
+msgstr "カスタムテンプレートファイル"
 
 #: ../../source/user_guide/templates.rst:78
 msgid "For full control, create a custom template file."
-msgstr ""
+msgstr "すべてを制御したい場合は、カスタムテンプレートファイルを作成します。"
 
 #: ../../source/user_guide/templates.rst:81
 msgid "Template Assets"
-msgstr ""
+msgstr "テンプレートのアセット"
 
 #: ../../source/user_guide/templates.rst:83
 msgid ""
-"When using custom templates, you often need additional assets like fonts,"
-" logos, or images. typsphinx automatically copies these assets to the "
+"When using custom templates, you often need additional assets like fonts, "
+"logos, or images. typsphinx automatically copies these assets to the "
 "output directory."
 msgstr ""
+"カスタムテンプレートでは、フォント、ロゴ、画像などのアセットが必要になることがよくあります。typsphinxは、これらのアセットを出力ディレクトリに自動的にコピーします。"
 
 #: ../../source/user_guide/templates.rst:85
 msgid "**Automatic Bundle Copying**"
-msgstr ""
+msgstr "**バンドルの自動コピー**"
 
 #: ../../source/user_guide/templates.rst:87
 msgid ""
 "Your template's whole bundle directory (the directory containing the "
-"resolved template file) is copied wholesale to the output directory -- no"
-" configuration needed. Each used registry key's bundle is copied into its"
-" own directory named after that key, so two different keys whose bundles "
+"resolved template file) is copied wholesale to the output directory -- no "
+"configuration needed. Each used registry key's bundle is copied into its "
+"own directory named after that key, so two different keys whose bundles "
 "each contain a file of the same name do not overwrite one another. The "
 "bundle is the template file's own parent directory, whatever that "
-"directory contains -- a template with no other files beside it copies "
-"just the template file itself:"
+"directory contains -- a template with no other files beside it copies just"
+" the template file itself:"
 msgstr ""
+"テンプレートのバンドルディレクトリ（解決されたテンプレートファイルがあるディレクトリ）は、全体がそのまま出力ディレクトリにコピーされます。設定は不要です。使用されたレジストリキーのバンドルは、それぞれキーと同じ名前の専用ディレクトリにコピーされます。そのため、2つのキーのバンドルに同じ名前のファイルがあっても、互いに上書きされることはありません。バンドルとは、中身が何であれ、テンプレートファイルの親ディレクトリそのものです。テンプレートと同じ場所に他のファイルがなければ、テンプレートファイルだけがコピーされます："
 
 #: ../../source/user_guide/templates.rst:95
 msgid "Directory structure:"
-msgstr ""
+msgstr "ディレクトリ構造："
 
 #: ../../source/user_guide/templates.rst:107
 msgid "Reference assets in your template using relative paths:"
-msgstr ""
+msgstr "テンプレートからは、相対パスでアセットを参照します："
 
 #: ../../source/user_guide/templates.rst:118
 msgid ""
 "Bundle copying applies to every used registry key with no exceptions -- "
-"including the built-in ``\"typst\"`` key, which is copied by the same "
-"rule as any custom key. A definition using a Typst Universe package "
+"including the built-in ``\"typst\"`` key, which is copied by the same rule"
+" as any custom key. A definition using a Typst Universe package "
 "(``typst_template_package``) instead has no local bundle to copy: the "
-"wrapper imports the package directly and Typst fetches its own assets, so"
-" there is nothing for typsphinx to copy."
+"wrapper imports the package directly and Typst fetches its own assets, so "
+"there is nothing for typsphinx to copy."
 msgstr ""
+"バンドルのコピーは、使用されたすべてのレジストリキーに例外なく適用されます。組み込みの ``\"typst\"`` "
+"キーも、カスタムのキーと同じ規則でコピーされます。一方、Typst "
+"Universeのパッケージを使う定義（``typst_template_package``）には、コピーするローカルのバンドルがありません。ラッパーがパッケージを直接インポートし、パッケージのアセットはTypstが取得するため、typsphinxがコピーするものはありません。"
 
 #: ../../source/user_guide/templates.rst:126
 msgid "Package Dependencies (``deps.typ``)"
-msgstr ""
+msgstr "パッケージの依存関係（``deps.typ``）"
 
 #: ../../source/user_guide/templates.rst:128
 msgid ""
 "typsphinx's generated markup calls functions from five Typst Universe "
 "packages. Their imports live in one file per build, "
-"``<outdir>/_typsphinx/deps.typ``, and every content file and every "
-"wrapper starts with the same two lines:"
+"``<outdir>/_typsphinx/deps.typ``, and every content file and every wrapper"
+" starts with the same two lines:"
 msgstr ""
+"typsphinxが生成するマークアップは、Typst "
+"Universeの5つのパッケージの関数を呼び出します。これらのインポートは、ビルドごとに1つのファイル "
+"``<outdir>/_typsphinx/deps.typ`` "
+"にまとめられます。すべてのコンテンツファイルとすべてのラッパーは、同じ次の2行で始まります："
 
 #: ../../source/user_guide/templates.rst:138
 msgid ""
@@ -196,6 +214,9 @@ msgid ""
 "the compile root, which is the output directory -- the same rule as the "
 "``/_template/`` bundle imports (see :doc:`output_layout`)."
 msgstr ""
+"パス ``/_typsphinx/deps.typ`` "
+"はルートからの絶対パスです。コンパイルのルート、つまり出力ディレクトリを基準に解決されます。これは ``/_template/`` "
+"のバンドルのインポートと同じ規則です（:doc:`output_layout` を参照）。"
 
 #: ../../source/user_guide/templates.rst:142
 msgid ""
@@ -203,48 +224,53 @@ msgid ""
 "exports, and ``typsphinx-init`` are a public contract that template "
 "authors may rely on. ``deps.typ`` exports these names:"
 msgstr ""
+"**公開された取り決め。** パス ``/_typsphinx/deps.typ``、このファイルがエクスポートする名前、および "
+"``typsphinx-init`` は、テンプレートの作成者が前提にしてよい公開された取り決めです。``deps.typ`` "
+"は次の名前をエクスポートします："
 
 #: ../../source/user_guide/templates.rst:150
 msgid "Package"
-msgstr ""
+msgstr "パッケージ"
 
 #: ../../source/user_guide/templates.rst:151
 msgid "Default version"
-msgstr ""
+msgstr "既定のバージョン"
 
 #: ../../source/user_guide/templates.rst:152
 msgid "Exported names typsphinx relies on"
-msgstr ""
+msgstr "typsphinxが利用するエクスポート名"
 
 #: ../../source/user_guide/templates.rst:153
 msgid "codly"
-msgstr ""
+msgstr "codly"
 
 #: ../../source/user_guide/templates.rst:154
 msgid "2.0.0"
-msgstr ""
+msgstr "2.0.0"
 
 #: ../../source/user_guide/templates.rst:155
 msgid ""
-"``codly``, imported as a module (``codly.new``, ``codly.set_``, ``codly"
-".lang-set_``, ...)"
+"``codly``, imported as a module (``codly.new``, ``codly.set_``, "
+"``codly.lang-set_``, ...)"
 msgstr ""
+"``codly`` （モジュールとしてインポート。``codly.new``、``codly.set_``、``codly.lang-set_`` "
+"など）"
 
 #: ../../source/user_guide/templates.rst:157
 msgid "codly-languages"
-msgstr ""
+msgstr "codly-languages"
 
 #: ../../source/user_guide/templates.rst:158
 msgid "0.1.10"
-msgstr ""
+msgstr "0.1.10"
 
 #: ../../source/user_guide/templates.rst:159
 msgid "``codly-languages``"
-msgstr ""
+msgstr "``codly-languages``"
 
 #: ../../source/user_guide/templates.rst:160
 msgid "mitex"
-msgstr ""
+msgstr "mitex"
 
 #: ../../source/user_guide/templates.rst:161
 msgid "0.2.7"
@@ -252,11 +278,11 @@ msgstr ""
 
 #: ../../source/user_guide/templates.rst:162
 msgid "``mi``, ``mitex``"
-msgstr ""
+msgstr "``mi``, ``mitex``"
 
 #: ../../source/user_guide/templates.rst:163
 msgid "gentle-clues"
-msgstr ""
+msgstr "gentle-clues"
 
 #: ../../source/user_guide/templates.rst:164
 msgid "1.3.1"
@@ -267,10 +293,12 @@ msgid ""
 "``abstract``, ``danger``, ``error``, ``info``, ``memo``, ``notify``, "
 "``task``, ``tip``, ``warning``"
 msgstr ""
+"``abstract``, ``danger``, ``error``, ``info``, ``memo``, ``notify``, "
+"``task``, ``tip``, ``warning``"
 
 #: ../../source/user_guide/templates.rst:167
 msgid "diagraph"
-msgstr ""
+msgstr "diagraph"
 
 #: ../../source/user_guide/templates.rst:168
 msgid "0.3.7"
@@ -278,31 +306,40 @@ msgstr ""
 
 #: ../../source/user_guide/templates.rst:169
 msgid "``render``"
-msgstr ""
+msgstr "``render``"
 
 #: ../../source/user_guide/templates.rst:170
 msgid "(defined by ``deps.typ`` itself)"
-msgstr ""
+msgstr "（``deps.typ`` 自体が定義）"
 
 #: ../../source/user_guide/templates.rst:172
 msgid "``typsphinx-init``"
-msgstr ""
+msgstr "``typsphinx-init``"
 
 #: ../../source/user_guide/templates.rst:174
 msgid ""
 "``typsphinx-init`` is a show function that registers ``codly-languages`` "
-"as codly's language table for the content it wraps, through ``show: codly"
-".lang-set_(languages: codly-languages)``. It sets no other codly field "
-"and installs no rule that turns raw blocks into codly blocks: typsphinx "
-"emits every code block as an explicit ``codly.new(raw(...))`` call, and a"
-" raw block you write yourself (in a template or a ``.. raw:: typst`` "
-"directive) is left to Typst's own rendering -- wrap it in "
+"as codly's language table for the content it wraps, through ``show: "
+"codly.lang-set_(languages: codly-languages)``. It sets no other codly "
+"field and installs no rule that turns raw blocks into codly blocks: "
+"typsphinx emits every code block as an explicit ``codly.new(raw(...))`` "
+"call, and a raw block you write yourself (in a template or a ``.. raw:: "
+"typst`` directive) is left to Typst's own rendering -- wrap it in "
 "``codly.new(...)`` to render it through codly. Imported names and top-"
 "level show rules do not cross ``#include()``, so every content file and "
 "every wrapper imports ``deps.typ`` and applies ``#show: typsphinx-init`` "
-"itself. A template does not need to apply ``typsphinx-init``; the wrapper"
-" already does."
+"itself. A template does not need to apply ``typsphinx-init``; the wrapper "
+"already does."
 msgstr ""
+"``typsphinx-init`` はshow関数です。``show: codly.lang-set_(languages: codly-"
+"languages)`` によって、包んだ内容に対するcodlyの言語テーブルとして ``codly-languages`` "
+"を登録します。codlyの他のフィールドは設定せず、rawブロックをcodlyのブロックに変えるルールも組み込みません。typsphinxは、すべてのコードブロックを明示的な"
+" ``codly.new(raw(...))`` の呼び出しとして出力します。テンプレートや ``.. raw:: typst`` "
+"ディレクティブに自分で書いたrawブロックは、Typst自身の描画に任されます。codlyで描画するには ``codly.new(...)`` "
+"で包んでください。インポートした名前とトップレベルのshowルールは ``#include()`` "
+"を越えて引き継がれません。そのため、すべてのコンテンツファイルとすべてのラッパーが、それぞれ ``deps.typ`` "
+"をインポートし、``#show: typsphinx-init`` を適用します。ラッパーが適用済みなので、テンプレートで ``typsphinx-"
+"init`` を適用する必要はありません。"
 
 #: ../../source/user_guide/templates.rst:187
 msgid ""
@@ -311,10 +348,14 @@ msgid ""
 "configuration function. Both are gone. A template that used them changes "
 "as follows:"
 msgstr ""
+"**codly 1.3からの移行。** 以前のリリースでは、codly 1.3.0を ``*`` でインポートし、``codly-init`` "
+"と、状態（state）を使う方式の設定関数 ``codly`` "
+"をエクスポートしていました。どちらも現在はありません。これらを使っていたテンプレートは、次のように変更します："
 
 #: ../../source/user_guide/templates.rst:192
-msgid "Remove ``#show: codly-init.with()`` -- codly 2.0 needs no initialisation."
-msgstr ""
+msgid ""
+"Remove ``#show: codly-init.with()`` -- codly 2.0 needs no initialisation."
+msgstr "``#show: codly-init.with()`` を削除します。codly 2.0では初期化は不要です。"
 
 #: ../../source/user_guide/templates.rst:194
 msgid ""
@@ -322,6 +363,8 @@ msgid ""
 "rule, ``#show: codly.set_(...)``, or pass the fields to one block, "
 "``#codly.new(raw(...), ...)``."
 msgstr ""
+"状態を使う方式の ``codly`` 設定の呼び出しは、適用範囲を限定したshowルール ``#show: codly.set_(...)`` "
+"に置き換えます。または、``#codly.new(raw(...), ...)`` のように、1つのブロックにフィールドを渡します。"
 
 #: ../../source/user_guide/templates.rst:197
 msgid ""
@@ -329,13 +372,18 @@ msgid ""
 "\"@preview/codly:2.0.0\" as codly``, because the generated markup calls "
 "``codly.new``."
 msgstr ""
+"``typst_dependencies`` のファイルでは、``#import \"@preview/codly:2.0.0\" as "
+"codly`` のように、codlyをモジュールとしてインポートする必要があります。生成されるマークアップが ``codly.new`` "
+"を呼び出すためです。"
 
 #: ../../source/user_guide/templates.rst:201
 msgid ""
-"**Take package names from deps.typ, do not pin versions.** A template "
-"that needs one of these functions imports it from the shared file instead"
-" of pinning its own ``@preview/`` version:"
+"**Take package names from deps.typ, do not pin versions.** A template that"
+" needs one of these functions imports it from the shared file instead of "
+"pinning its own ``@preview/`` version:"
 msgstr ""
+"**パッケージの名前はdeps.typから取り込み、バージョンを固定しないでください。** これらの関数が必要なテンプレートでは、独自に "
+"``@preview/`` のバージョンを固定せず、共有ファイルからインポートします："
 
 #: ../../source/user_guide/templates.rst:210
 msgid ""
@@ -344,22 +392,29 @@ msgid ""
 "resolution, so both load side by side with no error, and the document "
 "mixes two versions."
 msgstr ""
+"テンプレートで独自のバージョンを固定すると、生成されたマークアップが使うパッケージとは別に、同じパッケージがもう1つ読み込まれます。Typstにはバージョン解決の仕組みがないため、エラーが出ないまま両方が並んで読み込まれ、1つの文書に2つのバージョンが混在します。"
 
 #: ../../source/user_guide/templates.rst:215
 msgid ""
 "**Drift warning.** typsphinx scans every ``.typ`` file of each used "
 "template bundle after copying it. When a file pins one of the five "
-"packages at a version different from the effective ``deps.typ``, the "
-"build prints one warning per file and package, and still succeeds:"
+"packages at a version different from the effective ``deps.typ``, the build"
+" prints one warning per file and package, and still succeeds:"
 msgstr ""
+"**ずれの警告（drift）。** typsphinxは、使用された各テンプレートバンドルをコピーした後、その中のすべての ``.typ`` "
+"ファイルを調べます。5つのパッケージのいずれかが、実際に使われる ``deps.typ`` "
+"と異なるバージョンに固定されていると、ファイルとパッケージの組ごとに警告を1件表示します。その場合もビルドは成功します："
 
 #: ../../source/user_guide/templates.rst:224
 msgid ""
 "The warning is a best-effort aid, not a guarantee. It reads literal "
-"``@preview/<package>:<version>`` text with comments removed, so it cannot"
-" see an import string built at run time or an import reached through a "
-"file outside the bundle."
+"``@preview/<package>:<version>`` text with comments removed, so it cannot "
+"see an import string built at run time or an import reached through a file"
+" outside the bundle."
 msgstr ""
+"この警告は可能な範囲で行う補助であり、検出を保証するものではありません。コメントを除いた "
+"``@preview/<package>:<version>`` "
+"という文字どおりの記述を読み取るだけなので、実行時に組み立てられるインポート文字列や、バンドルの外にあるファイルを経由したインポートは検出できません。"
 
 #: ../../source/user_guide/templates.rst:229
 msgid ""
@@ -372,30 +427,34 @@ msgid ""
 "your own risk. A replaced file must still export every name in the table "
 "above."
 msgstr ""
+"**deps.typの置き換え。** 設定値 ``typst_dependencies`` （:doc:`configuration` "
+"を参照）を使うと、生成されるファイルを自作のファイルに置き換えられます。ファイルは内容を変えずにコピーされます。サポートされるのは、上の表にある既定のバージョンだけです。トランスレーターは、この既定のバージョンのAPIに合わせた呼び出しを出力します。そのため、置き換えた"
+" ``deps.typ`` "
+"を使った出力が、コンパイルできることや正しく描画されることは保証されません。置き換えは自己責任で行ってください。置き換えるファイルも、上の表にあるすべての名前をエクスポートする必要があります。"
 
 #: ../../source/user_guide/templates.rst:239
 msgid "Basic Structure"
-msgstr ""
+msgstr "基本構造"
 
 #: ../../source/user_guide/templates.rst:241
 msgid "Create a file ``_typst/custom.typ``:"
-msgstr ""
+msgstr "``_typst/custom.typ`` ファイルを作成します："
 
 #: ../../source/user_guide/templates.rst:280
 msgid "Configuration"
-msgstr ""
+msgstr "設定"
 
 #: ../../source/user_guide/templates.rst:282
 msgid "Reference your custom template in ``conf.py``:"
-msgstr ""
+msgstr "``conf.py`` でカスタムテンプレートを指定します："
 
 #: ../../source/user_guide/templates.rst:289
 msgid "Template Parameters"
-msgstr ""
+msgstr "テンプレートのパラメーター"
 
 #: ../../source/user_guide/templates.rst:292
 msgid "Standard Parameters"
-msgstr ""
+msgstr "標準のパラメーター"
 
 #: ../../source/user_guide/templates.rst:294
 msgid ""
@@ -404,6 +463,9 @@ msgid ""
 "function receives up to nine named parameters plus a trailing positional "
 "``body``, each under its own emission condition:"
 msgstr ""
+"``typst_template_function[\"params\"]`` を宣言して **いない** "
+"場合、テンプレート関数は最大9個の名前付きパラメーターと、末尾の位置引数 ``body`` を受け取ります（宣言した場合の違いは、後述の "
+"`カスタムパラメーター`_ を参照）。各パラメーターが渡される条件は次のとおりです： # noqa"
 
 #: ../../source/user_guide/templates.rst:299
 msgid ""
@@ -412,29 +474,37 @@ msgid ""
 "bundled default, an explicit ``typst_template``, and a "
 "``<srcdir>/_typst/base.typ`` shadow alike."
 msgstr ""
+"``title``：文書のタイトル（``typst_documents``、またはSphinxの ``project`` "
+"から取得）。テンプレートパッケージを使わないすべての経路で、無条件に渡されます。同梱の既定のテンプレート、明示的に指定した "
+"``typst_template``、既定のテンプレートの代わりに使われる ``<srcdir>/_typst/base.typ`` "
+"のいずれでも同じです。"
 
 #: ../../source/user_guide/templates.rst:302
 msgid ""
 "``authors`` -- always a Typst **array**, never a bare string. A string "
 "source (Sphinx's ``author``, or the entry's own author element) is split "
-"on commas: a single name becomes a one-element array, and ``\"Alice "
-"Smith, Bob Jones\"`` becomes a two-element array. Arrives "
-"unconditionally, on the same routes as ``title``."
+"on commas: a single name becomes a one-element array, and ``\"Alice Smith,"
+" Bob Jones\"`` becomes a two-element array. Arrives unconditionally, on "
+"the same routes as ``title``."
 msgstr ""
+"``authors``：常にTypstの **配列** で、単なる文字列にはなりません。元の値が文字列の場合（Sphinxの "
+"``author``、またはエントリ自体の著者の要素）は、カンマで分割されます。名前が1つなら要素が1つの配列になり、``\"Alice "
+"Smith, Bob Jones\"`` なら要素が2つの配列になります。``title`` と同じ経路で、無条件に渡されます。"
 
 #: ../../source/user_guide/templates.rst:306
 msgid ""
 "``date`` -- the document date (Sphinx's ``release``). Arrives "
 "unconditionally, on the same routes as ``title``."
-msgstr ""
+msgstr "``date``：文書の日付（Sphinxの ``release``）。``title`` と同じ経路で、無条件に渡されます。"
 
 #: ../../source/user_guide/templates.rst:308
-msgid "``papersize`` -- only when ``papersize`` is set in ``typst_elements``."
-msgstr ""
+msgid ""
+"``papersize`` -- only when ``papersize`` is set in ``typst_elements``."
+msgstr "``papersize``：``typst_elements`` で ``papersize`` を設定した場合にのみ渡されます。"
 
 #: ../../source/user_guide/templates.rst:309
 msgid "``fontsize`` -- only when ``fontsize`` is set in ``typst_elements``."
-msgstr ""
+msgstr "``fontsize``：``typst_elements`` で ``fontsize`` を設定した場合にのみ渡されます。"
 
 #: ../../source/user_guide/templates.rst:310
 msgid ""
@@ -443,6 +513,10 @@ msgid ""
 "always wins over the derived one. See :doc:`configuration` for the full "
 "derivation rule (Document Language section)."
 msgstr ""
+"``lang``：テンプレートパッケージを使わないすべての経路で、Sphinx自体の ``language`` "
+"設定から自動的に導出されます。``typst_elements[\"lang\"]`` "
+"を明示的に設定すると、導出された値よりも常に優先されます。導出の規則の詳細は :doc:`configuration` "
+"（「文書の言語」セクション）を参照してください。"
 
 #: ../../source/user_guide/templates.rst:314
 msgid ""
@@ -450,20 +524,27 @@ msgid ""
 "when the master document's own toctree is present. A master with no "
 "toctree receives none of these three."
 msgstr ""
+"``toctree_maxdepth``、``toctree_numbered``、``toctree_caption``：マスター文書自体にtoctreeがある場合にのみ渡されます。toctreeのないマスター文書には、この3つはどれも渡されません。"
 
 #: ../../source/user_guide/templates.rst:318
 msgid ""
-"A master document with **no toctree and no** ``typst_elements`` therefore"
-" receives only the unconditional subset: ``title``, ``authors``, "
-"``date``, and ``lang``, plus the trailing positional ``body`` -- four "
-"named parameters, not nine. The bundled default template "
-"(``typsphinx/templates/base.typ``) declares all nine plus ``body``, with "
-"a default for every parameter that may be absent, which is why it works "
+"A master document with **no toctree and no** ``typst_elements`` therefore "
+"receives only the unconditional subset: ``title``, ``authors``, ``date``, "
+"and ``lang``, plus the trailing positional ``body`` -- four named "
+"parameters, not nine. The bundled default template "
+"(``typsphinx/templates/base.typ``) declares all nine plus ``body``, with a"
+" default for every parameter that may be absent, which is why it works "
 "regardless of which conditional parameters a given build supplies. A "
 "custom template should do the same if it needs to work across every "
 "document a project builds, or declare only the subset it knows it will "
 "always receive."
 msgstr ""
+"したがって、**toctreeがなく**、``typst_elements`` "
+"も設定していないマスター文書に渡されるのは、無条件に渡されるものだけです。つまり "
+"``title``、``authors``、``date``、``lang`` と末尾の位置引数 ``body`` "
+"で、名前付きパラメーターは9個ではなく4個です。同梱の既定のテンプレート（``typsphinx/templates/base.typ``）は、9個すべてと"
+" ``body`` "
+"を宣言し、渡されない可能性のあるパラメーターすべてに既定値を設けています。そのため、ビルドで条件付きのパラメーターのどれが渡されても動作します。カスタムテンプレートも、プロジェクトがビルドするすべての文書で動作させる必要があるなら、同じようにしてください。そうでなければ、必ず渡されるとわかっているものだけを宣言します。"
 
 #: ../../source/user_guide/templates.rst:329
 msgid ""
@@ -474,6 +555,8 @@ msgid ""
 "is what makes the next parameter addition a deliberate decision, not a "
 "routine one."
 msgstr ""
+"テンプレートのパラメーターの追加は、正しく書かれたカスタムテンプレートにとって **破壊的変更** "
+"です。Typstは、関数が宣言していない名前付き引数を受け付けません。そのため、typsphinxが10個目のパラメーターを渡すようになると、現在の9個だけを宣言している既存のカスタムテンプレートは、すべてコンパイルできなくなります。したがって、次にパラメーターを追加するときは、日常的な変更としてではなく、慎重に判断することになります。"
 
 #: ../../source/user_guide/templates.rst:335
 msgid ""
@@ -483,18 +566,22 @@ msgid ""
 "decides what it accepts -- and ``lang`` is withheld for the same reason. "
 "See `Configuration-Based Templates`_ above."
 msgstr ""
+"``params`` を宣言せずに ``typst_template_package`` "
+"を使う経路では、さらに事情が異なります。サードパーティのTypst "
+"Universeの関数が何を受け付けるかは、その関数自身のシグネチャで決まるため、``title``/``authors``/``date`` は "
+"**補われません**。``lang`` も同じ理由で渡されません。前述の `設定によるテンプレート`_ を参照してください。 # noqa"
 
 #: ../../source/user_guide/templates.rst:341
 msgid "Custom Parameters"
-msgstr ""
+msgstr "カスタムパラメーター"
 
 #: ../../source/user_guide/templates.rst:343
 msgid "Add custom parameters using ``typst_template_function``:"
-msgstr ""
+msgstr "``typst_template_function`` を使って、カスタムパラメーターを追加します："
 
 #: ../../source/user_guide/templates.rst:356
 msgid "Access in template:"
-msgstr ""
+msgstr "テンプレートでの利用："
 
 #: ../../source/user_guide/templates.rst:374
 msgid ""
@@ -502,114 +589,126 @@ msgid ""
 "**complete** parameter set: none of ``title``/``authors``/``date``, "
 "``papersize``/``fontsize``/ ``lang``, or the ``toctree_*`` keys arrive "
 "unless the ``params`` dict names them itself. This example's ``params`` "
-"dict names only ``subtitle``, ``version`` and ``confidential``, so "
-"exactly those three named parameters reach the template above -- its "
-"``title`` parameter keeps its own default (``\"\"``) because nothing ever"
-" passes it a value. See :doc:`configuration`'s precedence section for the"
-" full exclusivity rule."
+"dict names only ``subtitle``, ``version`` and ``confidential``, so exactly"
+" those three named parameters reach the template above -- its ``title`` "
+"parameter keeps its own default (``\"\"``) because nothing ever passes it "
+"a value. See :doc:`configuration`'s precedence section for the full "
+"exclusivity rule."
 msgstr ""
+"``params`` を宣言すると、指定したキーが1つだけでも、それがパラメーターの **すべて** "
+"になります。``title``/``authors``/``date``、``papersize``/``fontsize``/``lang``、``toctree_*``"
+" の各キーは、``params`` 辞書自体に書かない限り渡されません。この例の ``params`` 辞書にあるのは "
+"``subtitle``、``version``、``confidential`` "
+"だけなので、上のテンプレートに渡される名前付きパラメーターも、ちょうどこの3つです。``title`` "
+"パラメーターには値が渡されないため、テンプレート側の既定値（``\"\"``）のままになります。排他の規則の詳細は、:doc:`configuration`"
+" の優先順位に関する説明を参照してください。"
 
 #: ../../source/user_guide/templates.rst:383
 msgid "Wrapping External Packages"
-msgstr ""
+msgstr "外部パッケージのラップ"
 
 #: ../../source/user_guide/templates.rst:385
 msgid "You can wrap Typst Universe packages in custom templates:"
-msgstr ""
+msgstr "Typst Universeのパッケージを、カスタムテンプレートで包むことができます："
 
 #: ../../source/user_guide/templates.rst:419
 msgid "This approach gives you:"
-msgstr ""
+msgstr "この方法では、次のことができます："
 
 #: ../../source/user_guide/templates.rst:421
 msgid "Parameter transformation"
-msgstr ""
+msgstr "パラメーターの変換"
 
 #: ../../source/user_guide/templates.rst:422
 msgid "Custom preprocessing"
-msgstr ""
+msgstr "独自の前処理"
 
 #: ../../source/user_guide/templates.rst:423
 msgid "Multiple package integration"
-msgstr ""
+msgstr "複数のパッケージの統合"
 
 #: ../../source/user_guide/templates.rst:426
 msgid "Examples"
-msgstr ""
+msgstr "例"
 
 #: ../../source/user_guide/templates.rst:429
 msgid "Minimal Template"
-msgstr ""
+msgstr "最小限のテンプレート"
 
 #: ../../source/user_guide/templates.rst:431
 msgid ""
 "This template declares only ``title`` -- one parameter short of the "
-"unconditional subset -- so it needs a ``params`` dict naming exactly that"
-" key; without one, the auto-derived ``authors``/``date`` (and ``lang``, "
-"and any toctree/``typst_elements`` keys the build supplies) would arrive "
-"as undeclared arguments and abort the compile."
+"unconditional subset -- so it needs a ``params`` dict naming exactly that "
+"key; without one, the auto-derived ``authors``/``date`` (and ``lang``, and"
+" any toctree/``typst_elements`` keys the build supplies) would arrive as "
+"undeclared arguments and abort the compile."
 msgstr ""
+"このテンプレートが宣言しているのは ``title`` だけで、無条件に渡されるパラメーターの一部でしかありません。そのため、このキーだけを書いた "
+"``params`` 辞書が必要です。辞書がないと、自動的に導出される ``authors``/``date`` （および ``lang`` "
+"と、ビルドが渡すtoctreeや ``typst_elements`` のキー）が、宣言されていない引数として渡され、コンパイルが中断します。"
 
 #: ../../source/user_guide/templates.rst:460
 msgid "Academic Paper Template"
-msgstr ""
+msgstr "学術論文のテンプレート"
 
 #: ../../source/user_guide/templates.rst:462
 msgid ""
 "This template declares four parameters -- ``title``, ``authors``, "
-"``abstract`` and ``keywords`` -- none of which is the auto-derived "
-"default set on its own, so it needs a ``params`` dict naming all four."
+"``abstract`` and ``keywords`` -- none of which is the auto-derived default"
+" set on its own, so it needs a ``params`` dict naming all four."
 msgstr ""
+"このテンプレートは、``title``、``authors``、``abstract``、``keywords`` "
+"の4つのパラメーターを宣言しています。これは自動的に導出される既定の一式とは異なるため、4つすべてを書いた ``params`` 辞書が必要です。"
 
 #: ../../source/user_guide/templates.rst:526
 msgid "Best Practices"
-msgstr ""
+msgstr "ベストプラクティス"
 
 #: ../../source/user_guide/templates.rst:528
 msgid ""
-"**Start simple**: Use the default template or configuration-based "
-"approach first"
-msgstr ""
+"**Start simple**: Use the default template or configuration-based approach"
+" first"
+msgstr "**簡単なものから始める**: まず、既定のテンプレートか、設定による方法を使います"
 
 #: ../../source/user_guide/templates.rst:529
 msgid "**Reuse packages**: Leverage Typst Universe packages when possible"
-msgstr ""
+msgstr "**パッケージを再利用する**: 可能であれば、Typst Universeのパッケージを活用します"
 
 #: ../../source/user_guide/templates.rst:530
 msgid "**Test incrementally**: Build frequently to catch errors early"
-msgstr ""
+msgstr "**少しずつ試す**: こまめにビルドして、エラーを早めに見つけます"
 
 #: ../../source/user_guide/templates.rst:531
 msgid "**Document parameters**: Comment your template parameters clearly"
-msgstr ""
+msgstr "**パラメーターを説明する**: テンプレートのパラメーターに、わかりやすいコメントを付けます"
 
 #: ../../source/user_guide/templates.rst:532
 msgid "**Keep it maintainable**: Don't over-complicate templates"
-msgstr ""
+msgstr "**保守しやすくする**: テンプレートを複雑にしすぎないようにします"
 
 #: ../../source/user_guide/templates.rst:535
 msgid "Debugging Templates"
-msgstr ""
+msgstr "テンプレートのデバッグ"
 
 #: ../../source/user_guide/templates.rst:537
 msgid "If you encounter errors:"
-msgstr ""
+msgstr "エラーが発生した場合："
 
 #: ../../source/user_guide/templates.rst:539
 msgid "**Check syntax**: Typst errors are reported in build output"
-msgstr ""
+msgstr "**構文を確認する**: Typstのエラーはビルドの出力に表示されます"
 
 #: ../../source/user_guide/templates.rst:540
 msgid "**Test standalone**: Compile your template with test data"
-msgstr ""
+msgstr "**単独で試す**: テスト用のデータを使って、テンプレートをコンパイルします"
 
 #: ../../source/user_guide/templates.rst:541
 msgid "**Use typst builder**: Generate ``.typ`` files to inspect output"
-msgstr ""
+msgstr "**typstビルダーを使う**: ``.typ`` ファイルを生成して、出力を確認します"
 
 #: ../../source/user_guide/templates.rst:542
 msgid "**Simplify**: Remove customizations until it works"
-msgstr ""
+msgstr "**単純にする**: 動作するようになるまで、カスタマイズを取り除きます"
 
 #: ../../source/user_guide/templates.rst:553
 msgid ""
@@ -618,30 +717,34 @@ msgid ""
 "problem is always visible in the wrapper -- see :doc:`output_layout` for "
 "the full wrapper/content contract."
 msgstr ""
+"docnameを名前に持つコンテンツファイル（この例では "
+"``index.typ``）には本文だけが含まれ、テンプレートは一切適用されません。したがって、テンプレートの問題は必ずラッパーに現れます。ラッパーとコンテンツファイルの取り決めの詳細は、:doc:`output_layout`"
+" を参照してください。"
 
 #: ../../source/user_guide/templates.rst:559
 msgid "See Also"
-msgstr ""
+msgstr "関連項目"
 
 #: ../../source/user_guide/templates.rst:561
 msgid ":doc:`output_layout` - The wrapper/content output contract"
-msgstr ""
+msgstr ":doc:`output_layout` - ラッパーとコンテンツファイルの出力に関する取り決め"
 
 #: ../../source/user_guide/templates.rst:562
 msgid ":doc:`configuration` - Template configuration options"
-msgstr ""
+msgstr ":doc:`configuration` - テンプレートの設定オプション"
 
 #: ../../source/user_guide/templates.rst:563
 msgid ":doc:`/examples/advanced` - Advanced template examples"
-msgstr ""
+msgstr ":doc:`/examples/advanced` - 高度なテンプレートの例"
 
 #: ../../source/user_guide/templates.rst:564
-msgid "`Typst Documentation <https://typst.app/docs>`_ - Official Typst docs"
-msgstr ""
+msgid ""
+"`Typst Documentation <https://typst.app/docs>`_ - Official Typst docs"
+msgstr "`Typstのドキュメント <https://typst.app/docs>`_ - Typstの公式ドキュメント"
 
 #: ../../source/user_guide/templates.rst:565
 msgid "`Typst Universe <https://typst.app/universe>`_ - Template packages"
-msgstr ""
+msgstr "`Typst Universe <https://typst.app/universe>`_ - テンプレートパッケージ"
 
 #~ msgid "Your template function receives these parameters:"
 #~ msgstr ""
@@ -662,9 +765,8 @@ msgstr ""
 #~ msgstr ""
 
 #~ msgid ""
-#~ "By default, all files in your "
-#~ "template directory are automatically copied"
-#~ " (except ``.typ`` files):"
+#~ "By default, all files in your template directory are automatically copied "
+#~ "(except ``.typ`` files):"
 #~ msgstr ""
 
 #~ msgid "**Explicit Asset Specification**"
@@ -689,75 +791,49 @@ msgstr ""
 #~ msgstr ""
 
 #~ msgid ""
-#~ "Typst Universe packages (``typst_package``) "
-#~ "handle assets automatically. Asset copying "
-#~ "only applies to custom local templates"
-#~ " (``typst_template``)."
+#~ "Typst Universe packages (``typst_package``) handle assets automatically. "
+#~ "Asset copying only applies to custom local templates (``typst_template``)."
 #~ msgstr ""
 
 #~ msgid "Create a file ``_templates/custom.typ``:"
 #~ msgstr ""
 
 #~ msgid ""
-#~ "``title`` -- the document title (from"
-#~ " ``typst_documents``, or Sphinx's ``project``)."
-#~ " Arrives unconditionally on every non-"
-#~ "package route -- the bundled default,"
-#~ " an explicit ``typst_template``, and a "
+#~ "``title`` -- the document title (from ``typst_documents``, or Sphinx's "
+#~ "``project``). Arrives unconditionally on every non-package route -- the "
+#~ "bundled default, an explicit ``typst_template``, and a "
 #~ "``<srcdir>/base.typ`` shadow alike."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "A ``typst_package`` configuration **requires** "
-#~ "``typst_template_function`` in its dictionary "
-#~ "form with a ``params`` key: the "
-#~ "``params`` dict becomes the complete set"
-#~ " of named arguments passed to the "
-#~ "package function (the same exclusivity "
-#~ "rule `Custom Parameters`_ below documents)."
-#~ " Naming only the function -- the "
-#~ "plain string form, or a dict with"
-#~ " no ``params`` key -- is "
-#~ "**deprecated**: typsphinx cannot introspect a"
-#~ " third-party Typst Universe function's "
-#~ "signature, so handing it the default "
-#~ "parameter set a custom template would"
-#~ " receive is misuse, not a defect "
-#~ "typsphinx works around in code. A "
-#~ "reader who ignores this rule reaches "
-#~ "a real Typst compile failure the "
-#~ "first time the build supplies an "
-#~ "argument the package function never "
-#~ "declared -- for example ``unexpected "
-#~ "argument: toctree_maxdepth`` once the master"
-#~ " document has a toctree, or "
-#~ "``unexpected argument: papersize`` once "
-#~ "``typst_elements`` sets one."
+#~ "A ``typst_package`` configuration **requires** ``typst_template_function``"
+#~ " in its dictionary form with a ``params`` key: the ``params`` dict becomes"
+#~ " the complete set of named arguments passed to the package function (the "
+#~ "same exclusivity rule `Custom Parameters`_ below documents). Naming only "
+#~ "the function -- the plain string form, or a dict with no ``params`` key --"
+#~ " is **deprecated**: typsphinx cannot introspect a third-party Typst "
+#~ "Universe function's signature, so handing it the default parameter set a "
+#~ "custom template would receive is misuse, not a defect typsphinx works "
+#~ "around in code. A reader who ignores this rule reaches a real Typst "
+#~ "compile failure the first time the build supplies an argument the package "
+#~ "function never declared -- for example ``unexpected argument: "
+#~ "toctree_maxdepth`` once the master document has a toctree, or ``unexpected"
+#~ " argument: papersize`` once ``typst_elements`` sets one."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "Bundle copying applies to every used "
-#~ "registry key with no exceptions -- "
-#~ "including the built-in ``\"typst\"`` "
-#~ "key, which is copied by the same"
-#~ " rule as any custom key. A "
-#~ "definition using a Typst Universe "
-#~ "package (``typst_package``) instead has no "
-#~ "local bundle to copy: the wrapper "
-#~ "imports the package directly and Typst"
-#~ " fetches its own assets, so there "
-#~ "is nothing for typsphinx to copy."
+#~ "Bundle copying applies to every used registry key with no exceptions -- "
+#~ "including the built-in ``\"typst\"`` key, which is copied by the same rule"
+#~ " as any custom key. A definition using a Typst Universe package "
+#~ "(``typst_package``) instead has no local bundle to copy: the wrapper "
+#~ "imports the package directly and Typst fetches its own assets, so there is"
+#~ " nothing for typsphinx to copy."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "On the ``typst_package`` route with no"
-#~ " ``params`` declared, the picture is "
-#~ "different again: ``title``/``authors``/``date`` are"
-#~ " **not** back-filled -- a third-"
-#~ "party Typst Universe function's own "
-#~ "signature decides what it accepts -- "
-#~ "and ``lang`` is withheld for the "
-#~ "same reason. See `Configuration-Based "
-#~ "Templates`_ above."
+#~ "On the ``typst_package`` route with no ``params`` declared, the picture is"
+#~ " different again: ``title``/``authors``/``date`` are **not** back-filled "
+#~ "-- a third-party Typst Universe function's own signature decides what it "
+#~ "accepts -- and ``lang`` is withheld for the same reason. See "
+#~ "`Configuration-Based Templates`_ above."
 #~ msgstr ""
-

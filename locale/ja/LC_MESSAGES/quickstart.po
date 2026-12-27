@@ -10,12 +10,12 @@ msgstr ""
 "POT-Creation-Date: 2026-08-11 05:40+0000\n"
 "PO-Revision-Date: 2025-11-01 21:45+0900\n"
 "Last-Translator: YuSabo <yusabo90002@gmail.com>\n"
-"Language: ja\n"
 "Language-Team: Japanese\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: ../../source/quickstart.rst:2
@@ -23,8 +23,9 @@ msgid "Quick Start"
 msgstr "クイックスタート"
 
 #: ../../source/quickstart.rst:4
-msgid "This guide will help you get started with typsphinx in just a few minutes."
-msgstr "このガイドでは、数分でtypsphinxを使い始めることができます。"
+msgid ""
+"This guide will help you get started with typsphinx in just a few minutes."
+msgstr "このガイドでは、数分でtypsphinxを使い始める方法を説明します。"
 
 #: ../../source/quickstart.rst:7
 msgid "Basic Setup"
@@ -32,7 +33,7 @@ msgstr "基本的なセットアップ"
 
 #: ../../source/quickstart.rst:9
 msgid "**Install typsphinx** (if you haven't already):"
-msgstr "**typsphinxをインストール**（まだの場合）："
+msgstr "**typsphinxをインストール** （まだの場合）："
 
 #: ../../source/quickstart.rst:15
 msgid "**Add to your Sphinx project**"
@@ -40,17 +41,17 @@ msgstr "**Sphinxプロジェクトに追加**"
 
 #: ../../source/quickstart.rst:17
 msgid "Add ``typsphinx`` to the ``extensions`` list in your ``conf.py``:"
-msgstr "``conf.py`` の ``extensions`` リストに ``typsphinx`` を追加："
+msgstr "``conf.py`` の ``extensions`` リストに ``typsphinx`` を追加します："
 
 #: ../../source/quickstart.rst:27
 msgid ""
-"Thanks to entry points, adding to ``extensions`` is optional. The "
-"builders are automatically discovered."
-msgstr "エントリーポイントのおかげで、``extensions`` への追加はオプションです。ビルダーは自動的に検出されます。"
+"Thanks to entry points, adding to ``extensions`` is optional. The builders"
+" are automatically discovered."
+msgstr "エントリーポイントにより、ビルダーは自動的に検出されます。そのため、``extensions`` への追加は省略できます。"
 
 #: ../../source/quickstart.rst:30
 msgid "**Build Typst output**:"
-msgstr "**Typst出力をビルド**："
+msgstr "**Typst出力をビルド**:"
 
 #: ../../source/quickstart.rst:41
 msgid "Your First PDF"
@@ -64,15 +65,15 @@ msgstr "初めてのPDFを生成する最小限の例です："
 msgid ""
 "Set your project name in ``conf.py`` (this determines the output "
 "filename):"
-msgstr ""
+msgstr "``conf.py`` でプロジェクト名を設定します（これによって出力ファイル名が決まります）："
 
 #: ../../source/quickstart.rst:52
 msgid "Create a simple ``index.rst``:"
-msgstr "シンプルな ``index.rst`` を作成："
+msgstr "シンプルな ``index.rst`` を作成します："
 
 #: ../../source/quickstart.rst:68
 msgid "Build the PDF:"
-msgstr "PDFをビルド："
+msgstr "PDFをビルドします："
 
 #: ../../source/quickstart.rst:74
 msgid ""
@@ -82,6 +83,10 @@ msgid ""
 "Project\"`` produces a different filename; ``myproject`` is not a "
 "constant."
 msgstr ""
+"PDFは ``build/pdf/myproject.pdf`` に生成されます。このファイル名は、``project`` "
+"の値をSphinx自身のプロジェクトファイル名用ヘルパーで変換したものです。``-b latex`` "
+"が使う規則と同じです。``myproject`` は固定の名前ではなく、``project`` が ``\"My Project\"`` "
+"と異なれば、ファイル名も変わります。"
 
 #: ../../source/quickstart.rst:80
 msgid "Configuration Options"
@@ -89,15 +94,18 @@ msgstr "設定オプション"
 
 #: ../../source/quickstart.rst:82
 msgid "You can customize the output by adding options to ``conf.py``:"
-msgstr "``conf.py`` にオプションを追加して出力をカスタマイズできます："
+msgstr "``conf.py`` にオプションを追加すると、出力をカスタマイズできます："
 
 #: ../../source/quickstart.rst:102
 msgid ""
-"Setting ``typst_documents`` explicitly is optional -- omitting it derives"
-" a single master entry from ``root_doc``, ``project``, and ``author``, as"
-" shown in `Your First PDF`_ above. See :doc:`user_guide/configuration` "
-"for the full reference."
+"Setting ``typst_documents`` explicitly is optional -- omitting it derives "
+"a single master entry from ``root_doc``, ``project``, and ``author``, as "
+"shown in `Your First PDF`_ above. See :doc:`user_guide/configuration` for "
+"the full reference."
 msgstr ""
+"``typst_documents`` の明示的な設定は任意です。省略すると、上の `初めてのPDF`_ "
+"で示したように、``root_doc``、``project``、``author`` から1つのマスター文書のエントリが導き出されます。詳しくは "
+":doc:`user_guide/configuration` を参照してください。 # noqa"
 
 #: ../../source/quickstart.rst:108
 msgid "What's Next?"
@@ -105,20 +113,19 @@ msgstr "次のステップ"
 
 #: ../../source/quickstart.rst:110
 msgid "Learn about :doc:`user_guide/configuration` options"
-msgstr ":doc:`user_guide/configuration` オプションについて学ぶ"
+msgstr "設定オプションについて学ぶ： :doc:`user_guide/configuration`"
 
 #: ../../source/quickstart.rst:111
 msgid "Explore :doc:`user_guide/builders` (typst vs typstpdf)"
-msgstr ":doc:`user_guide/builders` を探索（typst vs typstpdf）"
+msgstr "ビルダーの違い（typstとtypstpdf）を調べる： :doc:`user_guide/builders`"
 
 #: ../../source/quickstart.rst:112
 msgid "Customize with :doc:`user_guide/templates`"
-msgstr ":doc:`user_guide/templates` でカスタマイズ"
+msgstr "テンプレートでカスタマイズする： :doc:`user_guide/templates`"
 
 #: ../../source/quickstart.rst:113
 msgid "See :doc:`examples/index` for more examples"
-msgstr "より多くの例については :doc:`examples/index` を参照"
+msgstr "ほかの例を見る： :doc:`examples/index`"
 
 #~ msgid "Find your PDF in ``build/pdf/index.pdf``!"
 #~ msgstr "PDFは ``build/pdf/index.pdf`` にあります！"
-

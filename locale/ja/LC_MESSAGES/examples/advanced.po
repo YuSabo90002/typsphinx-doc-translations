@@ -10,12 +10,12 @@ msgstr ""
 "POT-Creation-Date: 2026-12-12 21:50+0000\n"
 "PO-Revision-Date: 2025-11-01 22:25+0900\n"
 "Last-Translator: YuSabo <yusabo90002@gmail.com>\n"
-"Language: ja\n"
 "Language-Team: Japanese\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/examples/advanced.rst:2
@@ -24,7 +24,7 @@ msgstr "高度な例"
 
 #: ../../source/examples/advanced.rst:4
 msgid "Advanced configurations and use cases for typsphinx."
-msgstr "typsphinxの高度な設定と使用例です。"
+msgstr "typsphinxの高度な設定と活用例です。"
 
 #: ../../source/examples/advanced.rst:7
 msgid "Using Typst Universe Packages"
@@ -36,9 +36,10 @@ msgstr "charged-ieeeテンプレート"
 
 #: ../../source/examples/advanced.rst:12
 msgid "Use the charged-ieee package for IEEE-style papers:"
-msgstr "IEEEスタイルの論文にはcharged-ieeeパッケージを使用します:"
+msgstr "IEEEスタイルの論文には、charged-ieeeパッケージを使用します："
 
-#: ../../source/examples/advanced.rst:14 ../../source/examples/advanced.rst:113
+#: ../../source/examples/advanced.rst:14
+#: ../../source/examples/advanced.rst:113
 #: ../../source/examples/advanced.rst:148
 #: ../../source/examples/advanced.rst:211
 #: ../../source/examples/advanced.rst:248
@@ -48,98 +49,123 @@ msgstr "**conf.py**:"
 
 #: ../../source/examples/advanced.rst:58
 msgid "Custom Template Wrapping"
-msgstr "カスタムテンプレートのラッピング"
+msgstr "パッケージを包むカスタムテンプレート"
 
 #: ../../source/examples/advanced.rst:60
 msgid "Wrap external packages with custom logic:"
-msgstr "外部パッケージをカスタムロジックでラップ:"
+msgstr "外部パッケージを独自の処理で包みます："
 
 #: ../../source/examples/advanced.rst:62
-#, fuzzy
 msgid "**_typst/custom_ieee.typ**:"
-msgstr "**_templates/custom_ieee.typ**:"
+msgstr "**_typst/custom_ieee.typ**:"
 
 #: ../../source/examples/advanced.rst:121
 msgid ""
 "``bibliography`` takes the **result of a call to** Typst's own "
-"``bibliography()`` function, not a bare path string -- ``ieee()`` rejects"
-" a plain ``\"refs.bib\"`` string with a type error. Place ``refs.bib`` "
-"next to ``custom_ieee.typ`` in your ``_typst/`` directory: typsphinx "
-"copies that whole directory -- the template's bundle -- to its own "
-"directory under the output tree (see :doc:`/user_guide/templates`'s "
-"Template Assets section), so ``refs.bib`` lands **beside** the template "
-"file, not at the output root. The relative reference written inside the "
-"template therefore resolves against that same directory -- reference the "
-"asset by its bare filename, ``\"refs.bib\"``, matching where the copy "
-"lands."
+"``bibliography()`` function, not a bare path string -- ``ieee()`` rejects "
+"a plain ``\"refs.bib\"`` string with a type error. Place ``refs.bib`` next"
+" to ``custom_ieee.typ`` in your ``_typst/`` directory: typsphinx copies "
+"that whole directory -- the template's bundle -- to its own directory "
+"under the output tree (see :doc:`/user_guide/templates`'s Template Assets "
+"section), so ``refs.bib`` lands **beside** the template file, not at the "
+"output root. The relative reference written inside the template therefore "
+"resolves against that same directory -- reference the asset by its bare "
+"filename, ``\"refs.bib\"``, matching where the copy lands."
 msgstr ""
+"``bibliography`` には、単なるパス文字列ではなく、Typst自身の ``bibliography()`` 関数を "
+"**呼び出した結果** を渡します。``ieee()`` に ``\"refs.bib\"`` "
+"という文字列をそのまま渡すと、型エラーになります。``refs.bib`` は、``_typst/`` ディレクトリの "
+"``custom_ieee.typ`` "
+"と同じ場所に置いてください。typsphinxは、このディレクトリ全体（テンプレートのバンドル）を、出力ツリー内の専用ディレクトリにコピーします（:doc:`/user_guide/templates`"
+" の「テンプレートのアセット」セクションを参照）。そのため、``refs.bib`` は出力のルートではなく、テンプレートファイルの **隣** "
+"に置かれます。テンプレート内に書いた相対参照は、この同じディレクトリを基準に解決されます。コピー先に合わせて、アセットは "
+"``\"refs.bib\"`` のようにファイル名だけで参照してください。"
 
 #: ../../source/examples/advanced.rst:134
 msgid ""
-"Do **not** also set ``typst_template_package`` here. The wrapping "
-"template already declares ``#import \"@preview/charged-ieee:0.1.4\": "
-"ieee`` itself, and setting both ``typst_template_package`` and "
-"``typst_template`` together is unsupported: typsphinx emits a build "
-"warning naming both config values, ignores the ``typst_template_package``"
-" setting, and honours ``typst_template`` — so the wrapper is written and "
-"imported as before."
+"Do **not** also set ``typst_template_package`` here. The wrapping template"
+" already declares ``#import \"@preview/charged-ieee:0.1.4\": ieee`` "
+"itself, and setting both ``typst_template_package`` and ``typst_template``"
+" together is unsupported: typsphinx emits a build warning naming both "
+"config values, ignores the ``typst_template_package`` setting, and honours"
+" ``typst_template`` — so the wrapper is written and imported as before."
 msgstr ""
+"ここで ``typst_template_package`` も設定しては **いけません**。パッケージを包むこのテンプレートは、すでに自身で "
+"``#import \"@preview/charged-ieee:0.1.4\": ieee`` "
+"を宣言しています。また、``typst_template_package`` と ``typst_template`` "
+"の同時設定はサポートされていません。両方を設定すると、typsphinxは両方の設定値の名前を示すビルド警告を出力し、``typst_template_package``"
+" の設定を無視して ``typst_template`` を採用します。そのため、ラッパーはこれまでどおり書き出され、インポートされます。"
 
 #: ../../source/examples/advanced.rst:141
 msgid "Use ``typst_template_package`` **or** ``typst_template`` — not both."
 msgstr ""
+"``typst_template_package`` と ``typst_template`` は、両方ではなく **どちらか一方** "
+"だけを使用してください。"
 
 #: ../../source/examples/advanced.rst:144
 msgid "Multi-Document Projects"
-msgstr "複数ドキュメントプロジェクト"
+msgstr "複数文書のプロジェクト"
 
 #: ../../source/examples/advanced.rst:146
 msgid "Build multiple related documents:"
-msgstr "複数の関連ドキュメントをビルド:"
+msgstr "関連する複数の文書をビルドします："
 
 #: ../../source/examples/advanced.rst:159
 msgid ""
 "Each entry gets its own wrapper file at the entry's target -- "
 "``main.typ``, ``api-reference.typ`` and ``tutorial.typ`` -- and each is "
-"compiled separately. The wrappers are not the whole story: every document"
-" in the project also gets a content file named after its docname, whether"
-" or not it appears above. See :doc:`/user_guide/output_layout` for the "
-"full wrapper/content contract and which file to compile."
+"compiled separately. The wrappers are not the whole story: every document "
+"in the project also gets a content file named after its docname, whether "
+"or not it appears above. See :doc:`/user_guide/output_layout` for the full"
+" wrapper/content contract and which file to compile."
 msgstr ""
+"各エントリについて、そのエントリのターゲットに専用のラッパーファイル（``main.typ``、``api-"
+"reference.typ``、``tutorial.typ``）が書き出され、それぞれ個別にコンパイルされます。出力されるのはラッパーだけではありません。上の設定に含まれるかどうかにかかわらず、プロジェクト内のすべての文書について、docnameに基づく名前のコンテンツファイルも書き出されます。ラッパーとコンテンツファイルの取り決めの全体と、どのファイルをコンパイルすべきかについては、:doc:`/user_guide/output_layout`"
+" を参照してください。"
 
 #: ../../source/examples/advanced.rst:167
 msgid "Custom Styling"
-msgstr "カスタムスタイリング"
+msgstr "カスタムスタイル"
 
 #: ../../source/examples/advanced.rst:169
 msgid "Apply custom fonts and colors:"
-msgstr "カスタムフォントと色を適用:"
+msgstr "独自のフォントと色を適用します："
 
 #: ../../source/examples/advanced.rst:171
-#, fuzzy
 msgid "**_typst/styled.typ**:"
-msgstr "**_templates/styled.typ**:"
+msgstr "**_typst/styled.typ**:"
 
 #: ../../source/examples/advanced.rst:225
 msgid ""
 "Declaring ``params`` makes it the **complete** parameter set (see "
-":doc:`/user_guide/configuration`'s Author Information section for the "
-"full exclusivity rule), so ``title`` must be named here explicitly -- "
-"without it, the template's own ``title: \"\"`` default would apply and "
-"the styled title page above would render empty."
+":doc:`/user_guide/configuration`'s Author Information section for the full"
+" exclusivity rule), so ``title`` must be named here explicitly -- without "
+"it, the template's own ``title: \"\"`` default would apply and the styled "
+"title page above would render empty."
 msgstr ""
+"``params`` を宣言すると、それがパラメーターの **完全な** "
+"一式になります（この排他の規則の全体は、:doc:`/user_guide/configuration` "
+"の「著者情報」セクションを参照）。そのため、``title`` をここで明示的に指定する必要があります。指定しないと、テンプレート自身の既定値 "
+"``title: \"\"`` が適用され、上のスタイル付きタイトルページは空のまま描画されます。"
 
 #: ../../source/examples/advanced.rst:233
 msgid ""
 "``primary-color`` is declared as a **hex string**, not a raw Typst color "
-"literal such as ``blue`` or a ``rgb(...)`` call. Every value that reaches"
-" a template through ``typst_template_function[\"params\"]`` is a Python "
+"literal such as ``blue`` or a ``rgb(...)`` call. Every value that reaches "
+"a template through ``typst_template_function[\"params\"]`` is a Python "
 "value (``str``/``int``/``float``/``bool``/``list``/``dict``/``None``) "
 "formatted as the equivalent Typst literal -- a Python ``str`` always "
 "becomes a quoted Typst string, never a bare identifier or function call. "
-"The template converts the hex string to a color itself with ``rgb"
-"(primary-color)``, which Typst's ``rgb()`` constructor accepts directly."
+"The template converts the hex string to a color itself with ``rgb(primary-"
+"color)``, which Typst's ``rgb()`` constructor accepts directly."
 msgstr ""
+"``primary-color`` は、``blue`` のようなTypstの色リテラルや ``rgb(...)`` "
+"の呼び出しではなく、**16進数の文字列** として宣言します。``typst_template_function[\"params\"]`` "
+"を通じてテンプレートに渡る値は、すべてPythonの値（``str``/``int``/``float``/``bool``/``list``/``dict``/``None``）であり、対応するTypstのリテラルに変換されます。Pythonの"
+" ``str`` "
+"は必ず引用符で囲まれたTypstの文字列になり、引用符のない識別子や関数呼び出しになることはありません。16進数の文字列は、テンプレート自身が "
+"``rgb(primary-color)`` で色に変換します。Typstの ``rgb()`` "
+"コンストラクターは、この文字列をそのまま受け付けます。"
 
 #: ../../source/examples/advanced.rst:244
 msgid "Conditional Content"
@@ -147,13 +173,13 @@ msgstr "条件付きコンテンツ"
 
 #: ../../source/examples/advanced.rst:246
 msgid "Use different templates for different documents:"
-msgstr "異なるドキュメントに異なるテンプレートを使用:"
+msgstr "文書ごとに異なるテンプレートを使用します："
 
 #: ../../source/examples/advanced.rst:261
 msgid ""
 "For document-specific templates, you can use Sphinx's ``per-file`` "
 "configuration or conditional logic in your template."
-msgstr "ドキュメント固有のテンプレートには、Sphinxの ``per-file`` 設定またはテンプレート内の条件ロジックを使用できます。"
+msgstr "文書固有のテンプレートには、Sphinxの ``per-file`` 設定や、テンプレート内の条件分岐を使用できます。"
 
 #: ../../source/examples/advanced.rst:265
 msgid "Bibliographies"
@@ -161,7 +187,7 @@ msgstr "参考文献"
 
 #: ../../source/examples/advanced.rst:267
 msgid "Include bibliographies with BibTeX:"
-msgstr "BibTeXで参考文献を含める:"
+msgstr "BibTeXで参考文献を追加します："
 
 #: ../../source/examples/advanced.rst:269
 #: ../../source/examples/advanced.rst:318
@@ -170,7 +196,7 @@ msgstr "**index.rst**:"
 
 #: ../../source/examples/advanced.rst:284
 msgid "**Custom template with bibliography**:"
-msgstr "**参考文献付きカスタムテンプレート**:"
+msgstr "**参考文献付きのカスタムテンプレート**:"
 
 #: ../../source/examples/advanced.rst:314
 msgid "Advanced Math"
@@ -178,15 +204,15 @@ msgstr "高度な数式"
 
 #: ../../source/examples/advanced.rst:316
 msgid "Complex mathematical expressions:"
-msgstr "複雑な数式:"
+msgstr "複雑な数式の例です："
 
 #: ../../source/examples/advanced.rst:353
 msgid "CI/CD Integration"
-msgstr "CI/CD統合"
+msgstr "CI/CDへの統合"
 
 #: ../../source/examples/advanced.rst:355
 msgid "GitHub Actions workflow for documentation:"
-msgstr "ドキュメント用のGitHub Actionsワークフロー:"
+msgstr "ドキュメント用のGitHub Actionsワークフローです："
 
 #: ../../source/examples/advanced.rst:357
 msgid "**.github/workflows/docs.yml**:"
@@ -194,11 +220,11 @@ msgstr "**.github/workflows/docs.yml**:"
 
 #: ../../source/examples/advanced.rst:402
 msgid "Performance Optimization"
-msgstr "パフォーマンス最適化"
+msgstr "パフォーマンスの最適化"
 
 #: ../../source/examples/advanced.rst:404
 msgid "For large documentation projects:"
-msgstr "大規模なドキュメントプロジェクトの場合:"
+msgstr "大規模なドキュメントプロジェクトの場合："
 
 #: ../../source/examples/advanced.rst:421
 msgid "See Also"
@@ -213,8 +239,9 @@ msgid ":doc:`/user_guide/templates` - Template system details"
 msgstr ":doc:`/user_guide/templates` - テンプレートシステムの詳細"
 
 #: ../../source/examples/advanced.rst:425
-msgid "`Typst Documentation <https://typst.app/docs>`_ - Official Typst reference"
-msgstr "`Typst Documentation <https://typst.app/docs>`_ - 公式Typstリファレンス"
+msgid ""
+"`Typst Documentation <https://typst.app/docs>`_ - Official Typst reference"
+msgstr "`Typstドキュメント <https://typst.app/docs>`_ - Typstの公式リファレンス"
 
 #: ../../source/examples/advanced.rst:426
 msgid "`Typst Universe <https://typst.app/universe>`_ - Package repository"
@@ -230,41 +257,27 @@ msgstr "`Typst Universe <https://typst.app/universe>`_ - パッケージリポ�
 #~ msgstr "各ドキュメントは独自の出力ファイルで個別にビルドされます。"
 
 #~ msgid ""
-#~ "``bibliography`` takes the **result of a"
-#~ " call to** Typst's own ``bibliography()``"
-#~ " function, not a bare path string "
-#~ "-- ``ieee()`` rejects a plain "
-#~ "``\"refs.bib\"`` string with a type "
-#~ "error. Place ``refs.bib`` next to "
-#~ "``custom_ieee.typ`` in your ``_templates/`` "
-#~ "directory; typsphinx's automatic asset copying"
-#~ " (see :doc:`/user_guide/templates`'s Template "
-#~ "Assets section) copies it to the "
-#~ "output directory under that same "
-#~ "``_templates/`` path. The template file "
-#~ "itself is written to the output "
-#~ "root (as ``_template.typ``), so a "
-#~ "relative path written inside it resolves"
-#~ " from the output root too -- "
-#~ "reference the copied asset as "
-#~ "``\"_templates/refs.bib\"``, matching where the "
-#~ "copy lands, not the bare filename."
+#~ "``bibliography`` takes the **result of a call to** Typst's own "
+#~ "``bibliography()`` function, not a bare path string -- ``ieee()`` rejects "
+#~ "a plain ``\"refs.bib\"`` string with a type error. Place ``refs.bib`` next"
+#~ " to ``custom_ieee.typ`` in your ``_templates/`` directory; typsphinx's "
+#~ "automatic asset copying (see :doc:`/user_guide/templates`'s Template "
+#~ "Assets section) copies it to the output directory under that same "
+#~ "``_templates/`` path. The template file itself is written to the output "
+#~ "root (as ``_template.typ``), so a relative path written inside it resolves"
+#~ " from the output root too -- reference the copied asset as "
+#~ "``\"_templates/refs.bib\"``, matching where the copy lands, not the bare "
+#~ "filename."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "Do **not** also set ``typst_package`` "
-#~ "here. The wrapping template already "
-#~ "declares ``#import \"@preview/charged-ieee:0.1.4\":"
-#~ " ieee`` itself, and setting both "
-#~ "``typst_package`` and ``typst_template`` together"
-#~ " is unsupported: typsphinx emits a "
-#~ "build warning naming both config values,"
-#~ " ignores the ``typst_package`` setting, and"
-#~ " honours ``typst_template`` — so the "
-#~ "wrapper is written and imported as "
-#~ "before."
+#~ "Do **not** also set ``typst_package`` here. The wrapping template already "
+#~ "declares ``#import \"@preview/charged-ieee:0.1.4\": ieee`` itself, and "
+#~ "setting both ``typst_package`` and ``typst_template`` together is "
+#~ "unsupported: typsphinx emits a build warning naming both config values, "
+#~ "ignores the ``typst_package`` setting, and honours ``typst_template`` — so"
+#~ " the wrapper is written and imported as before."
 #~ msgstr ""
 
 #~ msgid "Use ``typst_package`` **or** ``typst_template`` — not both."
 #~ msgstr ""
-

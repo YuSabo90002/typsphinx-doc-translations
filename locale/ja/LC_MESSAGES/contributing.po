@@ -11,445 +11,453 @@ msgstr ""
 "POT-Creation-Date: 2026-11-05 14:21+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language: ja\n"
 "Language-Team: ja <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: ../../source/contributing.rst:2
 msgid "Contributing"
-msgstr ""
+msgstr "貢献ガイド"
 
 #: ../../source/contributing.rst:4
 msgid "Thank you for your interest in contributing to typsphinx!"
-msgstr ""
+msgstr "typsphinxへの貢献に関心をお寄せいただき、ありがとうございます。"
 
 #: ../../source/contributing.rst:6
 msgid "This guide will help you get started with development."
-msgstr ""
+msgstr "このガイドでは、開発の始め方を説明します。"
 
 #: ../../source/contributing.rst:9
 msgid "Development Setup"
-msgstr ""
+msgstr "開発環境のセットアップ"
 
 #: ../../source/contributing.rst:12
 msgid "Prerequisites"
-msgstr ""
+msgstr "前提条件"
 
 #: ../../source/contributing.rst:14
 msgid "Python 3.12 or later"
-msgstr ""
+msgstr "Python 3.12以降"
 
 #: ../../source/contributing.rst:15
 msgid "uv (recommended) or pip"
-msgstr ""
+msgstr "uv（推奨）またはpip"
 
 #: ../../source/contributing.rst:16
 msgid "Git"
-msgstr ""
+msgstr "Git"
 
 #: ../../source/contributing.rst:19
 msgid "Clone and Install"
-msgstr ""
+msgstr "クローンとインストール"
 
 #: ../../source/contributing.rst:34
 msgid "Running Tests"
-msgstr ""
+msgstr "テストの実行"
 
 #: ../../source/contributing.rst:36
 msgid "We use pytest for testing:"
-msgstr ""
+msgstr "テストにはpytestを使用しています："
 
 #: ../../source/contributing.rst:56
 msgid "Test Coverage"
-msgstr ""
+msgstr "テストカバレッジ"
 
 #: ../../source/contributing.rst:58
 msgid "We maintain 90%+ test coverage. When adding new features:"
-msgstr ""
+msgstr "テストカバレッジは90%以上を維持しています。新しい機能を追加するときは、次のようにしてください："
 
 #: ../../source/contributing.rst:60
 msgid "Write tests first (TDD approach)"
-msgstr ""
+msgstr "テストを先に書く（TDDの手法）"
 
 #: ../../source/contributing.rst:61
 msgid "Ensure all tests pass"
-msgstr ""
+msgstr "すべてのテストが成功することを確認する"
 
 #: ../../source/contributing.rst:62
 msgid "Check coverage doesn't decrease"
-msgstr ""
+msgstr "カバレッジが下がっていないことを確認する"
 
 #: ../../source/contributing.rst:65
 msgid "Code Quality"
-msgstr ""
+msgstr "コード品質"
 
 #: ../../source/contributing.rst:67
 msgid "We use multiple tools to ensure code quality:"
-msgstr ""
+msgstr "コードの品質を保つために、複数のツールを使用しています："
 
 #: ../../source/contributing.rst:70
 msgid "Black (Code Formatting)"
-msgstr ""
+msgstr "Black（コードの整形）"
 
 #: ../../source/contributing.rst:81
 msgid "Ruff (Linting)"
-msgstr ""
+msgstr "Ruff（リント）"
 
 #: ../../source/contributing.rst:92
 msgid "Mypy (Type Checking)"
-msgstr ""
+msgstr "Mypy（型チェック）"
 
 #: ../../source/contributing.rst:100
 msgid "All Checks"
-msgstr ""
+msgstr "すべてのチェック"
 
 #: ../../source/contributing.rst:102
 msgid "Run all quality checks:"
-msgstr ""
+msgstr "すべての品質チェックを実行します："
 
 #: ../../source/contributing.rst:112
 msgid "Using Tox"
-msgstr ""
+msgstr "Toxの使用"
 
 #: ../../source/contributing.rst:114
 msgid ""
 "We use tox for running tests across multiple Python versions and "
-"environments. Tox provides the same commands used in CI, making it easy "
-"to reproduce issues locally:"
+"environments. Tox provides the same commands used in CI, making it easy to"
+" reproduce issues locally:"
 msgstr ""
+"複数のPythonバージョンと環境でテストを実行するために、toxを使用しています。toxはCIと同じコマンドを実行するので、問題を手元で簡単に再現できます："
 
 #: ../../source/contributing.rst:134
 msgid "The tox configuration is defined in ``tox.ini`` and provides:"
-msgstr ""
+msgstr "toxの設定は ``tox.ini`` で定義されており、次の利点があります："
 
 #: ../../source/contributing.rst:136
 msgid "Consistent test execution across local and CI environments"
-msgstr ""
+msgstr "ローカル環境とCI環境で一貫したテストの実行"
 
 #: ../../source/contributing.rst:137
 msgid "Isolated virtual environments for each test run"
-msgstr ""
+msgstr "テスト実行ごとに分離された仮想環境"
 
 #: ../../source/contributing.rst:138
 msgid "Same commands work locally and in GitHub Actions"
-msgstr ""
+msgstr "ローカルとGitHub Actionsで同じコマンドを使用可能"
 
 #: ../../source/contributing.rst:141
 msgid "Development Workflow"
-msgstr ""
+msgstr "開発の流れ"
 
 #: ../../source/contributing.rst:144
 msgid "1. Create a Feature Branch"
-msgstr ""
+msgstr "1. 機能ブランチの作成"
 
 #: ../../source/contributing.rst:151
 msgid "2. Make Changes"
-msgstr ""
+msgstr "2. 変更の実施"
 
 #: ../../source/contributing.rst:153
 msgid "Write code following the project style"
-msgstr ""
+msgstr "プロジェクトのスタイルに従ってコードを書く"
 
 #: ../../source/contributing.rst:154
 msgid "Add tests for new functionality"
-msgstr ""
+msgstr "新しい機能にテストを追加する"
 
 #: ../../source/contributing.rst:155
 msgid "Update documentation as needed"
-msgstr ""
+msgstr "必要に応じてドキュメントを更新する"
 
 #: ../../source/contributing.rst:158
 msgid "3. Run Tests and Checks"
-msgstr ""
+msgstr "3. テストとチェックの実行"
 
 #: ../../source/contributing.rst:168
 msgid "4. Commit Changes"
-msgstr ""
+msgstr "4. 変更のコミット"
 
 #: ../../source/contributing.rst:170
 msgid "Use conventional commit messages:"
-msgstr ""
+msgstr "Conventional Commits形式のコミットメッセージを使用してください："
 
 #: ../../source/contributing.rst:178
 msgid "Commit types:"
-msgstr ""
+msgstr "コミットの種類："
 
 #: ../../source/contributing.rst:180
 msgid "``feat``: New feature"
-msgstr ""
+msgstr "``feat``：新機能"
 
 #: ../../source/contributing.rst:181
 msgid "``fix``: Bug fix"
-msgstr ""
+msgstr "``fix``：不具合の修正"
 
 #: ../../source/contributing.rst:182
 msgid "``docs``: Documentation changes"
-msgstr ""
+msgstr "``docs``：ドキュメントの変更"
 
 #: ../../source/contributing.rst:183
 msgid "``style``: Code style changes (formatting)"
-msgstr ""
+msgstr "``style``：コードスタイルの変更（整形）"
 
 #: ../../source/contributing.rst:184
 msgid "``refactor``: Code refactoring"
-msgstr ""
+msgstr "``refactor``：コードのリファクタリング"
 
 #: ../../source/contributing.rst:185
 msgid "``test``: Adding tests"
-msgstr ""
+msgstr "``test``：テストの追加"
 
 #: ../../source/contributing.rst:186
 msgid "``chore``: Maintenance tasks"
-msgstr ""
+msgstr "``chore``：保守作業"
 
 #: ../../source/contributing.rst:189
 msgid "5. Push and Create Pull Request"
-msgstr ""
+msgstr "5. プッシュとプルリクエストの作成"
 
 #: ../../source/contributing.rst:195
 msgid "Then create a pull request on GitHub."
-msgstr ""
+msgstr "その後、GitHubでプルリクエストを作成します。"
 
 #: ../../source/contributing.rst:198
 msgid "Coding Guidelines"
-msgstr ""
+msgstr "コーディングガイドライン"
 
 #: ../../source/contributing.rst:201
 msgid "Style"
-msgstr ""
+msgstr "スタイル"
 
 #: ../../source/contributing.rst:203
 msgid "Follow PEP 8 (enforced by Black and Ruff)"
-msgstr ""
+msgstr "PEP 8に従う（BlackとRuffで強制）"
 
 #: ../../source/contributing.rst:204
 msgid "Line length: 88 characters (Black default)"
-msgstr ""
+msgstr "行の長さ：88文字（Blackの既定値）"
 
 #: ../../source/contributing.rst:205
 msgid "Use type hints for public APIs"
-msgstr ""
+msgstr "公開APIには型ヒントを付ける"
 
 #: ../../source/contributing.rst:206
 msgid "Write docstrings for public functions/classes"
-msgstr ""
+msgstr "公開関数とクラスにはdocstringを書く"
 
 #: ../../source/contributing.rst:209
 msgid "Documentation"
-msgstr ""
+msgstr "ドキュメント"
 
 #: ../../source/contributing.rst:211
 msgid "Use Google-style docstrings:"
-msgstr ""
+msgstr "Googleスタイルのdocstringを使用してください："
 
 #: ../../source/contributing.rst:235
 msgid "Architecture"
-msgstr ""
+msgstr "アーキテクチャ"
 
 #: ../../source/contributing.rst:237
 msgid "**Builder**: Manages build process, file I/O"
-msgstr ""
+msgstr "**ビルダー**: ビルドの処理とファイルの入出力を管理"
 
 #: ../../source/contributing.rst:238
 msgid "**Writer**: Orchestrates document conversion"
-msgstr ""
+msgstr "**ライター**: 文書の変換全体を統括"
 
 #: ../../source/contributing.rst:239
 msgid "**Translator**: Converts individual node types (Visitor pattern)"
-msgstr ""
+msgstr "**トランスレーター**: 個々の種類のノードを変換（Visitorパターン）"
 
 #: ../../source/contributing.rst:240
 msgid "**TemplateEngine**: Handles template processing"
-msgstr ""
+msgstr "**TemplateEngine**: テンプレートを処理"
 
 #: ../../source/contributing.rst:243
 msgid "Testing"
-msgstr ""
+msgstr "テスト"
 
 #: ../../source/contributing.rst:245
 msgid "Write unit tests for individual functions"
-msgstr ""
+msgstr "個々の関数には単体テストを書く"
 
 #: ../../source/contributing.rst:246
 msgid "Write integration tests for complete builds"
-msgstr ""
+msgstr "ビルド全体には統合テストを書く"
 
 #: ../../source/contributing.rst:247
 msgid "Use fixtures for test data"
-msgstr ""
+msgstr "テストデータにはフィクスチャを使う"
 
 #: ../../source/contributing.rst:248
 msgid "Test edge cases and error conditions"
-msgstr ""
+msgstr "境界的なケースとエラー条件をテストする"
 
 #: ../../source/contributing.rst:249
 msgid ""
-"Use the example projects ``examples/basic/`` and ``examples/advanced/`` "
-"to check complete builds"
+"Use the example projects ``examples/basic/`` and ``examples/advanced/`` to"
+" check complete builds"
 msgstr ""
+"ビルド全体の確認には、サンプルプロジェクトの ``examples/basic/`` と ``examples/advanced/`` を使う"
 
 #: ../../source/contributing.rst:253
 msgid "Project Structure"
-msgstr ""
+msgstr "プロジェクトの構成"
 
 #: ../../source/contributing.rst:273
 msgid "Reporting Issues"
-msgstr ""
+msgstr "問題の報告"
 
 #: ../../source/contributing.rst:275
 msgid "When reporting bugs:"
-msgstr ""
+msgstr "不具合を報告するときは、次のようにしてください："
 
 #: ../../source/contributing.rst:277
 msgid "Check if the issue already exists"
-msgstr ""
+msgstr "同じissueがすでにないか確認する"
 
 #: ../../source/contributing.rst:278
 msgid "Provide a minimal reproducible example"
-msgstr ""
+msgstr "問題を再現できる最小限の例を示す"
 
 #: ../../source/contributing.rst:279
 msgid "Include your environment details:"
-msgstr ""
+msgstr "使用環境の詳細を記載する："
 
 #: ../../source/contributing.rst:281
 msgid "Python version"
-msgstr ""
+msgstr "Pythonのバージョン"
 
 #: ../../source/contributing.rst:282
 msgid "Sphinx version"
-msgstr ""
+msgstr "Sphinxのバージョン"
 
 #: ../../source/contributing.rst:283
 msgid "typsphinx version"
-msgstr ""
+msgstr "typsphinxのバージョン"
 
 #: ../../source/contributing.rst:284
 msgid "Operating system"
-msgstr ""
+msgstr "オペレーティングシステム"
 
 #: ../../source/contributing.rst:286
 msgid "Describe expected vs actual behavior"
-msgstr ""
+msgstr "期待される動作と実際の動作を説明する"
 
 #: ../../source/contributing.rst:288
 msgid "Use our issue templates on GitHub."
-msgstr ""
+msgstr "GitHubのissueテンプレートを使用してください。"
 
 #: ../../source/contributing.rst:291
 msgid "Feature Requests"
-msgstr ""
+msgstr "機能の要望"
 
 #: ../../source/contributing.rst:293
 msgid "For feature requests:"
-msgstr ""
+msgstr "機能を要望するときは、次のようにしてください："
 
 #: ../../source/contributing.rst:295
 msgid "Describe the use case"
-msgstr ""
+msgstr "ユースケースを説明する"
 
 #: ../../source/contributing.rst:296
 msgid "Explain why it's needed"
-msgstr ""
+msgstr "必要な理由を説明する"
 
 #: ../../source/contributing.rst:297
 msgid "Suggest implementation approach (optional)"
-msgstr ""
+msgstr "実装方法を提案する（任意）"
 
 #: ../../source/contributing.rst:298
 msgid "Consider creating an OpenSpec proposal for major features"
-msgstr ""
+msgstr "大きな機能の場合は、OpenSpecの提案の作成を検討する"
 
 #: ../../source/contributing.rst:301
 msgid "Translations"
-msgstr ""
+msgstr "翻訳"
 
 #: ../../source/contributing.rst:303
 msgid ""
-"Japanese translation catalogs are maintained in a separate repository. "
-"The repository, ``typsphinx-doc-translations``, consumes this repository "
-"as a git submodule and is built by a Read the Docs translation project "
-"served at https://typsphinx.readthedocs.io/ja/latest/."
+"Japanese translation catalogs are maintained in a separate repository. The"
+" repository, ``typsphinx-doc-translations``, consumes this repository as a"
+" git submodule and is built by a Read the Docs translation project served "
+"at https://typsphinx.readthedocs.io/ja/latest/."
 msgstr ""
+"日本語の翻訳カタログは、別のリポジトリで管理しています。このリポジトリ ``typsphinx-doc-translations`` "
+"は、typsphinx本体のリポジトリをgitサブモジュールとして取り込んでいます。Read the "
+"Docsの翻訳プロジェクトがこれをビルドし、https://typsphinx.readthedocs.io/ja/latest/ "
+"で公開しています。"
 
 #: ../../source/contributing.rst:308
 msgid "To work on the translation:"
-msgstr ""
+msgstr "翻訳に取り組むには、次のようにします："
 
 #: ../../source/contributing.rst:322
 msgid ""
 "If you already cloned without ``--recurse-submodules``, run ``git "
 "submodule update --init`` before ``make locale-update``."
 msgstr ""
+"``--recurse-submodules`` を付けずにクローンした場合は、``make locale-update`` の前に ``git "
+"submodule update --init`` を実行してください。"
 
 #: ../../source/contributing.rst:325
-msgid "Open a pull request in the translations repository with your changes."
-msgstr ""
+msgid ""
+"Open a pull request in the translations repository with your changes."
+msgstr "変更は、翻訳リポジトリへのプルリクエストとして送ってください。"
 
 #: ../../source/contributing.rst:327
 msgid ""
-"Coverage is partial by design: untranslated strings fall back to English,"
-" so a partial translation is a working site rather than a broken one."
-msgstr ""
+"Coverage is partial by design: untranslated strings fall back to English, "
+"so a partial translation is a working site rather than a broken one."
+msgstr "翻訳は部分的でもよい設計です。未翻訳の文字列は英語で表示されるため、翻訳が途中でもサイトは壊れず、問題なく機能します。"
 
 #: ../../source/contributing.rst:331
 msgid "Community"
-msgstr ""
+msgstr "コミュニティ"
 
 #: ../../source/contributing.rst:333
 msgid "**GitHub**: https://github.com/YuSabo90002/typsphinx"
-msgstr ""
+msgstr "**GitHub**: https://github.com/YuSabo90002/typsphinx"
 
 #: ../../source/contributing.rst:334
 msgid "**Issues**: https://github.com/YuSabo90002/typsphinx/issues"
-msgstr ""
+msgstr "**Issues**: https://github.com/YuSabo90002/typsphinx/issues"
 
 #: ../../source/contributing.rst:335
 msgid "**Discussions**: Use GitHub Discussions for questions"
-msgstr ""
+msgstr "**Discussions**: 質問にはGitHub Discussionsを使用"
 
 #: ../../source/contributing.rst:338
 msgid "Code of Conduct"
-msgstr ""
+msgstr "行動規範"
 
 #: ../../source/contributing.rst:340
 msgid "We follow the Contributor Covenant Code of Conduct:"
-msgstr ""
+msgstr "Contributor Covenantの行動規範に従っています："
 
 #: ../../source/contributing.rst:342
 msgid "Be respectful and inclusive"
-msgstr ""
+msgstr "敬意を払い、誰も排除しない"
 
 #: ../../source/contributing.rst:343
 msgid "Welcome newcomers"
-msgstr ""
+msgstr "新しい参加者を歓迎する"
 
 #: ../../source/contributing.rst:344
 msgid "Focus on constructive feedback"
-msgstr ""
+msgstr "建設的なフィードバックを心がける"
 
 #: ../../source/contributing.rst:345
 msgid "Respect differing viewpoints"
-msgstr ""
+msgstr "異なる意見を尊重する"
 
 #: ../../source/contributing.rst:348
 msgid "License"
-msgstr ""
+msgstr "ライセンス"
 
 #: ../../source/contributing.rst:350
 msgid ""
-"By contributing, you agree that your contributions will be licensed under"
-" the MIT License."
-msgstr ""
+"By contributing, you agree that your contributions will be licensed under "
+"the MIT License."
+msgstr "貢献した時点で、その内容がMITライセンスで提供されることに同意したものとみなされます。"
 
 #: ../../source/contributing.rst:353
 msgid "Thank you for contributing to typsphinx!"
-msgstr ""
+msgstr "typsphinxへの貢献に感謝します。"
 
 #~ msgid "Python 3.9 or later"
 #~ msgstr ""
-

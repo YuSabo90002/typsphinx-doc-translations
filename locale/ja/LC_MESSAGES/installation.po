@@ -10,12 +10,12 @@ msgstr ""
 "POT-Creation-Date: 2026-08-22 09:56+0000\n"
 "PO-Revision-Date: 2025-11-01 21:40+0900\n"
 "Last-Translator: YuSabo <yusabo90002@gmail.com>\n"
-"Language: ja\n"
 "Language-Team: Japanese\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: ../../source/installation.rst:2
@@ -24,17 +24,15 @@ msgstr "インストール"
 
 #: ../../source/installation.rst:5
 msgid "Requirements"
-msgstr "要件"
+msgstr "動作要件"
 
 #: ../../source/installation.rst:7
-#, fuzzy
 msgid "Python 3.12 or later"
-msgstr "Python 3.9以降"
+msgstr "Python 3.12以降"
 
 #: ../../source/installation.rst:8
-#, fuzzy
 msgid "Sphinx 9.1 or later (below 10)"
-msgstr "Sphinx 5.0以降"
+msgstr "Sphinx 9.1以降（10未満）"
 
 #: ../../source/installation.rst:11
 msgid "Installing from PyPI"
@@ -42,11 +40,11 @@ msgstr "PyPIからのインストール"
 
 #: ../../source/installation.rst:13
 msgid "The easiest way to install typsphinx is using pip:"
-msgstr "typsphinxをインストールする最も簡単な方法はpipを使用することです："
+msgstr "typsphinxをインストールする最も簡単な方法は、pipを使うことです："
 
 #: ../../source/installation.rst:19
 msgid "Or using uv (recommended for faster installation):"
-msgstr "またはuv（高速インストールを推奨）を使用："
+msgstr "uvを使うこともできます（より高速にインストールできるため推奨）："
 
 #: ../../source/installation.rst:26
 msgid "Installing from Source"
@@ -58,7 +56,7 @@ msgstr "最新のソースコードからインストールする場合："
 
 #: ../../source/installation.rst:36
 msgid "Or with uv:"
-msgstr "またはuvを使用："
+msgstr "uvを使う場合："
 
 #: ../../source/installation.rst:45
 msgid "Development Installation"
@@ -66,15 +64,15 @@ msgstr "開発用インストール"
 
 #: ../../source/installation.rst:47
 msgid "For development with all dependencies:"
-msgstr "すべての依存関係を含む開発用インストール："
+msgstr "すべての依存関係を含む開発環境を用意する場合："
 
 #: ../../source/installation.rst:55
 msgid "This installs:"
-msgstr "これにより以下がインストールされます："
+msgstr "これにより、以下がインストールされます："
 
 #: ../../source/installation.rst:57
 msgid "All runtime dependencies"
-msgstr "すべてのランタイム依存関係"
+msgstr "すべての実行時依存関係"
 
 #: ../../source/installation.rst:58
 msgid "Testing tools (pytest, pytest-cov)"
@@ -94,7 +92,7 @@ msgstr "インストールの確認"
 
 #: ../../source/installation.rst:65
 msgid "To verify that typsphinx is installed correctly:"
-msgstr "typsphinxが正しくインストールされたことを確認するには："
+msgstr "typsphinxが正しくインストールされたことを確認するには、次のようにします："
 
 #: ../../source/installation.rst:71
 msgid "You should see the version number printed."
@@ -106,7 +104,6 @@ msgstr "次のステップ"
 
 #: ../../source/installation.rst:76
 msgid ""
-"Continue to :doc:`quickstart` to learn how to use typsphinx in your "
-"Sphinx project."
-msgstr "Sphinxプロジェクトでtypsphinxを使用する方法を学ぶには、:doc:`quickstart` に進んでください。"
-
+"Continue to :doc:`quickstart` to learn how to use typsphinx in your Sphinx"
+" project."
+msgstr "Sphinxプロジェクトでtypsphinxを使う方法については、:doc:`quickstart` に進んでください。"
