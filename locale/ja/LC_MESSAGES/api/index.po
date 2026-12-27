@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: typsphinx 0.4.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-26 12:40+0000\n"
+"POT-Creation-Date: 2026-12-27 06:17+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: ja\n"
@@ -149,6 +149,7 @@ msgstr ""
 #: typsphinx.translator.TypstTranslator.add_text:10
 #: typsphinx.translator.TypstTranslator.depart_Text:6
 #: typsphinx.translator.TypstTranslator.depart_abbreviation:19
+#: typsphinx.translator.TypstTranslator.depart_acks:3
 #: typsphinx.translator.TypstTranslator.depart_admonition:3
 #: typsphinx.translator.TypstTranslator.depart_attention:3
 #: typsphinx.translator.TypstTranslator.depart_attribution:6
@@ -300,12 +301,12 @@ msgstr ""
 #: typsphinx.translator.TypstTranslator.visit_enumerated_list:8
 #: typsphinx.translator.TypstTranslator.visit_error:3
 #: typsphinx.translator.TypstTranslator.visit_field:3
-#: typsphinx.translator.TypstTranslator.visit_field_body:36
+#: typsphinx.translator.TypstTranslator.visit_field_body:38
 #: typsphinx.translator.TypstTranslator.visit_field_list:19
 #: typsphinx.translator.TypstTranslator.visit_field_name:5
 #: typsphinx.translator.TypstTranslator.visit_figure:20
 #: typsphinx.translator.TypstTranslator.visit_footnote:14
-#: typsphinx.translator.TypstTranslator.visit_footnote_reference:42
+#: typsphinx.translator.TypstTranslator.visit_footnote_reference:50
 #: typsphinx.translator.TypstTranslator.visit_glossary:13
 #: typsphinx.translator.TypstTranslator.visit_graphviz:37
 #: typsphinx.translator.TypstTranslator.visit_hint:6
@@ -332,7 +333,7 @@ msgstr ""
 #: typsphinx.translator.TypstTranslator.visit_option_group:15
 #: typsphinx.translator.TypstTranslator.visit_option_list:12
 #: typsphinx.translator.TypstTranslator.visit_option_list_item:6
-#: typsphinx.translator.TypstTranslator.visit_paragraph:40
+#: typsphinx.translator.TypstTranslator.visit_paragraph:44
 #: typsphinx.translator.TypstTranslator.visit_pending_xref:17
 #: typsphinx.translator.TypstTranslator.visit_productionlist:15
 #: typsphinx.translator.TypstTranslator.visit_raw:14
@@ -1435,9 +1436,17 @@ msgid ""
 "tests/test_inline_math_after_text_render_gate.py:291."
 msgstr ""
 
+#: of typsphinx.translator.TypstTranslator.visit_paragraph:37
+msgid "A paragraph that holds blocks is split, see :meth:`_paragraph_parts`."
+msgstr ""
+
 #: of typsphinx.translator.TypstTranslator.depart_paragraph:19
-#: typsphinx.translator.TypstTranslator.visit_paragraph:38
+#: typsphinx.translator.TypstTranslator.visit_paragraph:40
 msgid "The paragraph node"
+msgstr ""
+
+#: of typsphinx.translator.TypstTranslator.visit_paragraph:42
+msgid "If the paragraph was split; its parts are written here."
 msgstr ""
 
 #: of typsphinx.translator.TypstTranslator.depart_paragraph:1
@@ -1555,9 +1564,8 @@ msgstr ""
 #: of typsphinx.translator.TypstTranslator.visit_Text:3
 msgid ""
 "Wraps text in text() function for unified code mode. Uses string escaping"
-" (not markup escaping). A code block's text never reaches here: "
-"``visit_literal_block`` emits ``node.astext()`` itself and skips its "
-"children."
+" (not markup escaping). Of a code block, only text inside markup reaches "
+"here, and never with a line end: see ``_code_with_markup``."
 msgstr ""
 
 #: of typsphinx.translator.TypstTranslator.depart_Text:4
@@ -1846,16 +1854,16 @@ msgstr ""
 #: of typsphinx.translator.TypstTranslator.visit_literal_block:36
 msgid ""
 "A captioned block (literal-block-wrapper container) is wrapped as "
-"``figure(EXPR, caption: text(\"ESC_CAPTION\"), kind: raw)``. The figure "
-"carries no label (codly would then emit a hidden per-line figure for "
-"every code line); a ``:name:`` is anchored by the metadata anchor "
-"``visit_container`` emits before the figure."
+"``figure(EXPR, caption: text(\"ESC_CAPTION\"), kind: raw)``, see "
+"``_code_figure``. The figure carries no label (codly would then emit a "
+"hidden per-line figure for every code line); a ``:name:`` is anchored by "
+"the metadata anchor ``visit_container`` emits before the figure."
 msgstr ""
 
 #: of typsphinx.translator.TypstTranslator.visit_literal_block:42
 msgid ""
-"Children are never visited (``SkipNode``): a parsed-literal's inline "
-"markup is flattened to its text, which is all ``raw()`` can carry."
+"The inline markup of a parsed-literal is rendered by "
+"``_code_with_markup``, and the function is ``typsphinx-code``."
 msgstr ""
 
 #: of typsphinx.translator.TypstTranslator.visit_literal_block:45
@@ -2308,14 +2316,30 @@ msgid ""
 "emits the bracket-wrapped, label-attached definition form "
 "`[#footnote({body})<fn-id>]`. There is no space before the label, because"
 " Typst would print it after the mark. In content that Typst can repeat, "
-"only the reuse form below is written and the definition is collected. The"
-" bracket-wrap is required because Typst's `<label>` attachment postfix is"
-" markup-mode syntax and is a parse error as a bare statement inside this "
-"translator's unified `#{ ... }` code-mode wrapper (mirrors visit_figure's"
-" `[#figure(...) <label>]`; 14-RESEARCH.md Verified Mechanism 1)."
+"only the reuse form below is written and the definition is collected."
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:17
+#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:12
+msgid ""
+"A note cited in the body of another one also gets only the reuse form "
+"there, because Typst can drop a footnote inside a footnote near the end "
+"of a page without an error. Its definition stands, hidden, behind the "
+"mark of the outermost note, see :meth:`_footnote_with_inner_notes`, or "
+"behind that note in the collected ones. Each note comes before the notes "
+"cited in it, which gives the numbers of the nested form."
+msgstr ""
+
+#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:19
+#, python-brace-format
+msgid ""
+"The bracket-wrap is required because Typst's `<label>` attachment postfix"
+" is markup-mode syntax and is a parse error as a bare statement inside "
+"this translator's unified `#{ ... }` code-mode wrapper (mirrors "
+"visit_figure's `[#figure(...) <label>]`; 14-RESEARCH.md Verified "
+"Mechanism 1)."
+msgstr ""
+
+#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:25
 msgid ""
 "Every REPEAT reference to an already-emitted id emits the bare reuse form"
 " `footnote(<fn-id>)` -- no bracket-wrap, since `<label>` used as a plain "
@@ -2325,7 +2349,7 @@ msgid ""
 "number/symbol is ever forced."
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:24
+#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:32
 msgid ""
 "A dangling refid (not present in the D-01 index) logs a logger.warning "
 "naming the refid and skips emitting anything -- emitting a footnote"
@@ -2336,20 +2360,20 @@ msgid ""
 " are untouched (D-07)."
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:32
+#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:40
 msgid ""
 "The footnote_reference node's own child (docutils' rendered marker "
 "number, e.g. \"1\"/\"2\") is never rendered -- Typst supplies its own "
 "marker via footnote()'s auto-numbering."
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:36
+#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:44
 msgid ""
 "No depart_footnote_reference is defined: SkipNode guarantees it never "
 "fires."
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:40
+#: of typsphinx.translator.TypstTranslator.visit_footnote_reference:48
 msgid "The footnote_reference node"
 msgstr ""
 
@@ -2930,9 +2954,15 @@ msgstr ""
 
 #: of typsphinx.translator.TypstTranslator.visit_acks:3
 msgid ""
-"Mirrors Sphinx's LaTeX writer: every list item's plain text "
-"(``astext()``, so inline markup is dropped and its text kept), joined by "
-"``, `` in source order, with a trailing ``.``; the children are skipped."
+"The items stand in source order, joined by ``, ``, with a trailing ``.``,"
+" as in Sphinx's LaTeX writer, but with their markup. If an item holds "
+"something that does not fit in a sentence, such as a list, the items are "
+"printed as a bullet list, as in HTML. Items that print nothing are left "
+"out."
+msgstr ""
+
+#: of typsphinx.translator.TypstTranslator.depart_acks:1
+msgid "Depart an acks node whose children were visited."
 msgstr ""
 
 #: of typsphinx.translator.TypstTranslator.unknown_visit:1
@@ -4118,11 +4148,13 @@ msgid ""
 "``nodes.paragraph`` -- the ordinary ``:param:``/ "
 "``:returns:``/``:rtype:`` docstring shape docutils produces (verified by "
 "reading ``sphinx/util/docfields.py``'s ``Field.make_field`` / "
-"``GroupedField.make_field``'s ``can_collapse`` branch: this shape is "
-"ALWAYS exactly one paragraph, never heuristic). Pre-phase this value was "
-"unconditionally wrapped in Typst's block-level ``par(...)``, which starts"
-" a new visual line regardless of any separator -- that is FLD-02's whole "
-"defect. ``_field_body_unwrapped_paragraph`` marks this case so "
+"``GroupedField.make_field``'s ``can_collapse`` branch: the body of a lone"
+" field is always one paragraph. A description of several paragraphs, or "
+"with lists and other blocks, stands in it as a whole, and "
+"``_add_field_parts`` writes it). Pre-phase this value was unconditionally"
+" wrapped in Typst's block-level ``par(...)``, which starts a new visual "
+"line regardless of any separator -- that is FLD-02's whole defect. "
+"``_field_body_unwrapped_paragraph`` marks this case so "
 "``visit_paragraph``/``depart_paragraph`` can skip the ``par({``/``})`` "
 "wrapper for exactly this one paragraph, letting its children dispatch "
 "unmodified through the SAME "
@@ -4130,7 +4162,7 @@ msgid ""
 "inline case already exercises -- no second concat mechanism."
 msgstr ""
 
-#: of typsphinx.translator.TypstTranslator.visit_field_body:30
+#: of typsphinx.translator.TypstTranslator.visit_field_body:32
 msgid ""
 "A multi-value body (multiple ``:param:`` entries collapsed by docutils "
 "into ONE ``field_body`` containing a ``bullet_list``) is neither of the "
@@ -5993,5 +6025,95 @@ msgstr ""
 #~ "today regardless of the wrapper (section"
 #~ " 3.1); this conversion fixes that "
 #~ "byte-identically outside a table."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Wraps text in text() function for "
+#~ "unified code mode. Uses string escaping"
+#~ " (not markup escaping). A code "
+#~ "block's text never reaches here: "
+#~ "``visit_literal_block`` emits ``node.astext()`` "
+#~ "itself and skips its children."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "A captioned block (literal-block-wrapper"
+#~ " container) is wrapped as ``figure(EXPR,"
+#~ " caption: text(\"ESC_CAPTION\"), kind: raw)``."
+#~ " The figure carries no label (codly"
+#~ " would then emit a hidden per-"
+#~ "line figure for every code line); "
+#~ "a ``:name:`` is anchored by the "
+#~ "metadata anchor ``visit_container`` emits "
+#~ "before the figure."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Children are never visited (``SkipNode``): "
+#~ "a parsed-literal's inline markup is "
+#~ "flattened to its text, which is "
+#~ "all ``raw()`` can carry."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The FIRST reference to a given id"
+#~ " renders the footnote body lazily via"
+#~ " the buffer-swap idiom (never "
+#~ "node.astext() -- mirrors depart_caption "
+#~ "above), skipping the footnote node's "
+#~ "leading `label` child (D-06), and emits"
+#~ " the bracket-wrapped, label-attached "
+#~ "definition form `[#footnote({body})<fn-id>]`. "
+#~ "There is no space before the "
+#~ "label, because Typst would print it "
+#~ "after the mark. In content that "
+#~ "Typst can repeat, only the reuse "
+#~ "form below is written and the "
+#~ "definition is collected. The bracket-"
+#~ "wrap is required because Typst's "
+#~ "`<label>` attachment postfix is markup-"
+#~ "mode syntax and is a parse error"
+#~ " as a bare statement inside this "
+#~ "translator's unified `#{ ... }` code-"
+#~ "mode wrapper (mirrors visit_figure's "
+#~ "`[#figure(...) <label>]`; 14-RESEARCH.md Verified"
+#~ " Mechanism 1)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Mirrors Sphinx's LaTeX writer: every "
+#~ "list item's plain text (``astext()``, so"
+#~ " inline markup is dropped and its "
+#~ "text kept), joined by ``, `` in"
+#~ " source order, with a trailing ``.``;"
+#~ " the children are skipped."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "A SECOND case reuses the same "
+#~ "concat context (FLD-02, D-07, 38-EMISSION-"
+#~ "CONTRACT.md section 4.2): a field body"
+#~ " whose ONLY child is a single "
+#~ "``nodes.paragraph`` -- the ordinary "
+#~ "``:param:``/ ``:returns:``/``:rtype:`` docstring "
+#~ "shape docutils produces (verified by "
+#~ "reading ``sphinx/util/docfields.py``'s "
+#~ "``Field.make_field`` / ``GroupedField.make_field``'s "
+#~ "``can_collapse`` branch: this shape is "
+#~ "ALWAYS exactly one paragraph, never "
+#~ "heuristic). Pre-phase this value was "
+#~ "unconditionally wrapped in Typst's block-"
+#~ "level ``par(...)``, which starts a new"
+#~ " visual line regardless of any "
+#~ "separator -- that is FLD-02's whole "
+#~ "defect. ``_field_body_unwrapped_paragraph`` marks "
+#~ "this case so "
+#~ "``visit_paragraph``/``depart_paragraph`` can skip "
+#~ "the ``par({``/``})`` wrapper for exactly "
+#~ "this one paragraph, letting its children"
+#~ " dispatch unmodified through the SAME "
+#~ "``_in_field_body``/``_field_body_has_content`` machinery "
+#~ "the collapsed-inline case already "
+#~ "exercises -- no second concat mechanism."
 #~ msgstr ""
 
