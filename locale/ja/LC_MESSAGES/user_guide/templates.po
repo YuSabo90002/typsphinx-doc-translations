@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: typsphinx 0.4.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 21:50+0000\n"
+"POT-Creation-Date: 2026-12-27 13:47+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: ja\n"
@@ -247,7 +247,7 @@ msgid "mitex"
 msgstr ""
 
 #: ../../source/user_guide/templates.rst:161
-msgid "0.2.7"
+msgid "0.2.8"
 msgstr ""
 
 #: ../../source/user_guide/templates.rst:162
@@ -259,7 +259,7 @@ msgid "gentle-clues"
 msgstr ""
 
 #: ../../source/user_guide/templates.rst:164
-msgid "1.3.1"
+msgid "1.3.3"
 msgstr ""
 
 #: ../../source/user_guide/templates.rst:165
@@ -273,7 +273,7 @@ msgid "diagraph"
 msgstr ""
 
 #: ../../source/user_guide/templates.rst:168
-msgid "0.3.7"
+msgid "0.3.8"
 msgstr ""
 
 #: ../../source/user_guide/templates.rst:169
@@ -759,5 +759,14 @@ msgstr ""
 #~ "and ``lang`` is withheld for the "
 #~ "same reason. See `Configuration-Based "
 #~ "Templates`_ above."
+#~ msgstr ""
+
+#~ msgid "0.2.7"
+#~ msgstr ""
+
+#~ msgid "1.3.1"
+#~ msgstr ""
+
+#~ msgid "0.3.7"
 #~ msgstr ""
 
