@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: typsphinx 0.4.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-22 09:56+0000\n"
+"POT-Creation-Date: 2026-12-27 16:08+0000\n"
 "PO-Revision-Date: 2025-11-01 22:10+0900\n"
 "Last-Translator: YuSabo <yusabo90002@gmail.com>\n"
-"Language-Team: Japanese\n"
 "Language: ja\n"
+"Language-Team: Japanese\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: ../../source/user_guide/builders.rst:2
 msgid "Builders"
@@ -61,8 +61,8 @@ msgid "``typstpdf``"
 msgstr "``typstpdf``"
 
 #: ../../source/user_guide/builders.rst:20
-msgid "``.pdf`` files"
-msgstr "``.pdf`` ファイル"
+msgid "``.pdf`` files, next to the ``.typ`` files"
+msgstr ""
 
 #: ../../source/user_guide/builders.rst:21
 msgid "Direct PDF generation, CI/CD pipelines"
@@ -98,8 +98,7 @@ msgstr ""
 msgid ""
 "Every document in the project gets a content file, whether or not it is "
 "named in ``typst_documents``"
-msgstr ""
-"``typst_documents`` に指定されているかどうかにかかわらず、プロジェクト内のすべての文書についてコンテンツファイルを書き出します"
+msgstr "``typst_documents`` に指定されているかどうかにかかわらず、プロジェクト内のすべての文書についてコンテンツファイルを書き出します"
 
 #: ../../source/user_guide/builders.rst:44
 msgid ""
@@ -110,7 +109,7 @@ msgstr ""
 "を参照してください"
 
 #: ../../source/user_guide/builders.rst:48
-#: ../../source/user_guide/builders.rst:91
+#: ../../source/user_guide/builders.rst:94
 msgid "When to Use"
 msgstr "適した場面"
 
@@ -149,84 +148,87 @@ msgid "typstpdf Builder"
 msgstr "typstpdfビルダー"
 
 #: ../../source/user_guide/builders.rst:74
-msgid ""
-"The ``typstpdf`` builder generates PDF files directly using typst-py."
+msgid "The ``typstpdf`` builder generates PDF files directly using typst-py."
 msgstr "``typstpdf`` ビルダーは、typst-pyを使用してPDFファイルを直接生成します。"
 
 #: ../../source/user_guide/builders.rst:86
-msgid "Generates ``.pdf`` files directly"
-msgstr "``.pdf`` ファイルを直接生成します"
+msgid "Generates one ``.pdf`` file for each ``typst_documents`` entry"
+msgstr ""
 
 #: ../../source/user_guide/builders.rst:87
-msgid "No external tools required"
-msgstr "外部ツールは不要です"
+msgid ""
+"Also writes everything that the ``typst`` builder writes: the ``.typ`` "
+"files, ``_typsphinx/`` and ``_template/``"
+msgstr ""
 
-#: ../../source/user_guide/builders.rst:88
-msgid "Uses typst-py Python bindings"
-msgstr "typst-pyのPythonバインディングを使用します"
+#: ../../source/user_guide/builders.rst:89
+msgid "Compiles with typst-py, so no Typst CLI is needed"
+msgstr ""
 
-#: ../../source/user_guide/builders.rst:93
+#: ../../source/user_guide/builders.rst:90
+msgid ""
+"Typst downloads the packages that the output uses (such as mitex and "
+"codly) during the first build and keeps them in a cache"
+msgstr ""
+
+#: ../../source/user_guide/builders.rst:96
 msgid "You want PDF output immediately"
 msgstr "すぐにPDF出力が必要な場合"
 
-#: ../../source/user_guide/builders.rst:94
+#: ../../source/user_guide/builders.rst:97
 msgid "You're running in CI/CD without Typst CLI"
 msgstr "Typst CLIのないCI/CD環境で実行する場合"
 
-#: ../../source/user_guide/builders.rst:95
-msgid "You want self-contained builds"
-msgstr "自己完結型のビルドが必要な場合"
-
-#: ../../source/user_guide/builders.rst:96
+#: ../../source/user_guide/builders.rst:98
 msgid "You don't need to edit Typst markup"
 msgstr "Typstマークアップを編集する必要がない場合"
 
-#: ../../source/user_guide/builders.rst:99
+#: ../../source/user_guide/builders.rst:101
 msgid "Advantages"
 msgstr "利点"
 
-#: ../../source/user_guide/builders.rst:101
-msgid "**No external dependencies**: Everything runs in Python"
-msgstr "**外部依存なし**: すべてPython内で実行されます"
-
-#: ../../source/user_guide/builders.rst:102
-msgid "**Faster setup**: No need to install Typst CLI"
-msgstr "**素早いセットアップ**: Typst CLIをインストールする必要がありません"
-
 #: ../../source/user_guide/builders.rst:103
-msgid "**Reproducible builds**: Same output across environments"
-msgstr "**再現可能なビルド**: どの環境でも同じ出力が得られます"
+msgid ""
+"**Simple setup**: ``pip install typsphinx`` is enough, without the Typst "
+"CLI"
+msgstr ""
 
 #: ../../source/user_guide/builders.rst:104
-msgid "**CI/CD friendly**: Works in restricted environments"
-msgstr "**CI/CDに適合**: 制限された環境でも動作します"
+msgid "**One command**: ``sphinx-build`` writes the PDF"
+msgstr ""
 
-#: ../../source/user_guide/builders.rst:107
+#: ../../source/user_guide/builders.rst:105
+msgid ""
+"**CI/CD friendly**: Needs only Python, and network access for the Typst "
+"packages that are not in the cache yet"
+msgstr ""
+
+#: ../../source/user_guide/builders.rst:109
 msgid "Configuration"
 msgstr "設定"
 
-#: ../../source/user_guide/builders.rst:109
+#: ../../source/user_guide/builders.rst:111
 msgid "Both builders share the same configuration options in ``conf.py``."
 msgstr "どちらのビルダーも、``conf.py`` の同じ設定オプションを使用します。"
 
-#: ../../source/user_guide/builders.rst:112
+#: ../../source/user_guide/builders.rst:114
 msgid "Document Definitions"
 msgstr "文書の定義"
 
-#: ../../source/user_guide/builders.rst:122
+#: ../../source/user_guide/builders.rst:124
+#, fuzzy
 msgid ""
 "The second tuple element names the **wrapper** file for that entry, and "
-"only the wrapper -- it does not govern the entry's content file. With the "
-"configuration shown above, the builders emit four root-level ``.typ`` "
+"only the wrapper -- it does not govern the entry's content file. With the"
+" configuration shown above, the builders emit four root-level ``.typ`` "
 "files: wrappers ``main.typ`` and ``api-ref.typ``, and content files "
-"``index.typ`` and ``api.typ``, named after the two source documents shown "
-"above. Both entries use the same registry key -- the reserved "
-"``\"typst\"`` key, since neither entry names a fifth element -- so its "
-"bundle is copied once, one directory down under the reserved output "
-"directory, rather than adding a root-level file. Under the ``typstpdf`` "
-"builder only the wrappers become PDFs: ``main.pdf`` and ``api-ref.pdf``, "
-"and no others. See :doc:`output_layout` for the full wrapper/content "
-"contract."
+"``index.typ`` and ``api.typ``, named after the two source documents shown"
+" above. Both entries name the same registry key, the reserved "
+"``\"typst\"``, so its bundle is copied once, one directory down under the"
+" reserved output directory, rather than adding a root-level file. Under "
+"the ``typstpdf`` builder only the wrappers become PDFs: ``main.pdf`` and "
+"``api-ref.pdf``, and no others. See :doc:`output_layout` for the full "
+"wrapper/content contract."
 msgstr ""
 "タプルの2番目の要素は、そのエントリの **ラッパー** "
 "ファイルの名前だけを指定します。エントリのコンテンツファイルには影響しません。上の設定では、出力のルートに4つの ``.typ`` "
@@ -237,101 +239,101 @@ msgstr ""
 " ビルダーでPDFになるのはラッパーだけです。つまり ``main.pdf`` と ``api-ref.pdf`` "
 "だけが生成されます。ラッパーとコンテンツファイルの取り決めの全体は、:doc:`output_layout` を参照してください。"
 
-#: ../../source/user_guide/builders.rst:135
+#: ../../source/user_guide/builders.rst:136
 msgid "Builder-Specific Options"
 msgstr "ビルダー固有のオプション"
 
-#: ../../source/user_guide/builders.rst:137
+#: ../../source/user_guide/builders.rst:138
 msgid ""
 "There are no builder-specific options currently. All ``typst_*`` "
 "configuration options apply to both builders."
 msgstr "現在、ビルダー固有のオプションはありません。``typst_*`` 設定オプションは、すべて両方のビルダーに適用されます。"
 
-#: ../../source/user_guide/builders.rst:141
+#: ../../source/user_guide/builders.rst:142
 msgid "Choosing a Builder"
 msgstr "ビルダーの選択"
 
-#: ../../source/user_guide/builders.rst:143
+#: ../../source/user_guide/builders.rst:144
 msgid "Use ``typst`` if:"
 msgstr "``typst`` が適しているのは、次のような場合です："
 
-#: ../../source/user_guide/builders.rst:145
+#: ../../source/user_guide/builders.rst:146
 msgid "You want to customize the generated Typst code"
 msgstr "生成されたTypstコードをカスタマイズしたい場合"
 
-#: ../../source/user_guide/builders.rst:146
+#: ../../source/user_guide/builders.rst:147
 msgid "You need specific Typst CLI features"
 msgstr "Typst CLIの特定の機能が必要な場合"
 
-#: ../../source/user_guide/builders.rst:147
+#: ../../source/user_guide/builders.rst:148
 msgid "You're learning Typst and want to see the markup"
 msgstr "Typstを学習中で、マークアップを確認したい場合"
 
-#: ../../source/user_guide/builders.rst:149
+#: ../../source/user_guide/builders.rst:150
 msgid "Use ``typstpdf`` if:"
 msgstr "``typstpdf`` が適しているのは、次のような場合です："
 
-#: ../../source/user_guide/builders.rst:151
+#: ../../source/user_guide/builders.rst:152
 msgid "You just want PDF output"
 msgstr "PDF出力だけが必要な場合"
 
-#: ../../source/user_guide/builders.rst:152
+#: ../../source/user_guide/builders.rst:153
 msgid "You're building in CI/CD"
 msgstr "CI/CDでビルドする場合"
 
-#: ../../source/user_guide/builders.rst:153
+#: ../../source/user_guide/builders.rst:154
 msgid "You want the simplest workflow"
 msgstr "最もシンプルなワークフローを求める場合"
 
-#: ../../source/user_guide/builders.rst:154
+#: ../../source/user_guide/builders.rst:155
 msgid "You don't need to edit Typst code"
 msgstr "Typstコードを編集する必要がない場合"
 
-#: ../../source/user_guide/builders.rst:157
+#: ../../source/user_guide/builders.rst:158
 msgid "Common Workflow"
 msgstr "一般的なワークフロー"
 
-#: ../../source/user_guide/builders.rst:160
+#: ../../source/user_guide/builders.rst:161
 msgid "Development"
 msgstr "開発"
 
-#: ../../source/user_guide/builders.rst:162
+#: ../../source/user_guide/builders.rst:163
 msgid "During development, use ``typstpdf`` for quick feedback:"
 msgstr "開発中は、結果をすぐに確認できる ``typstpdf`` を使用します："
 
-#: ../../source/user_guide/builders.rst:172
+#: ../../source/user_guide/builders.rst:173
 msgid "Production"
 msgstr "本番"
 
-#: ../../source/user_guide/builders.rst:174
+#: ../../source/user_guide/builders.rst:175
 msgid "For production, you can use either builder:"
 msgstr "本番用には、どちらのビルダーも使用できます："
 
-#: ../../source/user_guide/builders.rst:188
+#: ../../source/user_guide/builders.rst:189
 msgid "CI/CD"
 msgstr "CI/CD"
 
-#: ../../source/user_guide/builders.rst:190
+#: ../../source/user_guide/builders.rst:191
 msgid "In CI/CD, ``typstpdf`` is recommended for simplicity:"
 msgstr "CI/CDでは、シンプルな ``typstpdf`` を推奨します："
 
-#: ../../source/user_guide/builders.rst:200
+#: ../../source/user_guide/builders.rst:201
 msgid "See Also"
 msgstr "関連項目"
 
-#: ../../source/user_guide/builders.rst:202
+#: ../../source/user_guide/builders.rst:203
 msgid ":doc:`output_layout` - The wrapper/content output contract"
 msgstr ":doc:`output_layout` - ラッパーとコンテンツファイルの出力に関する取り決め"
 
-#: ../../source/user_guide/builders.rst:203
+#: ../../source/user_guide/builders.rst:204
 msgid ":doc:`configuration` - Configuration options"
 msgstr ":doc:`configuration` - 設定オプション"
 
-#: ../../source/user_guide/builders.rst:204
+#: ../../source/user_guide/builders.rst:205
 msgid ":doc:`templates` - Customizing templates"
 msgstr ":doc:`templates` - テンプレートのカスタマイズ"
 
-#: ../../source/user_guide/builders.rst:205
+#: ../../source/user_guide/builders.rst:206
 msgid ":doc:`/examples/basic` - Basic usage examples"
 msgstr ":doc:`/examples/basic` - 基本的な使用例"
 
@@ -345,25 +347,67 @@ msgstr ":doc:`/examples/basic` - 基本的な使用例"
 #~ msgstr "``.typ`` ファイルを生成した後、Typst CLIでコンパイルします："
 
 #~ msgid ""
-#~ "The second tuple element is the output filename stem, and it governs both "
-#~ "the emitted ``.typ`` file and the compiled ``.pdf`` (under the "
-#~ "``typstpdf`` builder). With the configuration shown above, the builders "
-#~ "therefore emit ``main.typ`` / ``main.pdf`` and ``api-ref.typ`` / ``api-"
-#~ "ref.pdf`` -- not ``index.typ`` / ``index.pdf`` or ``api.typ`` / "
-#~ "``api.pdf``. The CLI walkthroughs elsewhere on this page assume the "
-#~ "default identity configuration, where the source name and the target name "
-#~ "agree, so their docname-named artifacts are correct for that "
+#~ "The second tuple element is the "
+#~ "output filename stem, and it governs "
+#~ "both the emitted ``.typ`` file and "
+#~ "the compiled ``.pdf`` (under the "
+#~ "``typstpdf`` builder). With the configuration"
+#~ " shown above, the builders therefore "
+#~ "emit ``main.typ`` / ``main.pdf`` and "
+#~ "``api-ref.typ`` / ``api-ref.pdf`` -- "
+#~ "not ``index.typ`` / ``index.pdf`` or "
+#~ "``api.typ`` / ``api.pdf``. The CLI "
+#~ "walkthroughs elsewhere on this page "
+#~ "assume the default identity configuration, "
+#~ "where the source name and the "
+#~ "target name agree, so their docname-"
+#~ "named artifacts are correct for that "
 #~ "configuration."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "The second tuple element names the **wrapper** file for that entry, and "
-#~ "only the wrapper -- it does not govern the entry's content file. With the "
-#~ "configuration shown above, the builders emit five ``.typ`` files: wrappers"
-#~ " ``main.typ`` and ``api-ref.typ``, content files ``index.typ`` and "
-#~ "``api.typ``, named after the two source documents shown above, and "
-#~ "``_template.typ``, which both wrappers import. Under the ``typstpdf`` "
-#~ "builder only the wrappers become PDFs: ``main.pdf`` and ``api-ref.pdf``, "
-#~ "and no others. See :doc:`output_layout` for the full wrapper/content "
-#~ "contract."
+#~ "The second tuple element names the "
+#~ "**wrapper** file for that entry, and "
+#~ "only the wrapper -- it does not"
+#~ " govern the entry's content file. "
+#~ "With the configuration shown above, the"
+#~ " builders emit five ``.typ`` files: "
+#~ "wrappers ``main.typ`` and ``api-ref.typ``, "
+#~ "content files ``index.typ`` and ``api.typ``,"
+#~ " named after the two source documents"
+#~ " shown above, and ``_template.typ``, which"
+#~ " both wrappers import. Under the "
+#~ "``typstpdf`` builder only the wrappers "
+#~ "become PDFs: ``main.pdf`` and ``api-"
+#~ "ref.pdf``, and no others. See "
+#~ ":doc:`output_layout` for the full "
+#~ "wrapper/content contract."
 #~ msgstr ""
+
+#~ msgid "``.pdf`` files"
+#~ msgstr "``.pdf`` ファイル"
+
+#~ msgid "Generates ``.pdf`` files directly"
+#~ msgstr "``.pdf`` ファイルを直接生成します"
+
+#~ msgid "No external tools required"
+#~ msgstr "外部ツールは不要です"
+
+#~ msgid "Uses typst-py Python bindings"
+#~ msgstr "typst-pyのPythonバインディングを使用します"
+
+#~ msgid "You want self-contained builds"
+#~ msgstr "自己完結型のビルドが必要な場合"
+
+#~ msgid "**No external dependencies**: Everything runs in Python"
+#~ msgstr "**外部依存なし**: すべてPython内で実行されます"
+
+#~ msgid "**Faster setup**: No need to install Typst CLI"
+#~ msgstr "**素早いセットアップ**: Typst CLIをインストールする必要がありません"
+
+#~ msgid "**Reproducible builds**: Same output across environments"
+#~ msgstr "**再現可能なビルド**: どの環境でも同じ出力が得られます"
+
+#~ msgid "**CI/CD friendly**: Works in restricted environments"
+#~ msgstr "**CI/CDに適合**: 制限された環境でも動作します"
+

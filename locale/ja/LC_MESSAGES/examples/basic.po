@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: typsphinx 0.4.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-11-01 21:21+0900\n"
+"POT-Creation-Date: 2026-12-27 16:08+0000\n"
 "PO-Revision-Date: 2025-11-01 22:20+0900\n"
 "Last-Translator: YuSabo <yusabo90002@gmail.com>\n"
-"Language-Team: Japanese\n"
 "Language: ja\n"
+"Language-Team: Japanese\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: ../../source/examples/basic.rst:2
 msgid "Basic Examples"
@@ -34,14 +34,14 @@ msgstr "最小限の設定"
 msgid "The simplest possible setup:"
 msgstr "最もシンプルな設定です："
 
-#: ../../source/examples/basic.rst:11 ../../source/examples/basic.rst:212
+#: ../../source/examples/basic.rst:11 ../../source/examples/basic.rst:213
 msgid "**conf.py**:"
 msgstr "**conf.py**:"
 
 #: ../../source/examples/basic.rst:23 ../../source/examples/basic.rst:48
-#: ../../source/examples/basic.rst:70 ../../source/examples/basic.rst:93
-#: ../../source/examples/basic.rst:121 ../../source/examples/basic.rst:141
-#: ../../source/examples/basic.rst:169 ../../source/examples/basic.rst:230
+#: ../../source/examples/basic.rst:71 ../../source/examples/basic.rst:94
+#: ../../source/examples/basic.rst:122 ../../source/examples/basic.rst:142
+#: ../../source/examples/basic.rst:170 ../../source/examples/basic.rst:228
 msgid "**index.rst**:"
 msgstr "**index.rst**:"
 
@@ -59,69 +59,78 @@ msgstr "数式を記述します："
 
 #: ../../source/examples/basic.rst:63
 msgid ""
-"The math is automatically rendered using mitex (LaTeX) or native Typst "
-"math."
-msgstr "数式は、mitex（LaTeX）またはTypstネイティブの数式によって自動的に描画されます。"
+"The math is LaTeX and is rendered with the mitex package. For Typst's own"
+" math syntax, see the Native Typst Math section of "
+":doc:`/user_guide/configuration`."
+msgstr ""
 
-#: ../../source/examples/basic.rst:66
+#: ../../source/examples/basic.rst:67
 msgid "Code Blocks"
 msgstr "コードブロック"
 
-#: ../../source/examples/basic.rst:68
+#: ../../source/examples/basic.rst:69
 msgid "Add syntax-highlighted code:"
 msgstr "シンタックスハイライト付きのコードを追加します："
 
-#: ../../source/examples/basic.rst:86
+#: ../../source/examples/basic.rst:87
 msgid "Code is highlighted using the codly package."
 msgstr "コードはcodlyパッケージでハイライト表示されます。"
 
-#: ../../source/examples/basic.rst:89
+#: ../../source/examples/basic.rst:90
 msgid "Tables"
 msgstr "表"
 
-#: ../../source/examples/basic.rst:91
+#: ../../source/examples/basic.rst:92
 msgid "Create tables:"
 msgstr "表を作成します："
 
-#: ../../source/examples/basic.rst:117
+#: ../../source/examples/basic.rst:118
 msgid "Images"
 msgstr "画像"
 
-#: ../../source/examples/basic.rst:119
+#: ../../source/examples/basic.rst:120
 msgid "Include images:"
 msgstr "画像を挿入します："
 
 #: ../../source/examples/basic.rst:134
-msgid "Make sure to create a ``_static/`` directory for your images."
-msgstr "画像用の ``_static/`` ディレクトリを必ず作成してください。"
+msgid ""
+"The path is relative to the document, so ``diagram.png`` lies in a "
+"directory ``_static/`` next to ``index.rst``. Typst writes \"Figure 1:\" "
+"before the caption."
+msgstr ""
 
-#: ../../source/examples/basic.rst:137
+#: ../../source/examples/basic.rst:138
 msgid "Cross-References"
 msgstr "相互参照"
 
-#: ../../source/examples/basic.rst:139
+#: ../../source/examples/basic.rst:140
 msgid "Link to sections and documents:"
 msgstr "セクションや文書へリンクします："
 
-#: ../../source/examples/basic.rst:157
+#: ../../source/examples/basic.rst:158
 msgid "**Another file (api.rst)**:"
 msgstr "**別のファイル（api.rst）**:"
 
-#: ../../source/examples/basic.rst:167
+#: ../../source/examples/basic.rst:168
 msgid "Lists and Admonitions"
 msgstr "リストと注意書き（admonition）"
 
-#: ../../source/examples/basic.rst:197
+#: ../../source/examples/basic.rst:198
 msgid "Complete Basic Example"
 msgstr "完全な基本例"
 
-#: ../../source/examples/basic.rst:199
+#: ../../source/examples/basic.rst:200
 msgid "Here's a complete minimal project:"
 msgstr "最小限のプロジェクト全体は次のとおりです："
 
-#: ../../source/examples/basic.rst:201
+#: ../../source/examples/basic.rst:202
 msgid "**Directory structure**:"
 msgstr "**ディレクトリ構造**:"
+
+#: ../../source/examples/basic.rst:251
+#, fuzzy
+msgid "**usage.rst**:"
+msgstr "**index.rst**:"
 
 #: ../../source/examples/basic.rst:264
 msgid "**Build and view**:"
@@ -142,3 +151,12 @@ msgstr "すべてのオプションについては、:doc:`/user_guide/configura
 #: ../../source/examples/basic.rst:276
 msgid "Learn about :doc:`/user_guide/templates` for customization"
 msgstr "カスタマイズについては、:doc:`/user_guide/templates` を参照してください"
+
+#~ msgid ""
+#~ "The math is automatically rendered using"
+#~ " mitex (LaTeX) or native Typst math."
+#~ msgstr "数式は、mitex（LaTeX）またはTypstネイティブの数式によって自動的に描画されます。"
+
+#~ msgid "Make sure to create a ``_static/`` directory for your images."
+#~ msgstr "画像用の ``_static/`` ディレクトリを必ず作成してください。"
+

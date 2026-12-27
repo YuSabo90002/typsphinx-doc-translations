@@ -7,15 +7,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: typsphinx 0.4.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 21:50+0000\n"
+"POT-Creation-Date: 2026-12-27 16:08+0000\n"
 "PO-Revision-Date: 2025-11-01 22:05+0900\n"
 "Last-Translator: YuSabo <yusabo90002@gmail.com>\n"
-"Language-Team: Japanese\n"
 "Language: ja\n"
+"Language-Team: Japanese\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/user_guide/configuration.rst:2
@@ -23,8 +23,7 @@ msgid "Configuration"
 msgstr "設定"
 
 #: ../../source/user_guide/configuration.rst:4
-msgid ""
-"This page documents all configuration options available for typsphinx."
+msgid "This page documents all configuration options available for typsphinx."
 msgstr "このページでは、typsphinxで利用できるすべての設定オプションについて説明します。"
 
 #: ../../source/user_guide/configuration.rst:7
@@ -89,12 +88,12 @@ msgid ""
 "honoured relative to the output directory: a target of "
 "``\"manuals/guide.typ\"`` writes the wrapper to ``manuals/guide.typ`` "
 "under the output directory. Three shapes are still refused, each with a "
-"build warning and a basename fallback written at the output root instead: "
-"a target with a ``..`` path segment, an absolute target, and a drive-"
-"qualified target -- the drive-qualified check is a pure string-shape test,"
-" so a Windows-shaped target (``\"C:manual\"``) is refused identically on "
-"every platform. See :doc:`output_layout` for worked examples of both the "
-"honoured-path and the refused shapes."
+"build warning and a basename fallback written at the output root instead:"
+" a target with a ``..`` path segment, an absolute target, and a drive-"
+"qualified target -- the drive-qualified check is a pure string-shape "
+"test, so a Windows-shaped target (``\"C:manual\"``) is refused "
+"identically on every platform. See :doc:`output_layout` for worked "
+"examples of both the honoured-path and the refused shapes."
 msgstr ""
 "**ラッパーの出力ターゲット**: エントリの **ラッパー** "
 "ファイルだけの名前を指定します。エントリのコンテンツファイルには影響せず、そちらはエントリのソースのdocnameに基づいて別に書き出されます。末尾に文字どおり"
@@ -109,9 +108,9 @@ msgstr ""
 msgid ""
 "**Document title** -- the entry's own value is used when present, "
 "including an empty string, which renders as an empty title: an empty "
-"string is a *value*, not a signal to fall back. When the element is absent"
-" or ``None``, typsphinx falls back to ``project``. A non-``str`` value "
-"emits a build warning and then falls back to ``project`` as well."
+"string is a *value*, not a signal to fall back. When the element is "
+"absent or ``None``, typsphinx falls back to ``project``. A non-``str`` "
+"value emits a build warning and then falls back to ``project`` as well."
 msgstr ""
 "**文書のタイトル**: エントリ自身の値があれば、それが使われます。空文字列も同様で、空のタイトルとして描画されます。空文字列は1つの *値* "
 "であり、フォールバックの合図ではありません。要素がないか ``None`` の場合、typsphinxは ``project`` "
@@ -120,20 +119,20 @@ msgstr ""
 #: ../../source/user_guide/configuration.rst:65
 msgid ""
 "**Author** -- resolved the same way as the title: a present value wins "
-"(including ``\"\"``); an absent, ``None``, or non-``str`` value falls back"
-" to ``author``, with a build warning for the non-``str`` case. Whether "
-"this resolved value reaches the template's ``authors`` parameter is "
-"settled by whether the active parameter mapping sends ``\"author\"`` to "
-"the template parameter named ``authors``, which is what the default "
+"(including ``\"\"``); an absent, ``None``, or non-``str`` value falls "
+"back to ``author``, with a build warning for the non-``str`` case. "
+"Whether this resolved value reaches the template's ``authors`` parameter "
+"is settled by whether the active parameter mapping sends ``\"author\"`` "
+"to the template parameter named ``authors``, which is what the default "
 "mapping does. `Author Information`_ below states the full mapping rule, "
-"including the two cases this summary does not cover: a mapping that sends "
-"``\"author\"`` to a different parameter, and a mapping that sends a "
+"including the two cases this summary does not cover: a mapping that sends"
+" ``\"author\"`` to a different parameter, and a mapping that sends a "
 "different key to ``authors``. That mapping-stage outcome is itself "
-"subordinate to whether ``typst_template_function``'s dict-form ``params`` "
-"is declared at all -- a user who has named both the template function and "
-"its arguments has already made a more specific decision than either, and "
-"when ``params`` is present it is the *complete* parameter set, discarding "
-"whatever the mapping stage produced."
+"subordinate to whether ``typst_template_function``'s dict-form ``params``"
+" is declared at all -- a user who has named both the template function "
+"and its arguments has already made a more specific decision than either, "
+"and when ``params`` is present it is the *complete* parameter set, "
+"discarding whatever the mapping stage produced."
 msgstr ""
 "**著者**: タイトルと同じ方法で決まります。値があれば（``\"\"`` を含めて）それが優先され、値がない場合、``None`` "
 "の場合、``str`` 以外の場合は ``author`` にフォールバックします。``str`` "
@@ -153,13 +152,13 @@ msgid ""
 "template, package, and template function through. An absent element [4] "
 "resolves to the reserved ``\"typst\"`` registry key, which typsphinx "
 "synthesizes on every build from the global ``typst_template`` / "
-"``typst_template_package`` / ``typst_template_function`` settings -- so a "
-"four-element entry and a five-element entry naming ``\"typst\"`` behave "
-"identically. The lookup is exact string equality and is never case-folded:"
-" a registry declaring ``\"Paper\"`` does not satisfy an entry naming "
-"``\"paper\"``. See `Per-Document Templates`_ below for the registry "
-"itself, including what happens when a named key is not registered. Real "
-"five-element tuples already exist in this repository -- "
+"``typst_template_package`` / ``typst_template_function`` settings -- so a"
+" four-element entry and a five-element entry naming ``\"typst\"`` behave "
+"identically. The lookup is exact string equality and is never case-"
+"folded: a registry declaring ``\"Paper\"`` does not satisfy an entry "
+"naming ``\"paper\"``. See `Per-Document Templates`_ below for the "
+"registry itself, including what happens when a named key is not "
+"registered. Real five-element tuples already exist in this repository -- "
 "``docs/source/conf.py`` and both ``examples/charged-ieee`` configs "
 "(``approach1`` and ``approach2``) all set one -- so this is not merely a "
 "hypothetical shape."
@@ -171,8 +170,8 @@ msgstr ""
 "の設定から、typsphinxがビルドのたびに内部で生成します。そのため、4要素のエントリと、``\"typst\"`` "
 "を指定した5要素のエントリは同じ動作になります。キーの照合は文字列の完全一致で、大文字と小文字は常に区別されます。レジストリで "
 "``\"Paper\"`` を宣言していても、``\"paper\"`` "
-"を指定したエントリには一致しません。レジストリ自体については、指定したキーが登録されていない場合の動作も含めて、下の `文書ごとのテンプレート`_ "
-"を参照してください。5要素のタプルはこのリポジトリで実際に使われています。``docs/source/conf.py`` "
+"を指定したエントリには一致しません。レジストリ自体については、指定したキーが登録されていない場合の動作も含めて、下の `文書ごとのテンプレート`_"
+" を参照してください。5要素のタプルはこのリポジトリで実際に使われています。``docs/source/conf.py`` "
 "と、``examples/charged-ieee`` の2つの設定（``approach1`` と "
 "``approach2``）は、いずれも5番目の要素を指定しています。単なる仮定の形ではありません。 # noqa"
 
@@ -188,15 +187,21 @@ msgstr "テンプレート関数"
 msgid "Specify the Typst template function:"
 msgstr "Typstのテンプレート関数を指定します："
 
-#: ../../source/user_guide/configuration.rst:119
+#: ../../source/user_guide/configuration.rst:123
+msgid ""
+"``params`` holds **all** arguments of the function. typsphinx adds none, "
+"so name the title and the authors there too."
+msgstr ""
+
+#: ../../source/user_guide/configuration.rst:127
 msgid "Custom Template File"
 msgstr "カスタムテンプレートファイル"
 
-#: ../../source/user_guide/configuration.rst:121
+#: ../../source/user_guide/configuration.rst:129
 msgid "Use a custom Typst template file:"
 msgstr "独自のTypstテンプレートファイルを使用します："
 
-#: ../../source/user_guide/configuration.rst:127
+#: ../../source/user_guide/configuration.rst:135
 msgid ""
 "The template file should define a ``project`` function (or the function "
 "specified in ``typst_template_function``)."
@@ -204,7 +209,7 @@ msgstr ""
 "テンプレートファイルでは、``project`` 関数（または ``typst_template_function`` "
 "で指定した関数）を定義してください。"
 
-#: ../../source/user_guide/configuration.rst:130
+#: ../../source/user_guide/configuration.rst:138
 msgid ""
 "The template's own directory must not also be named in Sphinx's own "
 "``templates_path`` -- since the whole bundle directory is copied to the "
@@ -216,16 +221,15 @@ msgstr ""
 "にも指定してはいけません。バンドルのディレクトリ全体が出力にコピーされるため、プロジェクトのSphinxテンプレートディレクトリまでビルド出力に公開されてしまいます。このリポジトリが"
 " ``_typst/`` を使っているのは、まさにこのためです。"
 
-#: ../../source/user_guide/configuration.rst:137
+#: ../../source/user_guide/configuration.rst:145
 msgid "Template Parameter Mapping"
 msgstr "テンプレートパラメーターのマッピング"
 
-#: ../../source/user_guide/configuration.rst:139
-msgid ""
-"``typst_template_mapping`` maps Sphinx metadata to template parameters:"
+#: ../../source/user_guide/configuration.rst:147
+msgid "``typst_template_mapping`` maps Sphinx metadata to template parameters:"
 msgstr "``typst_template_mapping`` は、Sphinxのメタデータをテンプレートパラメーターに対応付けます："
 
-#: ../../source/user_guide/configuration.rst:149
+#: ../../source/user_guide/configuration.rst:158
 msgid ""
 "Keys are Sphinx metadata names; values are the template parameter names "
 "they map to. When the value is unset, the default mapping sends "
@@ -235,18 +239,35 @@ msgstr ""
 "キーはSphinxのメタデータ名、値は対応するテンプレートパラメーター名です。設定しない場合、既定のマッピングでは ``project`` が "
 "``title`` に、``author`` が ``authors`` に、``release`` が ``date`` に対応付けられます。"
 
-#: ../../source/user_guide/configuration.rst:155
+#: ../../source/user_guide/configuration.rst:163
+msgid ""
+"Other names than these need a template of your own, because the default "
+"template does not know them. The template must also declare ``title``, "
+"``authors``, ``date`` and ``lang``: typsphinx still passes them, and "
+"Typst stops at an argument that a function does not declare. If the "
+"mapping does not name them, ``title`` and ``authors`` are empty and "
+"``date`` is ``none``."
+msgstr ""
+
+#: ../../source/user_guide/configuration.rst:194
+msgid ""
+"This template fits a master document without a toctree and a ``conf.py`` "
+"without ``typst_elements``. Otherwise it needs more parameters; see the "
+"Standard Parameters section of :doc:`templates`."
+msgstr ""
+
+#: ../../source/user_guide/configuration.rst:199
 msgid "Typst Dependencies"
 msgstr "Typstの依存関係"
 
-#: ../../source/user_guide/configuration.rst:157
+#: ../../source/user_guide/configuration.rst:201
 msgid ""
 "Every ``typst`` and ``typstpdf`` build writes one dependencies file, "
 "``<outdir>/_typsphinx/deps.typ``. It holds the Typst Universe package "
-"imports (codly, codly-languages, mitex, gentle-clues and diagraph) and the"
-" ``typsphinx-init`` show function. Every content file and every wrapper "
-"imports it as ``/_typsphinx/deps.typ``; see :doc:`templates` for the full "
-"list of names it exports."
+"imports (codly, codly-languages, mitex, gentle-clues and diagraph) and "
+"the ``typsphinx-init`` show function. Every content file and every "
+"wrapper imports it as ``/_typsphinx/deps.typ``; see :doc:`templates` for "
+"the full list of names it exports."
 msgstr ""
 "``typst`` と ``typstpdf`` のビルドは、毎回1つの依存関係ファイル "
 "``<outdir>/_typsphinx/deps.typ`` を書き出します。このファイルには、Typst "
@@ -255,11 +276,11 @@ msgstr ""
 "が含まれます。すべてのコンテンツファイルとラッパーは、これを ``/_typsphinx/deps.typ`` "
 "としてインポートします。エクスポートされる名前の一覧は :doc:`templates` を参照してください。"
 
-#: ../../source/user_guide/configuration.rst:164
+#: ../../source/user_guide/configuration.rst:208
 msgid "``typst_dependencies`` replaces that generated file with your own:"
 msgstr "``typst_dependencies`` を設定すると、生成されるこのファイルを独自のファイルに置き換えられます："
 
-#: ../../source/user_guide/configuration.rst:174
+#: ../../source/user_guide/configuration.rst:218
 msgid ""
 "**Path rule.** The value is a path relative to the source directory (the "
 "directory holding ``conf.py``), or an absolute path. It is resolved the "
@@ -268,18 +289,18 @@ msgstr ""
 "**パスの規則。** 値には、ソースディレクトリ（``conf.py`` "
 "のあるディレクトリ）からの相対パス、または絶対パスを指定します。``typst_template`` と同じ方法で解決されます。"
 
-#: ../../source/user_guide/configuration.rst:177
+#: ../../source/user_guide/configuration.rst:221
 msgid ""
 "**One global file.** The value applies to the whole build. There is one "
 "dependencies file per build, never one per template or per "
-"``typst_documents`` entry, because every wrapper includes the same shared "
-"content files."
+"``typst_documents`` entry, because every wrapper includes the same shared"
+" content files."
 msgstr ""
 "**全体で1つのファイル。** 値はビルド全体に適用されます。依存関係ファイルは1回のビルドにつき1つで、テンプレートごとや "
 "``typst_documents`` "
 "のエントリごとに分かれることはありません。すべてのラッパーが、共有の同じコンテンツファイルを取り込むためです。"
 
-#: ../../source/user_guide/configuration.rst:181
+#: ../../source/user_guide/configuration.rst:225
 msgid ""
 "**Verbatim copy.** The named file is copied byte-identical to "
 "``<outdir>/_typsphinx/deps.typ``. typsphinx does not read, rewrite or re-"
@@ -288,7 +309,7 @@ msgstr ""
 "**そのままコピー。** 指定したファイルは、バイト単位で同一のまま ``<outdir>/_typsphinx/deps.typ`` "
 "にコピーされます。typsphinxがその内容を読み取ったり、書き換えたり、文字コードを変換したりすることはありません。また、既定のファイルを併せて生成することもありません。"
 
-#: ../../source/user_guide/configuration.rst:184
+#: ../../source/user_guide/configuration.rst:228
 msgid ""
 "**Default when unset.** When the value is ``None`` (the default), "
 "typsphinx generates the default file with the package versions it ships "
@@ -297,7 +318,7 @@ msgstr ""
 "**設定しない場合の既定の動作。** 値が ``None`` "
 "（既定）の場合、typsphinxは、自身が既定として定めるパッケージバージョンで既定のファイルを生成します。"
 
-#: ../../source/user_guide/configuration.rst:187
+#: ../../source/user_guide/configuration.rst:231
 msgid ""
 "**Build stop.** An empty string, a non-string value, or a path that does "
 "not name an existing file stops the build before any ``.typ`` file is "
@@ -308,39 +329,41 @@ msgstr ""
 "ファイルが書き出される前にビルドが停止します。メッセージは ``typst_dependencies:`` "
 "で始まり、設定された値を示します。詳しくは `ビルドが停止する場合`_ を参照してください。 # noqa"
 
-#: ../../source/user_guide/configuration.rst:194
+#: ../../source/user_guide/configuration.rst:238
 msgid ""
 "Only the default package versions are supported. The translator emits "
 "calls written against the APIs of the default versions, so output built "
 "with a replaced ``deps.typ`` is not guaranteed to compile or to render "
 "correctly -- a replaced file is used at your own risk. A replaced file "
-"must still export every name listed in :doc:`templates`, or the generated "
-"``.typ`` files will not compile."
+"must still export every name listed in :doc:`templates`, or the generated"
+" ``.typ`` files will not compile."
 msgstr ""
 "サポートされるのは、既定のパッケージバージョンだけです。トランスレーターは既定のバージョンのAPIに合わせた呼び出しを出力するため、置き換えた "
 "``deps.typ`` "
 "でビルドした出力が、コンパイルできることや正しく描画されることは保証されません。ファイルの置き換えは自己責任で行ってください。置き換えるファイルでも、:doc:`templates`"
 " に記載されたすべての名前をエクスポートする必要があります。そうしないと、生成された ``.typ`` ファイルはコンパイルできません。"
 
-#: ../../source/user_guide/configuration.rst:202
+#: ../../source/user_guide/configuration.rst:246
 msgid "Template Package"
 msgstr "テンプレートパッケージ"
 
-#: ../../source/user_guide/configuration.rst:204
+#: ../../source/user_guide/configuration.rst:248
 msgid "Use a template package from Typst Universe as the document template:"
 msgstr "Typst Universeのテンプレートパッケージを、文書のテンプレートとして使用します："
 
-#: ../../source/user_guide/configuration.rst:211
+#: ../../source/user_guide/configuration.rst:261
+#, fuzzy
 msgid ""
 "The wrapper imports the template function from the package (``#import "
-"\"@preview/charged-ieee:0.1.4\": ieee``) and applies it; with no "
-"``typst_template_function`` the whole package module is imported instead. "
-"The import line is always generated -- there is no setting that replaces "
-"it. ``typst_template_package`` applies only when ``typst_template`` is not"
-" set: an explicit ``typst_template`` wins and the package is ignored, with"
-" a warning. This setting selects a *template*; the packages every "
-"generated file imports (codly, mitex and so on) come from ``deps.typ`` "
-"instead -- see `Typst Dependencies`_ above."
+"\"@preview/charged-ieee:0.1.4\": ieee``) and applies it with the "
+"arguments in ``params``. A package always needs a "
+"``typst_template_function`` that names one of its functions; without it, "
+"the PDF build fails. The import line is always generated -- there is no "
+"setting that replaces it. ``typst_template_package`` applies only when "
+"``typst_template`` is not set: an explicit ``typst_template`` wins and "
+"the package is ignored, with a warning. This setting selects a "
+"*template*; the packages every generated file imports (codly, mitex and "
+"so on) come from ``deps.typ`` instead -- see `Typst Dependencies`_ above."
 msgstr ""
 "ラッパーは、パッケージからテンプレート関数をインポートして（``#import \"@preview/charged-ieee:0.1.4\": "
 "ieee``）適用します。``typst_template_function`` "
@@ -350,14 +373,14 @@ msgstr ""
 "です。生成されるすべてのファイルがインポートするパッケージ（codly、mitexなど）は、代わりに ``deps.typ`` "
 "から読み込まれます。上の `Typstの依存関係`_ を参照してください。 # noqa"
 
-#: ../../source/user_guide/configuration.rst:223
+#: ../../source/user_guide/configuration.rst:274
 msgid ""
-"Before v1.0.0 this setting was named ``typst_package``. The old name still"
-" works in v1.0.0, but every build that sets it prints a warning naming "
-"both names; when both are set, ``typst_template_package`` is used. Rename "
-"the setting in ``conf.py`` to migrate. The ``typst_package_imports`` "
-"setting was removed in v1.0.0: delete it, the template function import is "
-"generated automatically."
+"Before v1.0.0 this setting was named ``typst_package``. The old name "
+"still works in v1.0.0, but every build that sets it prints a warning "
+"naming both names; when both are set, ``typst_template_package`` is used."
+" Rename the setting in ``conf.py`` to migrate. The "
+"``typst_package_imports`` setting was removed in v1.0.0: delete it, the "
+"template function import is generated automatically."
 msgstr ""
 "この設定は、v1.0.0より前は ``typst_package`` "
 "という名前でした。v1.0.0でも古い名前は使えますが、設定しているとビルドのたびに両方の名前を示す警告が表示されます。両方を設定した場合は "
@@ -365,28 +388,34 @@ msgstr ""
 "の設定名を変更してください。``typst_package_imports`` "
 "設定はv1.0.0で削除されました。テンプレート関数のインポートは自動的に生成されるため、この設定は削除してください。"
 
-#: ../../source/user_guide/configuration.rst:231
+#: ../../source/user_guide/configuration.rst:282
 msgid "Template Assets"
 msgstr "テンプレートのアセット"
 
-#: ../../source/user_guide/configuration.rst:233
+#: ../../source/user_guide/configuration.rst:284
+#, fuzzy
 msgid ""
 "Every used template's bundle directory (the resolved template file's own "
-"parent directory) is copied wholesale to the output tree automatically -- "
-"fonts, images, logos, and any other file alongside the template file all "
-"reach the output with no configuration needed."
-msgstr ""
-"使用されるすべてのテンプレートについて、バンドルのディレクトリ（解決されたテンプレートファイルの親ディレクトリ）全体が、自動的に出力ツリーにコピーされます。フォント、画像、ロゴなど、テンプレートファイルと同じ場所にあるすべてのファイルが、設定なしで出力に含まれます。"
+"parent directory) is copied wholesale to the output tree automatically --"
+" images, logos, and any other file alongside the template file all reach "
+"the output with no configuration needed."
+msgstr "使用されるすべてのテンプレートについて、バンドルのディレクトリ（解決されたテンプレートファイルの親ディレクトリ）全体が、自動的に出力ツリーにコピーされます。フォント、画像、ロゴなど、テンプレートファイルと同じ場所にあるすべてのファイルが、設定なしで出力に含まれます。"
 
-#: ../../source/user_guide/configuration.rst:238
+#: ../../source/user_guide/configuration.rst:289
+msgid ""
+"Fonts are an exception: Typst does not look for fonts in this directory. "
+"A font must be installed on the system that builds the PDF."
+msgstr ""
+
+#: ../../source/user_guide/configuration.rst:292
 msgid "See :doc:`templates` for detailed examples."
 msgstr "詳しい例は :doc:`templates` を参照してください。"
 
-#: ../../source/user_guide/configuration.rst:241
+#: ../../source/user_guide/configuration.rst:295
 msgid "Per-Document Templates"
 msgstr "文書ごとのテンプレート"
 
-#: ../../source/user_guide/configuration.rst:243
+#: ../../source/user_guide/configuration.rst:297
 msgid ""
 "Every ``typst_documents`` entry's registry key (element [4], or the "
 "reserved ``\"typst\"`` key when the element is absent) selects a "
@@ -404,7 +433,7 @@ msgstr ""
 "の設定に対応付ける辞書です。これにより、グローバルに設定した1つのテンプレートをすべてのマスター文書に適用するのではなく、マスター文書ごとに異なるTypstテンプレート、Typst"
 " Universeパッケージ、テンプレート関数の引数を使用できます。"
 
-#: ../../source/user_guide/configuration.rst:252
+#: ../../source/user_guide/configuration.rst:306
 msgid ""
 "Setting ``typst_document_templates`` is entirely additive: a ``conf.py`` "
 "that never sets it behaves exactly as before, using only the synthesized "
@@ -413,14 +442,15 @@ msgstr ""
 "``typst_document_templates`` の設定は、機能を追加するだけです。設定していない ``conf.py`` "
 "は、内部で生成される予約キーだけを使い、これまでとまったく同じように動作します。"
 
-#: ../../source/user_guide/configuration.rst:256
+#: ../../source/user_guide/configuration.rst:310
+#, fuzzy
 msgid ""
-"**Definition schema.** A definition is a dict carrying ``template`` "
-"exclusively or ``package`` -- setting both is refused (CONF-15) -- plus an"
-" optional ``template_function``, taking the same string form or dict-"
-"with-``params`` form the `Template Function`_ subsection above already "
-"documents. The reserved key ``typst`` itself may not be declared in "
-"``typst_document_templates`` (CONF-16), because typsphinx owns it."
+"**Definition schema.** A definition is a dict with either ``template`` or"
+" ``package``, not both. A definition with neither of them uses the "
+"default template. ``template_function`` is optional for a template and "
+"required for a package. It has the same forms as `Template Function`_ "
+"above. The key ``typst`` is reserved and may not be declared in "
+"``typst_document_templates``."
 msgstr ""
 "**定義のスキーマ。** 定義は、``template`` と ``package`` "
 "のどちらか一方を持つ辞書です。両方を設定すると拒否されます（CONF-15）。さらに、任意で ``template_function`` "
@@ -428,63 +458,65 @@ msgstr ""
 "``typst`` 自体はtypsphinxが管理するため、``typst_document_templates`` "
 "では宣言できません（CONF-16）。 # noqa"
 
-#: ../../source/user_guide/configuration.rst:263
+#: ../../source/user_guide/configuration.rst:317
 msgid ""
-"**Worked example.** ``typst_document_templates`` declaring one key on the "
-"``template`` route, and a ``typst_documents`` list with two entries -- one"
-" resolving to the reserved key, one naming the declared key:"
+"**Worked example.** ``typst_document_templates`` declaring one key on the"
+" ``template`` route, and a ``typst_documents`` list with two entries -- "
+"one resolving to the reserved key, one naming the declared key:"
 msgstr ""
 "**具体例。** ``typst_document_templates`` で ``template`` "
 "を使うキーを1つ宣言し、``typst_documents`` "
 "に2つのエントリを並べた例です。一方のエントリは予約キーに解決され、もう一方は宣言したキーを指定しています："
 
-#: ../../source/user_guide/configuration.rst:280
+#: ../../source/user_guide/configuration.rst:334
+#, fuzzy
 msgid ""
 "The first entry has no element [4], so its wrapper resolves through the "
-"synthesized reserved ``typst`` key -- using whatever ``typst_template`` / "
-"``typst_template_package`` / ``typst_template_function`` are globally "
+"synthesized reserved ``typst`` key -- using whatever ``typst_template`` /"
+" ``typst_template_package`` / ``typst_template_function`` are globally "
 "configured. The second entry's element [4] names ``report``, so its "
 "wrapper instead uses ``report``'s own ``_typst/report.typ`` template, "
-"independent of the global settings. This is the only place the published "
-"documentation shows a non-default registry key."
+"independent of the global settings."
 msgstr ""
 "1つ目のエントリには要素[4]がないため、ラッパーは内部で生成された予約キー ``typst`` "
-"を通じて解決されます。つまり、グローバルに設定された ``typst_template`` / ``typst_template_package``"
-" / ``typst_template_function`` が使われます。2つ目のエントリは要素[4]に ``report`` "
+"を通じて解決されます。つまり、グローバルに設定された ``typst_template`` / "
+"``typst_template_package`` / ``typst_template_function`` "
+"が使われます。2つ目のエントリは要素[4]に ``report`` "
 "を指定しているため、ラッパーはグローバルな設定とは無関係に、``report`` 自身のテンプレート ``_typst/report.typ`` "
 "を使います。公開ドキュメントの中で、既定以外のレジストリキーの例を示しているのはここだけです。"
 
-#: ../../source/user_guide/configuration.rst:288
+#: ../../source/user_guide/configuration.rst:341
 msgid ""
 "**Package route.** A definition may use ``package`` instead of "
 "``template``:"
 msgstr "**パッケージを使う場合。** 定義では、``template`` の代わりに ``package`` を使用できます："
 
-#: ../../source/user_guide/configuration.rst:299
+#: ../../source/user_guide/configuration.rst:363
 msgid ""
-"The wrapper for a key using ``package`` imports the Typst Universe package"
-" directly, matching the shape shown in `Template Package`_ above -- and no"
-" bundle is copied for that key."
+"The wrapper for a key using ``package`` imports the Typst Universe "
+"package directly, matching the shape shown in `Template Package`_ above "
+"-- and no bundle is copied for that key."
 msgstr ""
 "``package`` を使うキーのラッパーは、上の `テンプレートパッケージ`_ で示した形と同じように、Typst "
 "Universeのパッケージを直接インポートします。このキーについては、バンドルはコピーされません。 # noqa"
 
-#: ../../source/user_guide/configuration.rst:303
+#: ../../source/user_guide/configuration.rst:367
 msgid ""
 "**Which bundles reach the output.** Every key some ``typst_documents`` "
 "entry actually names has its bundle -- the resolved template file's own "
 "parent directory -- copied wholesale to the output tree; a key that is "
-"declared but that no entry names is still validated, but its bundle is not"
-" copied. See :doc:`output_layout` for where the copies land. Nothing under"
-" the output directory is ever deleted, so a file removed from a source "
-"bundle can linger at the destination across an incremental rebuild."
+"declared but that no entry names is still validated, but its bundle is "
+"not copied. See :doc:`output_layout` for where the copies land. Nothing "
+"under the output directory is ever deleted, so a file removed from a "
+"source bundle can linger at the destination across an incremental "
+"rebuild."
 msgstr ""
 "**出力に含まれるバンドル。** ``typst_documents`` "
 "のエントリが実際に指定しているすべてのキーについて、バンドル（解決されたテンプレートファイルの親ディレクトリ）全体が出力ツリーにコピーされます。宣言されていてもどのエントリからも指定されていないキーは、検証はされますが、バンドルはコピーされません。コピー先については"
 " :doc:`output_layout` "
 "を参照してください。出力ディレクトリ内のものが削除されることはないため、元のバンドルから削除したファイルが、増分ビルド後もコピー先に残ることがあります。"
 
-#: ../../source/user_guide/configuration.rst:312
+#: ../../source/user_guide/configuration.rst:376
 msgid ""
 "**Empty registry.** An empty ``typst_document_templates`` dict is "
 "accepted, and leaves only the synthesized reserved key -- the same state "
@@ -493,11 +525,11 @@ msgstr ""
 "**空のレジストリ。** 空の辞書を ``typst_document_templates`` "
 "に設定することもできます。その場合は、内部で生成される予約キーだけが残り、値をまったく設定しない場合と同じ状態になります。"
 
-#: ../../source/user_guide/configuration.rst:317
+#: ../../source/user_guide/configuration.rst:381
 msgid "Registry Key Naming Rules"
 msgstr "レジストリキーの命名規則"
 
-#: ../../source/user_guide/configuration.rst:319
+#: ../../source/user_guide/configuration.rst:383
 msgid ""
 "A registry key becomes a directory name under the output tree's reserved "
 "``_template/`` directory, so it must be a single, portable path segment. "
@@ -506,45 +538,45 @@ msgstr ""
 "レジストリキーは、出力ツリーの予約済みディレクトリ ``_template/`` "
 "の下のディレクトリ名になります。そのため、どの環境でも使える単一のパス要素でなければなりません。次の7つの形は、この順にチェックされ、拒否されます："
 
-#: ../../source/user_guide/configuration.rst:327
+#: ../../source/user_guide/configuration.rst:391
 msgid "Rejected key shape"
 msgstr "拒否されるキーの形"
 
-#: ../../source/user_guide/configuration.rst:328
+#: ../../source/user_guide/configuration.rst:392
 msgid "Why"
 msgstr "理由"
 
-#: ../../source/user_guide/configuration.rst:329
+#: ../../source/user_guide/configuration.rst:393
 msgid "Empty or whitespace-only"
 msgstr "空、または空白文字のみ"
 
-#: ../../source/user_guide/configuration.rst:330
+#: ../../source/user_guide/configuration.rst:394
 msgid ""
 "A key becomes a directory name, so it must contain at least one non-"
 "whitespace character."
 msgstr "キーはディレクトリ名になるため、空白以外の文字を1つ以上含む必要があります。"
 
-#: ../../source/user_guide/configuration.rst:332
+#: ../../source/user_guide/configuration.rst:396
 msgid "Exactly ``.`` or ``..``"
 msgstr "``.`` または ``..`` そのもの"
 
-#: ../../source/user_guide/configuration.rst:333
+#: ../../source/user_guide/configuration.rst:397
 msgid ""
 "These are reserved by every filesystem for the current and parent "
 "directory."
 msgstr "どのファイルシステムでも、カレントディレクトリと親ディレクトリのために予約されています。"
 
-#: ../../source/user_guide/configuration.rst:335
+#: ../../source/user_guide/configuration.rst:399
 msgid "Contains a path separator (``/`` or ``\\``)"
 msgstr "パス区切り文字（``/`` または ``\\``）を含むもの"
 
-#: ../../source/user_guide/configuration.rst:336
+#: ../../source/user_guide/configuration.rst:400
 msgid ""
 "A registry key is a single path segment; a separator would split it into "
 "more than one."
 msgstr "レジストリキーは単一のパス要素です。区切り文字があると、複数の要素に分かれてしまいます。"
 
-#: ../../source/user_guide/configuration.rst:338
+#: ../../source/user_guide/configuration.rst:402
 msgid ""
 "A Windows reserved device name, matched case-insensitively against "
 "everything before the first ``.`` -- ``CON.txt`` is reserved, ``ICONIC`` "
@@ -553,110 +585,109 @@ msgstr ""
 "Windowsの予約デバイス名。最初の ``.`` より前の部分全体を、大文字と小文字を区別せずに照合（``CON.txt`` "
 "は予約名に該当し、``ICONIC`` は該当しない）"
 
-#: ../../source/user_guide/configuration.rst:341
+#: ../../source/user_guide/configuration.rst:405
 msgid ""
-"Some of these names cannot be created as an ordinary file or directory on "
-"Windows."
+"Some of these names cannot be created as an ordinary file or directory on"
+" Windows."
 msgstr "これらの名前の一部は、Windowsで通常のファイルやディレクトリとして作成できません。"
 
-#: ../../source/user_guide/configuration.rst:343
+#: ../../source/user_guide/configuration.rst:407
 msgid "Ends with a trailing dot"
 msgstr "末尾がドットのもの"
 
-#: ../../source/user_guide/configuration.rst:344
+#: ../../source/user_guide/configuration.rst:408
 msgid ""
 "Windows silently strips a trailing dot from a directory name, so the "
 "written directory would not match the declared key."
 msgstr "Windowsはディレクトリ名の末尾のドットを警告なしに取り除くため、書き出されたディレクトリが宣言したキーと一致しなくなります。"
 
-#: ../../source/user_guide/configuration.rst:346
+#: ../../source/user_guide/configuration.rst:410
 msgid "Ends with a trailing space"
 msgstr "末尾がスペースのもの"
 
-#: ../../source/user_guide/configuration.rst:347
+#: ../../source/user_guide/configuration.rst:411
 msgid ""
 "Windows silently strips a trailing space from a directory name, for the "
 "same reason."
 msgstr "同じ理由です。Windowsはディレクトリ名の末尾のスペースも警告なしに取り除きます。"
 
-#: ../../source/user_guide/configuration.rst:349
+#: ../../source/user_guide/configuration.rst:413
 msgid "Differs from another declared key only by case"
 msgstr "宣言済みの別のキーと、大文字と小文字の違いしかないもの"
 
-#: ../../source/user_guide/configuration.rst:350
+#: ../../source/user_guide/configuration.rst:414
 msgid ""
 "Two keys that fold to the same directory name would collide when their "
 "bundles are copied to the output tree."
 msgstr "同じディレクトリ名とみなされる2つのキーは、バンドルを出力ツリーにコピーするときに衝突します。"
 
-#: ../../source/user_guide/configuration.rst:353
+#: ../../source/user_guide/configuration.rst:417
 msgid ""
 "The case comparison in the last row folds ``/``/``\\`` separators, "
-"normalizes path shape, then applies Python's ``casefold()`` -- and applies"
-" no Unicode normalization at all, so the composed (NFC) and decomposed "
-"(NFD) spellings of one accented character are two DIFFERENT keys, on every"
-" platform, with no ``sys.platform`` branch."
+"normalizes path shape, then applies Python's ``casefold()`` -- and "
+"applies no Unicode normalization at all, so the composed (NFC) and "
+"decomposed (NFD) spellings of one accented character are two DIFFERENT "
+"keys, on every platform, with no ``sys.platform`` branch."
 msgstr ""
 "最後の行の大文字と小文字の比較では、区切り文字 ``/``/``\\`` を統一し、パスの形を正規化してから、Pythonの "
 "``casefold()`` "
 "を適用します。Unicode正規化は一切行いません。そのため、アクセント付きの同じ文字でも、合成形（NFC）と分解形（NFD）の表記は、2つの「異なる」キーになります。これはすべてのプラットフォームで同じで、``sys.platform``"
 " による分岐はありません。"
 
-#: ../../source/user_guide/configuration.rst:359
+#: ../../source/user_guide/configuration.rst:423
 msgid ""
-"A declared key that folds onto the reserved ``typst`` key the same way is "
-"also refused, before any file is written -- reported by the ``pre-write "
+"A declared key that folds onto the reserved ``typst`` key the same way is"
+" also refused, before any file is written -- reported by the ``pre-write "
 "template path failure(s):`` shape below, not by this key-shape check "
-"itself, since the comparison there is against the synthesized built-in key"
-" rather than another declared key."
+"itself, since the comparison there is against the synthesized built-in "
+"key rather than another declared key."
 msgstr ""
 "同じ比較で予約キー ``typst`` "
 "と同一とみなされるキーを宣言した場合も、ファイルが書き出される前に拒否されます。ただし、このキーの形のチェックではなく、下の表にある ``pre-"
 "write template path failure(s):`` "
 "のエラーとして報告されます。比較の相手が、宣言済みの別のキーではなく、内部で生成された組み込みのキーだからです。"
 
-#: ../../source/user_guide/configuration.rst:365
+#: ../../source/user_guide/configuration.rst:429
 msgid ""
 "The ``typst_documents`` element [4] lookup itself, in contrast, is exact "
-"``str`` equality and is never case-folded, so a key must be spelled in an "
-"entry exactly as it was declared."
+"``str`` equality and is never case-folded, so a key must be spelled in an"
+" entry exactly as it was declared."
 msgstr ""
 "一方、``typst_documents`` の要素[4]によるキーの検索は、``str`` "
 "の完全一致で行われ、大文字と小文字は常に区別されます。エントリでは、宣言したとおりの綴りでキーを指定してください。"
 
-#: ../../source/user_guide/configuration.rst:370
+#: ../../source/user_guide/configuration.rst:434
 msgid "When the Build Stops"
 msgstr "ビルドが停止する場合"
 
-#: ../../source/user_guide/configuration.rst:372
+#: ../../source/user_guide/configuration.rst:436
 msgid ""
 "A misconfigured registry, an unwritable template bundle, or a bad "
 "``typst_dependencies`` value stops the build with an ``ExtensionError``. "
-"The table below identifies each config-caused shape by the leading clause "
-"of the message it raises; column three names what to change."
+"The table below identifies each config-caused shape by the leading clause"
+" of the message it raises; column three names what to change."
 msgstr ""
 "レジストリの設定の誤り、書き込めないテンプレートのバンドル、不正な ``typst_dependencies`` の値があると、ビルドは "
 "``ExtensionError`` "
 "で停止します。次の表では、設定が原因の各エラーを、メッセージの先頭部分で区別しています。3列目は、変更すべき内容です。"
 
-#: ../../source/user_guide/configuration.rst:381
+#: ../../source/user_guide/configuration.rst:445
 msgid "What went wrong"
 msgstr "問題の内容"
 
-#: ../../source/user_guide/configuration.rst:382
+#: ../../source/user_guide/configuration.rst:446
 msgid "What the build says"
 msgstr "ビルドのメッセージ"
 
-#: ../../source/user_guide/configuration.rst:383
+#: ../../source/user_guide/configuration.rst:447
 msgid "What to change"
 msgstr "変更すべき内容"
 
-#: ../../source/user_guide/configuration.rst:384
-msgid ""
-"``typst_document_templates`` is set to a truthy value that is not a dict"
+#: ../../source/user_guide/configuration.rst:448
+msgid "``typst_document_templates`` is set to a truthy value that is not a dict"
 msgstr "``typst_document_templates`` への、辞書ではない真値（truthy）の設定"
 
-#: ../../source/user_guide/configuration.rst:386
+#: ../../source/user_guide/configuration.rst:450
 msgid ""
 "``typst_document_templates must be a dict mapping registry key to "
 "definition,``"
@@ -664,57 +695,55 @@ msgstr ""
 "``typst_document_templates must be a dict mapping registry key to "
 "definition,``"
 
-#: ../../source/user_guide/configuration.rst:387
+#: ../../source/user_guide/configuration.rst:451
 msgid ""
 "Set ``typst_document_templates`` to a dict mapping each registry key to "
 "its own definition."
 msgstr "``typst_document_templates`` に、各レジストリキーをその定義に対応付ける辞書を設定します。"
 
-#: ../../source/user_guide/configuration.rst:389
+#: ../../source/user_guide/configuration.rst:453
+#, fuzzy
 msgid ""
 "One or more registry definitions are invalid -- this single shape "
 "aggregates every per-definition failure into one message: a non-``str`` "
-"key, a rejected key shape, a reserved-key redeclaration (CONF-16), a "
+"key, a rejected key shape, a declaration of the reserved key, a "
 "non-``dict`` definition, a definition setting both ``template`` and "
-"``package`` (CONF-15), a ``template`` value that is neither a path string "
-"nor ``os.PathLike``, a CONF-17 source-tree bundle, or a template file that"
-" does not exist"
+"``package``, a ``template`` value that is neither a path string nor "
+"``os.PathLike``, a template directly in the source directory or in one of"
+" its parent directories, or a template file that does not exist"
 msgstr ""
 "1つ以上の無効なレジストリ定義。定義ごとの問題は、すべてこの形の1つのメッセージにまとめて報告される。対象は、``str`` "
 "以外のキー、拒否される形のキー、予約キーの再宣言（CONF-16）、``dict`` 以外の定義、``template`` と "
-"``package`` の両方を設定した定義（CONF-15）、パス文字列でも ``os.PathLike`` でもない ``template`` "
-"の値、ソースツリーを含むバンドル（CONF-17）、存在しないテンプレートファイル"
+"``package`` の両方を設定した定義（CONF-15）、パス文字列でも ``os.PathLike`` でもない ``template``"
+" の値、ソースツリーを含むバンドル（CONF-17）、存在しないテンプレートファイル"
 
-#: ../../source/user_guide/configuration.rst:397
+#: ../../source/user_guide/configuration.rst:461
 msgid "``invalid definition(s):``"
 msgstr "``invalid definition(s):``"
 
-#: ../../source/user_guide/configuration.rst:398
+#: ../../source/user_guide/configuration.rst:462
 msgid ""
-"See `Registry Key Naming Rules`_ for the key-shape cases; for the others, "
-"correct the named definition's ``template`` or ``package`` value."
+"See `Registry Key Naming Rules`_ for the key-shape cases; for the others,"
+" correct the named definition's ``template`` or ``package`` value."
 msgstr ""
 "キーの形の問題については `レジストリキーの命名規則`_ を参照してください。それ以外の場合は、メッセージが示す定義の ``template`` "
 "または ``package`` の値を修正します。 # noqa"
 
-#: ../../source/user_guide/configuration.rst:401
-msgid ""
-"A ``typst_documents`` entry's element [4] is set to a non-string value"
+#: ../../source/user_guide/configuration.rst:465
+msgid "A ``typst_documents`` entry's element [4] is set to a non-string value"
 msgstr "``typst_documents`` のエントリの要素[4]への、文字列以外の値の設定"
 
-#: ../../source/user_guide/configuration.rst:403
-msgid ""
-"``which is not a string -- registered typst_document_templates keys:``"
-msgstr ""
-"``which is not a string -- registered typst_document_templates keys:``"
+#: ../../source/user_guide/configuration.rst:467
+msgid "``which is not a string -- registered typst_document_templates keys:``"
+msgstr "``which is not a string -- registered typst_document_templates keys:``"
 
-#: ../../source/user_guide/configuration.rst:404
+#: ../../source/user_guide/configuration.rst:468
 msgid ""
-"Set element [4] to a string naming one of the registered keys the message "
-"lists."
+"Set element [4] to a string naming one of the registered keys the message"
+" lists."
 msgstr "要素[4]に、メッセージに列挙された登録済みキーのいずれかを文字列で設定します。"
 
-#: ../../source/user_guide/configuration.rst:406
+#: ../../source/user_guide/configuration.rst:470
 msgid ""
 "A ``typst_documents`` entry names a registry key that was never declared "
 "in ``typst_document_templates``"
@@ -722,7 +751,7 @@ msgstr ""
 "``typst_documents`` のエントリが、``typst_document_templates`` "
 "で宣言されていないレジストリキーを指定"
 
-#: ../../source/user_guide/configuration.rst:408
+#: ../../source/user_guide/configuration.rst:472
 msgid ""
 "``which is not a registered typst_document_templates key -- registered "
 "keys:``"
@@ -730,7 +759,7 @@ msgstr ""
 "``which is not a registered typst_document_templates key -- registered "
 "keys:``"
 
-#: ../../source/user_guide/configuration.rst:409
+#: ../../source/user_guide/configuration.rst:473
 msgid ""
 "Either declare the named key in ``typst_document_templates`` or point "
 "element [4] at one of the registered keys the message lists."
@@ -738,75 +767,74 @@ msgstr ""
 "指定したキーを ``typst_document_templates`` "
 "で宣言するか、要素[4]をメッセージに列挙された登録済みキーのいずれかに変更します。"
 
-#: ../../source/user_guide/configuration.rst:412
+#: ../../source/user_guide/configuration.rst:476
 msgid ""
 "Two things claim the same output path, including the reserved template-"
 "bundle directory"
 msgstr "同じ出力パスの重複使用（予約済みのテンプレートバンドル用ディレクトリとの重複を含む）"
 
-#: ../../source/user_guide/configuration.rst:414
+#: ../../source/user_guide/configuration.rst:478
 msgid "``output path collision(s):``"
 msgstr "``output path collision(s):``"
 
-#: ../../source/user_guide/configuration.rst:415
+#: ../../source/user_guide/configuration.rst:479
 msgid ""
 "Rename one of the colliding wrapper targets, or move a definition out of "
 "the reserved bundle directory."
 msgstr "衝突しているラッパーのターゲットの一方を改名するか、定義を予約済みのバンドル用ディレクトリの外に移します。"
 
-#: ../../source/user_guide/configuration.rst:417
+#: ../../source/user_guide/configuration.rst:481
+#, fuzzy
 msgid ""
 "A used registry key's template path fails validation before anything is "
-"written -- covers both a CONF-17 source-tree bundle and a collision with "
-"Sphinx's own ``templates_path``"
+"written: the template lies directly in the source directory or in one of "
+"its parent directories, or its directory is also named in Sphinx's "
+"``templates_path``"
 msgstr ""
 "使用中のレジストリキーのテンプレートパスが、書き出し前の検証に失敗。ソースツリーを含むバンドル（CONF-17）と、Sphinx自身の "
 "``templates_path`` との衝突の両方が対象"
 
-#: ../../source/user_guide/configuration.rst:420
+#: ../../source/user_guide/configuration.rst:485
+#, fuzzy
 msgid ""
-"``pre-write template path failure(s):`` -- the CONF-17 sub-case "
-"specifically also reports ``put the template in its own subdirectory "
-"(CONF-17, A-01)``"
+"``pre-write template path failure(s):`` -- in the first case the message "
+"also says ``put the template in its own subdirectory (CONF-17, A-01)``"
 msgstr ""
-"``pre-write template path failure(s):`` （CONF-17の場合は、``put the template in"
-" its own subdirectory (CONF-17, A-01)`` も併せて表示）"
+"``pre-write template path failure(s):`` （CONF-17の場合は、``put the template "
+"in its own subdirectory (CONF-17, A-01)`` も併せて表示）"
 
-#: ../../source/user_guide/configuration.rst:422
+#: ../../source/user_guide/configuration.rst:487
 msgid ""
-"Move the template out of ``srcdir`` (or an ancestor of it) and out of any "
-"directory named in Sphinx's ``templates_path`` -- this repository uses "
-"``_typst/``."
+"Put the template in a subdirectory of its own, for example ``_typst/`` in"
+" the source directory, and do not name that directory in "
+"``templates_path``."
 msgstr ""
-"テンプレートを、``srcdir`` （またはその上位ディレクトリ）の直下や、Sphinxの ``templates_path`` "
-"に指定されたディレクトリから、別の場所に移します。このリポジトリでは ``_typst/`` を使っています。"
 
-#: ../../source/user_guide/configuration.rst:425
+#: ../../source/user_guide/configuration.rst:490
 msgid "Two used registry keys resolve to the same bundle destination"
 msgstr "使用中の2つのレジストリキーでの、バンドルのコピー先の重複"
 
-#: ../../source/user_guide/configuration.rst:426
+#: ../../source/user_guide/configuration.rst:491
 msgid "``bundle destination collision(s):``"
 msgstr "``bundle destination collision(s):``"
 
-#: ../../source/user_guide/configuration.rst:427
+#: ../../source/user_guide/configuration.rst:492
 msgid ""
 "Give the colliding keys' definitions distinct template paths so their "
 "bundles do not land at the same ``_template/<key>/`` destination."
-msgstr ""
-"バンドルが同じ ``_template/<key>/`` にコピーされないように、衝突しているキーの定義に別々のテンプレートパスを指定します。"
+msgstr "バンドルが同じ ``_template/<key>/`` にコピーされないように、衝突しているキーの定義に別々のテンプレートパスを指定します。"
 
-#: ../../source/user_guide/configuration.rst:430
+#: ../../source/user_guide/configuration.rst:495
 msgid ""
 "``typst_dependencies`` is set to a value that is neither a string nor "
 "``None``"
 msgstr "``typst_dependencies`` への、文字列でも ``None`` でもない値の設定"
 
-#: ../../source/user_guide/configuration.rst:432
+#: ../../source/user_guide/configuration.rst:497
 msgid "``typst_dependencies: expected a file path (str) or None``"
 msgstr "``typst_dependencies: expected a file path (str) or None``"
 
-#: ../../source/user_guide/configuration.rst:433
+#: ../../source/user_guide/configuration.rst:498
 msgid ""
 "Set ``typst_dependencies`` to a file path string, or to ``None`` to use "
 "the generated default."
@@ -814,58 +842,59 @@ msgstr ""
 "``typst_dependencies`` にファイルパスの文字列を設定します。生成される既定のファイルを使う場合は ``None`` "
 "を設定します。"
 
-#: ../../source/user_guide/configuration.rst:435
+#: ../../source/user_guide/configuration.rst:500
 msgid "``typst_dependencies`` is set to the empty string"
 msgstr "``typst_dependencies`` への空文字列の設定"
 
-#: ../../source/user_guide/configuration.rst:436
+#: ../../source/user_guide/configuration.rst:501
 msgid "``typst_dependencies: empty path``"
 msgstr "``typst_dependencies: empty path``"
 
-#: ../../source/user_guide/configuration.rst:437
+#: ../../source/user_guide/configuration.rst:502
 msgid "Set a file path, or ``None`` to use the generated default."
 msgstr "ファイルパスを設定します。生成される既定のファイルを使う場合は ``None`` を設定します。"
 
-#: ../../source/user_guide/configuration.rst:438
+#: ../../source/user_guide/configuration.rst:503
 msgid "``typst_dependencies`` names a path that does not exist"
 msgstr "``typst_dependencies`` での、存在しないパスの指定"
 
-#: ../../source/user_guide/configuration.rst:439
+#: ../../source/user_guide/configuration.rst:504
 msgid "``typst_dependencies: file not found:``"
 msgstr "``typst_dependencies: file not found:``"
 
-#: ../../source/user_guide/configuration.rst:440
+#: ../../source/user_guide/configuration.rst:505
 msgid ""
 "Correct the path. A relative path is resolved against the source "
 "directory; the message also shows the resolved path."
 msgstr "パスを修正します。相対パスはソースディレクトリを基準に解決されます。メッセージには解決後のパスも表示されます。"
 
-#: ../../source/user_guide/configuration.rst:442
+#: ../../source/user_guide/configuration.rst:507
 msgid ""
-"``typst_dependencies`` names a path that exists but is not a regular file "
-"(for example a directory)"
+"``typst_dependencies`` names a path that exists but is not a regular file"
+" (for example a directory)"
 msgstr "``typst_dependencies`` で、存在するが通常のファイルではないパス（ディレクトリなど）を指定"
 
-#: ../../source/user_guide/configuration.rst:444
+#: ../../source/user_guide/configuration.rst:509
 msgid "``typst_dependencies: not a regular file:``"
 msgstr "``typst_dependencies: not a regular file:``"
 
-#: ../../source/user_guide/configuration.rst:445
+#: ../../source/user_guide/configuration.rst:510
 msgid ""
 "Point ``typst_dependencies`` at the one file to copy, not at its "
 "directory."
 msgstr "``typst_dependencies`` に、ディレクトリではなく、コピーするファイルそのものを指定します。"
 
-#: ../../source/user_guide/configuration.rst:450
+#: ../../source/user_guide/configuration.rst:515
 msgid ""
 "The two remaining shapes report a filesystem failure at copy time, not a "
 "``conf.py`` mistake. ``typst_document_templates: failed to copy the "
-"resolved template for registry key`` means the source template file could "
-"not be read, or the destination could not be written. ``was never copied "
-"from`` means the resolved template file was expected inside its own bundle"
-" directory but never arrived there, so a wrapper naming this key would "
-"import a file that does not exist. Neither names a ``suppress_warnings`` "
-"route, because neither is a warning -- both abort the build."
+"resolved template for registry key`` means the source template file could"
+" not be read, or the destination could not be written. ``was never copied"
+" from`` means the resolved template file was expected inside its own "
+"bundle directory but never arrived there, so a wrapper naming this key "
+"would import a file that does not exist. Neither names a "
+"``suppress_warnings`` route, because neither is a warning -- both abort "
+"the build."
 msgstr ""
 "残りの2つのエラーは、``conf.py`` "
 "の誤りではなく、コピー時のファイルシステムの問題を示します。``typst_document_templates: failed to copy "
@@ -874,25 +903,27 @@ msgstr ""
 "は、解決されたテンプレートファイルがバンドルのディレクトリ内にあるはずなのに、コピーされなかったことを意味します。そのままでは、このキーを指定するラッパーが、存在しないファイルをインポートすることになります。どちらのメッセージにも"
 " ``suppress_warnings`` による抑止方法は示されません。どちらも警告ではなく、ビルドを中断させるエラーだからです。"
 
-#: ../../source/user_guide/configuration.rst:463
+#: ../../source/user_guide/configuration.rst:528
 msgid "Math Rendering"
 msgstr "数式の描画"
 
-#: ../../source/user_guide/configuration.rst:466
+#: ../../source/user_guide/configuration.rst:531
 msgid "mitex Support"
 msgstr "mitexのサポート"
 
-#: ../../source/user_guide/configuration.rst:468
+#: ../../source/user_guide/configuration.rst:533
+#, fuzzy
 msgid ""
-"Math is always rendered from its LaTeX source through the mitex package: "
-"inline math becomes ``mi(`...`)`` and display math becomes "
-"``mitex(`...`)``. No configuration is needed -- mitex is imported by the "
-"generated ``deps.typ``."
+"Math is rendered from its LaTeX source through the mitex package: inline "
+"math becomes ``mi(`...`)`` and display math becomes ``mitex(`...`)``. No "
+"configuration is needed -- mitex is imported by the generated "
+"``deps.typ``. The only exception is math that you mark as native Typst "
+"math, see `Native Typst Math`_ below."
 msgstr ""
 "数式は常に、LaTeXソースからmitexパッケージを通じて描画されます。インライン数式は ``mi(`...`)``、ディスプレイ数式は "
 "``mitex(`...`)`` になります。設定は不要です。mitexは、生成される ``deps.typ`` がインポートします。"
 
-#: ../../source/user_guide/configuration.rst:475
+#: ../../source/user_guide/configuration.rst:541
 msgid ""
 "The ``typst_use_mitex`` setting was removed in v1.0.0. Setting it no "
 "longer changes the output (math still goes through mitex) and prints a "
@@ -902,24 +933,48 @@ msgstr ""
 "設定はv1.0.0で削除されました。設定しても出力は変わらず（数式は引き続きmitexで処理されます）、この設定名を示す警告が表示されます。``conf.py``"
 " から削除してください。"
 
-#: ../../source/user_guide/configuration.rst:480
+#: ../../source/user_guide/configuration.rst:546
+msgid "Native Typst Math"
+msgstr ""
+
+#: ../../source/user_guide/configuration.rst:548
+msgid ""
+"Math with the class ``typst-native`` is written in Typst's own math "
+"syntax instead of LaTeX. typsphinx copies it to the output as it is:"
+msgstr ""
+
+#: ../../source/user_guide/configuration.rst:563
+msgid ""
+"Use the class only in documents that you build with the ``typst`` and "
+"``typstpdf`` builders. Other builders, such as ``html``, read the same "
+"text as LaTeX."
+msgstr ""
+
+#: ../../source/user_guide/configuration.rst:568
 msgid "Author Information"
 msgstr "著者情報"
 
-#: ../../source/user_guide/configuration.rst:483
+#: ../../source/user_guide/configuration.rst:571
 msgid "Detailed Author Structure"
 msgstr "詳細な著者情報の構造"
 
-#: ../../source/user_guide/configuration.rst:485
+#: ../../source/user_guide/configuration.rst:573
 msgid ""
-"Rich per-author structure -- department, organization, location, email -- "
-"is expressed through ``typst_template_function``'s dict-form ``params`` "
+"Rich per-author structure -- department, organization, location, email --"
+" is expressed through ``typst_template_function``'s dict-form ``params`` "
 "route, the same route used for any other custom parameter:"
 msgstr ""
 "所属部署、組織、所在地、メールアドレスなど、著者ごとの詳細な情報は、``typst_template_function`` の辞書形式の "
 "``params`` で指定します。ほかの独自パラメーターと同じ方法です："
 
-#: ../../source/user_guide/configuration.rst:513
+#: ../../source/user_guide/configuration.rst:603
+msgid ""
+"The template must accept a dictionary for each author, as charged-ieee "
+"does. The default template takes names only: with dictionaries, the PDF "
+"build stops with ``expected string, found dictionary``."
+msgstr ""
+
+#: ../../source/user_guide/configuration.rst:607
 msgid ""
 "**Precedence.** One question decides the parameter set your template "
 "function receives: **is a** ``params`` **key present in** "
@@ -928,7 +983,7 @@ msgstr ""
 "**優先順位。** テンプレート関数が受け取るパラメーターの一式は、次の1点で決まります。``typst_template_function`` "
 "の辞書形式に ``params`` **キーがあるかどうか** です。"
 
-#: ../../source/user_guide/configuration.rst:517
+#: ../../source/user_guide/configuration.rst:611
 #, python-brace-format
 msgid ""
 "If it is, ``params`` is the **complete, exclusive** parameter set, on "
@@ -936,10 +991,10 @@ msgid ""
 "bundled default alike): the auto-derived ``title``/``authors``/``date``, "
 "the ``typst_elements`` allowlist merge, and the three ``toctree_*`` keys "
 "are all discarded wholesale, not merged key-by-key. An explicitly empty "
-"``params: {}`` passes **nothing at all** -- the predicate is the presence "
-"of the ``params`` key, not the truthiness of the dict it holds, so a zero-"
-"named-parameter custom template (``#let project(body) = {...}``) is a "
-"legitimate configuration."
+"``params: {}`` passes **nothing at all** -- the predicate is the presence"
+" of the ``params`` key, not the truthiness of the dict it holds, so a "
+"zero-named-parameter custom template (``#let project(body) = {...}``) is "
+"a legitimate configuration."
 msgstr ""
 "キーがある場合は、どの経路（``typst_template``、``typst_template_package``、同梱の既定テンプレート）でも、``params``"
 " がパラメーターの **完全かつ排他的な** 一式になります。自動的に導き出される "
@@ -949,28 +1004,18 @@ msgstr ""
 "キーの有無であり、その辞書が空かどうかではないためです。したがって、名前付きパラメーターを持たないカスタムテンプレート（``#let "
 "project(body) = {...}``）も正当な設定です。"
 
-#: ../../source/user_guide/configuration.rst:527
-msgid ""
-"A user who has named both the template function and its arguments has "
-"already made a more specific decision than either -- that sentence "
-"described the *intent* here before this rule was implemented; it is now "
-"literally what the code does, with no residual merge behind it."
-msgstr ""
-"テンプレート関数とその引数の両方を指定したユーザーは、どちらか一方だけの場合よりも具体的な選択をすでに済ませています。この一文は、規則が実装される前はここで"
-" *意図* を述べたものでした。現在は文字どおりコードの動作であり、裏で残りの値がマージされることもありません。"
-
-#: ../../source/user_guide/configuration.rst:532
+#: ../../source/user_guide/configuration.rst:621
 msgid ""
 "If ``params`` is **not** present, the parameter mapping decides what "
-"reaches ``authors`` instead: **does the active parameter mapping send some"
-" Sphinx metadata key to the template parameter named** ``authors``? The "
-"default mapping sends ``author`` to ``authors``, so on an ordinary build "
-"the entry's own author element (the fourth position in `Typst Documents`_ "
-"above) -- or the ``author`` fallback it resolves to -- reaches the "
-"template, converted to a Typst array (:doc:`templates`'s Standard "
-"Parameters section states the array shape and the comma-split rule). It is"
-" the *target* key that decides, not whether ``\"author\"`` appears in the "
-"mapping at all:"
+"reaches ``authors`` instead: **does the active parameter mapping send "
+"some Sphinx metadata key to the template parameter named** ``authors``? "
+"The default mapping sends ``author`` to ``authors``, so on an ordinary "
+"build the entry's own author element (the fourth position in `Typst "
+"Documents`_ above) -- or the ``author`` fallback it resolves to -- "
+"reaches the template, converted to a Typst array (:doc:`templates`'s "
+"Standard Parameters section states the array shape and the comma-split "
+"rule). It is the *target* key that decides, not whether ``\"author\"`` "
+"appears in the mapping at all:"
 msgstr ""
 "``params`` が **ない** 場合、``authors`` "
 "に何が届くかはパラメーターマッピングで決まります。基準は、**有効なパラメーターマッピングが、Sphinxのメタデータのいずれかのキーを** "
@@ -981,7 +1026,7 @@ msgstr ""
 "の「標準のパラメーター」セクションを参照）。決め手になるのは対応付けの *先* のキーであり、マッピングに ``\"author\"`` "
 "があるかどうかではありません： # noqa"
 
-#: ../../source/user_guide/configuration.rst:543
+#: ../../source/user_guide/configuration.rst:632
 #, python-brace-format
 msgid ""
 "A mapping that sends ``\"author\"`` somewhere other than ``authors`` -- "
@@ -994,34 +1039,28 @@ msgstr ""
 "は設定されません。たとえば、著者のパラメーター名が異なるカスタムテンプレート用の ``typst_template_mapping = "
 "{\"author\": \"doc_authors\"}`` です。この場合、パッケージを使わない経路では、代わりに空の配列が補われます。"
 
-#: ../../source/user_guide/configuration.rst:548
+#: ../../source/user_guide/configuration.rst:637
 #, python-brace-format
 msgid ""
 "A mapping that sends some other key to ``authors`` -- for example "
 "``typst_template_mapping = {\"project\": \"authors\"}`` -- writes "
-"``authors`` from that key instead, in the same array shape an author value"
-" would take."
+"``authors`` from that key instead, in the same array shape an author "
+"value would take."
 msgstr ""
 "ほかのキーを ``authors`` に対応付けるマッピングでは、そのキーの値が ``authors`` に書き込まれます。たとえば "
 "``typst_template_mapping = {\"project\": \"authors\"}`` "
 "です。配列の形は、著者の値の場合と同じです。"
 
-#: ../../source/user_guide/configuration.rst:553
+#: ../../source/user_guide/configuration.rst:642
 msgid ""
-"A ``typst_template_package`` build with ``typst_template_mapping`` not set"
-" at all reaches this same case by a side door rather than by a rule of its"
-" own: typsphinx passes only what was explicitly mapped, and nothing was, "
-"so the mapping is empty and can target nothing -- and the "
-"``title``/``authors``/ ``date`` back-fill that would otherwise supply a "
-"default is itself withheld on the package route (see :doc:`templates`'s "
-"Configuration-Based Templates section)."
+"With ``typst_template_package`` there is no default mapping. If you set "
+"neither ``params`` nor ``typst_template_mapping``, the package function "
+"gets no ``title``, no ``authors`` and no ``date``. Use ``params`` with a "
+"package; see the Configuration-Based Templates section of "
+":doc:`templates`."
 msgstr ""
-"``typst_template_mapping`` をまったく設定せずに ``typst_template_package`` "
-"を使うビルドも、同じ状態になります。ただし、専用の規則があるわけではなく、結果としてそうなるだけです。typsphinxは明示的に対応付けられたものだけを渡します。何も対応付けられていなければマッピングは空で、対応付けの先もありません。さらに、通常なら既定値を補う"
-" ``title``/``authors``/``date`` の補完も、パッケージを使う経路では行われません（:doc:`templates` "
-"の「設定によるテンプレート」セクションを参照）。"
 
-#: ../../source/user_guide/configuration.rst:563
+#: ../../source/user_guide/configuration.rst:650
 #, python-brace-format
 msgid ""
 "A **partial** migration to the ``params`` route is a silent trap. "
@@ -1030,11 +1069,11 @@ msgid ""
 "``title`` and ``date`` to keep arriving from the auto-derived set does "
 "**not** work: declaring ``params`` at all replaces the entire set. The "
 "build does not error -- it renders with the template's own defaults, "
-"typically an empty title and no author, because every parameter ``params``"
-" does not name is simply absent and Typst applies the function's own "
-"default for an absent named argument. If you want one extra parameter "
-"beyond the auto-derived set, declare the **full** set you need inside "
-"``params``; there is no partial-override mechanism."
+"typically an empty title and no author, because every parameter "
+"``params`` does not name is simply absent and Typst applies the "
+"function's own default for an absent named argument. If you want one "
+"extra parameter beyond the auto-derived set, declare the **full** set you"
+" need inside ``params``; there is no partial-override mechanism."
 msgstr ""
 "``params`` への **部分的な** 移行は、気付きにくい落とし穴です。詳細な著者情報を追加するために、``params: "
 "{\"authors\": [...]}`` のように1つのキーだけで ``params`` を宣言し、``title`` と ``date`` "
@@ -1044,43 +1083,44 @@ msgstr ""
 "で指定していないパラメーターは単に渡されず、Typstは渡されなかった名前付き引数に関数自身の既定値を適用するからです。自動的に導き出される一式にパラメーターを1つ追加したい場合も、必要なパラメーターを"
 " ``params`` の中に **すべて** 宣言してください。部分的に上書きする仕組みはありません。"
 
-#: ../../source/user_guide/configuration.rst:577
+#: ../../source/user_guide/configuration.rst:664
 msgid "Paper Size and Format"
 msgstr "用紙サイズと書式"
 
-#: ../../source/user_guide/configuration.rst:583
+#: ../../source/user_guide/configuration.rst:670
 msgid ""
-"``papersize`` and ``fontsize`` set the paper size and the base font size. "
-"``typst_elements`` supports three keys in total; the third, ``lang``, is "
-"documented in `Document Language`_ below."
+"``papersize`` and ``fontsize`` set the paper size and the base font size."
+" ``typst_elements`` supports three keys in total; the third, ``lang``, is"
+" documented in `Document Language`_ below."
 msgstr ""
 "``papersize`` と ``fontsize`` は、用紙サイズと基本のフォントサイズを設定します。``typst_elements`` "
 "がサポートするキーは全部で3つです。3つ目の ``lang`` については、下の `文書の言語`_ で説明します。 # noqa"
 
-#: ../../source/user_guide/configuration.rst:588
+#: ../../source/user_guide/configuration.rst:675
 msgid "Document Language"
 msgstr "文書の言語"
 
-#: ../../source/user_guide/configuration.rst:590
+#: ../../source/user_guide/configuration.rst:677
 msgid ""
-"The ``lang`` key controls the language Typst uses when generating its own "
-"labels -- most notably the figure and table supplement text (for example "
-"\"Figure\" / \"Table\" in English). It is passed through to the template's"
-" ``project()`` function and reaches Typst's text setup. The effect is "
-"concrete: with a Japanese setting, a captioned table renders as 「表 1」 and "
-"a figure as 「図 1」, where the default English setting renders \"Table 1\" "
-"and \"Figure 1\"."
+"The ``lang`` key controls the language Typst uses when generating its own"
+" labels -- most notably the figure and table supplement text (for example"
+" \"Figure\" / \"Table\" in English). It is passed through to the "
+"template's ``project()`` function and reaches Typst's text setup. The "
+"effect is concrete: with a Japanese setting, a captioned table renders as"
+" 「表 1」 and a figure as 「図 1」, where the default English setting renders "
+"\"Table 1\" and \"Figure 1\"."
 msgstr ""
 "``lang`` "
 "キーは、Typstが自身のラベルを生成するときに使う言語を制御します。代表的なのは、図や表の番号の前に付く語（英語なら「Figure」や「Table」）です。この値はテンプレートの"
-" ``project()`` 関数に渡され、Typstのテキスト設定に反映されます。効果は具体的です。日本語に設定すると、キャプション付きの表は「表"
-" 1」、図は「図 1」と表示されます。既定の英語の設定では「Table 1」「Figure 1」と表示されます。"
+" ``project()`` "
+"関数に渡され、Typstのテキスト設定に反映されます。効果は具体的です。日本語に設定すると、キャプション付きの表は「表 1」、図は「図 "
+"1」と表示されます。既定の英語の設定では「Table 1」「Figure 1」と表示されます。"
 
-#: ../../source/user_guide/configuration.rst:599
+#: ../../source/user_guide/configuration.rst:686
 msgid "Automatic derivation"
 msgstr "自動的な導出"
 
-#: ../../source/user_guide/configuration.rst:601
+#: ../../source/user_guide/configuration.rst:688
 msgid ""
 "On every non-package template route, ``lang`` is derived automatically "
 "from Sphinx's own ``language`` setting -- no explicit configuration is "
@@ -1090,32 +1130,33 @@ msgstr ""
 "テンプレートパッケージを使わないすべての経路では、``lang`` はSphinx自身の ``language`` "
 "設定から自動的に導き出されるため、明示的な設定は不要です。規則は単純で、値のうち最初のアンダースコア、ハイフン、アットマークより前の部分を取り出し、小文字にします。例："
 
-#: ../../source/user_guide/configuration.rst:606
+#: ../../source/user_guide/configuration.rst:693
 msgid "``ja`` becomes ``ja``"
 msgstr "``ja`` は ``ja`` になります"
 
-#: ../../source/user_guide/configuration.rst:607
+#: ../../source/user_guide/configuration.rst:694
 msgid "``zh_CN`` becomes ``zh``"
 msgstr "``zh_CN`` は ``zh`` になります"
 
-#: ../../source/user_guide/configuration.rst:608
+#: ../../source/user_guide/configuration.rst:695
 msgid "``pt_BR`` becomes ``pt``"
 msgstr "``pt_BR`` は ``pt`` になります"
 
-#: ../../source/user_guide/configuration.rst:610
+#: ../../source/user_guide/configuration.rst:697
 msgid ""
-"If a ``language`` value cannot be reduced to a two- or three-letter code, "
-"typsphinx emits a build warning naming the value and leaves the parameter "
-"unset, so the template's own default applies and the build still succeeds."
+"If a ``language`` value cannot be reduced to a two- or three-letter code,"
+" typsphinx emits a build warning naming the value and leaves the "
+"parameter unset, so the template's own default applies and the build "
+"still succeeds."
 msgstr ""
 "``language`` "
 "の値を2文字または3文字のコードにできない場合、typsphinxはその値を示すビルド警告を出力し、パラメーターを設定しません。この場合はテンプレート自身の既定値が適用され、ビルドは成功します。"
 
-#: ../../source/user_guide/configuration.rst:616
+#: ../../source/user_guide/configuration.rst:703
 msgid "Scope: every non-package route"
 msgstr "適用範囲：パッケージを使わないすべての経路"
 
-#: ../../source/user_guide/configuration.rst:618
+#: ../../source/user_guide/configuration.rst:705
 msgid ""
 "Automatic derivation applies on every route **except** "
 "``typst_template_package``: the bundled default template, an explicit "
@@ -1133,7 +1174,7 @@ msgstr ""
 "が設定されている場合だけです。typsphinxは、Typst "
 "Universeにあるサードパーティの関数のシグネチャを調べません。そのため、渡してしまうと、関数が宣言していない引数を渡すおそれがあるからです。"
 
-#: ../../source/user_guide/configuration.rst:626
+#: ../../source/user_guide/configuration.rst:713
 msgid ""
 "This means declaring a ``lang`` parameter in a custom template is not an "
 "opt-in -- on every non-package route it is **mandatory**: an existing "
@@ -1146,20 +1187,22 @@ msgstr ""
 "エラーになり、コンパイルに失敗します。パラメーターの完全な一覧は、:doc:`templates` "
 "にある9つのパラメーターの取り決めを参照してください。"
 
-#: ../../source/user_guide/configuration.rst:632
+#: ../../source/user_guide/configuration.rst:719
 msgid ""
-"If you use ``typst_template_package`` and want the same behavior, opt in "
-"explicitly: declare a ``lang`` parameter in your own wrapping template and"
-" then set it through ``typst_elements``, as shown below."
+"To set the language for a template package, write a template of your own "
+"that wraps the package, and use it with ``typst_template`` instead of "
+"``typst_template_package``; see the Wrapping External Packages section of"
+" :doc:`templates`. Your template gets ``lang`` and can set it with ``set "
+"text(lang: lang)``. Do not set ``typst_elements[\"lang\"]`` for a "
+"package: without ``params`` it is passed to the package function, which "
+"usually does not know it, and with ``params`` it is ignored."
 msgstr ""
-"``typst_template_package`` で同じ動作が必要な場合は、明示的に有効にしてください。パッケージを包むカスタムテンプレートで "
-"``lang`` パラメーターを宣言し、以下のように ``typst_elements`` で値を設定します。"
 
-#: ../../source/user_guide/configuration.rst:637
+#: ../../source/user_guide/configuration.rst:728
 msgid "Precedence and known limitation"
 msgstr "優先順位と既知の制限"
 
-#: ../../source/user_guide/configuration.rst:639
+#: ../../source/user_guide/configuration.rst:730
 msgid ""
 "An explicit ``typst_elements`` ``lang`` entry always wins over the value "
 "derived from ``language``, on every template path, and an explicit value "
@@ -1168,7 +1211,7 @@ msgstr ""
 "``typst_elements`` で明示した ``lang`` は、どのテンプレートの経路でも、``language`` "
 "から導き出された値より常に優先されます。明示した値は検証されず、書いたとおりにTypstに渡されます。"
 
-#: ../../source/user_guide/configuration.rst:648
+#: ../../source/user_guide/configuration.rst:739
 msgid ""
 "Here the derived value would be ``ja``, but the explicit entry wins, so "
 "Typst typesets in German and renders 「Tabelle 1」."
@@ -1176,66 +1219,99 @@ msgstr ""
 "この例では、導き出される値は ``ja`` ですが、明示した値が優先されます。そのため、Typstはドイツ語で組版し、「Tabelle "
 "1」と表示します。"
 
-#: ../../source/user_guide/configuration.rst:651
+#: ../../source/user_guide/configuration.rst:742
 msgid ""
 "**Known limitation:** region subtags are not supported, so a ``zh_TW`` "
-"project resolves to ``zh`` and renders simplified-Chinese supplement text "
-"「图 1」 rather than the traditional 「圖 1」. If you need traditional Chinese, "
-"set the value explicitly through your own template."
+"project resolves to ``zh`` and renders simplified-Chinese supplement text"
+" 「图 1」 rather than the traditional 「圖 1」. If you need traditional "
+"Chinese, set the value explicitly through your own template."
 msgstr ""
 "**既知の制限：** 地域サブタグはサポートされていません。そのため、``zh_TW`` のプロジェクトは ``zh`` "
 "と解釈され、図の番号の前に付く語が、繁体字の「圖 1」ではなく簡体字の「图 "
 "1」と表示されます。繁体字中国語が必要な場合は、カスタムテンプレートで値を明示的に設定してください。"
 
-#: ../../source/user_guide/configuration.rst:657
+#: ../../source/user_guide/configuration.rst:748
 msgid "Complete Example"
 msgstr "完全な例"
 
-#: ../../source/user_guide/configuration.rst:659
+#: ../../source/user_guide/configuration.rst:750
 msgid "Here's a complete ``conf.py`` example:"
 msgstr "``conf.py`` の完全な例を以下に示します："
 
-#: ../../source/user_guide/configuration.rst:705
+#: ../../source/user_guide/configuration.rst:789
+msgid ""
+"``typst_elements`` is not set here: it has no effect when ``params`` is "
+"declared."
+msgstr ""
+
+#: ../../source/user_guide/configuration.rst:793
 msgid "Third-Party Extension Nodes"
 msgstr "サードパーティ拡張機能のノード"
 
-#: ../../source/user_guide/configuration.rst:707
+#: ../../source/user_guide/configuration.rst:795
 msgid ""
-"typsphinx integrates with Sphinx's standard extension mechanism. For "
-"custom nodes from third-party extensions (for example sphinxcontrib-"
-"mermaid), register Typst handlers in your ``conf.py``:"
+"typsphinx has no output for a node that an extension defines itself. You "
+"can add it with Sphinx's ``app.add_node()``, in the same way as for HTML."
+" This extension defines a ``box`` directive that puts its content in a "
+"frame:"
 msgstr ""
-"typsphinxは、Sphinxの標準の拡張の仕組みに対応しています。サードパーティ拡張機能（sphinxcontrib-"
-"mermaidなど）の独自ノードについては、``conf.py`` でTypst用のハンドラーを登録してください："
 
-#: ../../source/user_guide/configuration.rst:730
+#: ../../source/user_guide/configuration.rst:858
 msgid "How it works:"
 msgstr "仕組み："
 
-#: ../../source/user_guide/configuration.rst:732
+#: ../../source/user_guide/configuration.rst:860
 msgid ""
-"typsphinx uses Sphinx's standard ``app.add_node()`` API; no custom "
-"registry is needed."
-msgstr "typsphinxはSphinxの標準API ``app.add_node()`` を使用するため、独自のレジストリは不要です。"
+"``typst=`` takes a function for the start of the node and one for its "
+"end. The second one can be ``None``. The content of the node is written "
+"between them. To leave the content out, raise ``docutils.nodes.SkipNode``"
+" in the first function; then the second one is not called."
+msgstr ""
 
-#: ../../source/user_guide/configuration.rst:734
+#: ../../source/user_guide/configuration.rst:864
 msgid ""
-"A node with no registered Typst handler triggers the translator's "
-"``unknown_visit()``, which logs an ``unknown node type`` warning and "
-"continues into the node's children, so their text content still reaches "
-"the output."
+"Both builders use the ``typst=`` functions. If the ``typstpdf`` builder "
+"needs other ones, add them with ``typstpdf=``."
+msgstr ""
+
+#: ../../source/user_guide/configuration.rst:866
+msgid ""
+"Write the output with ``self.add_text()``. It must be Typst **code**, not"
+" markup: ``rect(...)``, not ``#rect(...)``."
+msgstr ""
+
+#: ../../source/user_guide/configuration.rst:868
+msgid ""
+"Start and end the output with a line break, as in the example. typsphinx "
+"does not separate it from the text before and after it, and Typst stops "
+"at two expressions on one line."
+msgstr ""
+
+#: ../../source/user_guide/configuration.rst:871
+msgid ""
+"Do not use such a node in a link text or in the term of a definition "
+"list. The PDF build can stop there."
+msgstr ""
+
+#: ../../source/user_guide/configuration.rst:873
+msgid ""
+"For a node of another extension, call ``app.add_node()`` in the "
+"``setup(app)`` function of your ``conf.py``. Import the node class from "
+"the extension, and add ``override=True``, because the node is already "
+"registered."
+msgstr ""
+
+#: ../../source/user_guide/configuration.rst:877
+#, fuzzy
+msgid ""
+"A node without Typst functions gives an ``unknown node type`` warning. "
+"Its content still reaches the output."
 msgstr ""
 "Typst用のハンドラーが登録されていないノードがあると、トランスレーターの ``unknown_visit()`` "
 "が呼び出されます。このメソッドは ``unknown node type`` "
 "という警告を記録して子ノードの処理を続けるため、テキストの内容は出力に残ります。"
 
-#: ../../source/user_guide/configuration.rst:738
-msgid ""
-"You can add Typst support for any extension by registering handlers in "
-"``conf.py`` this way."
-msgstr "このように ``conf.py`` でハンドラーを登録すれば、どの拡張機能にもTypstのサポートを追加できます。"
-
-#: ../../source/user_guide/configuration.rst:741
+#: ../../source/user_guide/configuration.rst:880
 msgid ""
 "For more details, see the `Sphinx Extension API documentation "
 "<https://www.sphinx-"
@@ -1245,22 +1321,22 @@ msgstr ""
 "doc.org/en/master/extdev/appapi.html#sphinx.application.Sphinx.add_node>`_"
 " を参照してください。"
 
-#: ../../source/user_guide/configuration.rst:745
+#: ../../source/user_guide/configuration.rst:884
 msgid "Removed Configuration Values"
 msgstr "削除された設定値"
 
-#: ../../source/user_guide/configuration.rst:747
+#: ../../source/user_guide/configuration.rst:886
 msgid ""
 "typsphinx detects a removed configuration name still present in "
 "``conf.py`` and emits one build warning per name. The warning fires for "
 "every builder, including ``-b html``, because the check runs on Sphinx's "
 "``config-inited`` event before a builder even exists. Setting a removed "
-"name to ``None`` or an empty list still warns, because writing the line at"
-" all means holding a wrong belief about what it does. Detection is exact "
-"name matching, so a differently-spelled or differently-cased name is not "
-"detected at all. There is no per-warning suppression route -- the warning "
-"carries no warning type -- so the only lever is ``sphinx-build -W``, which"
-" turns it into a build failure."
+"name to ``None`` or an empty list still warns, because writing the line "
+"at all means holding a wrong belief about what it does. Detection is "
+"exact name matching, so a differently-spelled or differently-cased name "
+"is not detected at all. There is no per-warning suppression route -- the "
+"warning carries no warning type -- so the only lever is ``sphinx-build "
+"-W``, which turns it into a build failure."
 msgstr ""
 "typsphinxは、削除された設定名が ``conf.py`` "
 "に残っていることを検出し、名前ごとに1つのビルド警告を出力します。この確認は、ビルダーが作成される前の、Sphinxの ``config-"
@@ -1268,43 +1344,42 @@ msgstr ""
 "や空のリストを設定した場合も警告されます。その行が書かれていること自体が、設定の働きを誤解していることを意味するからです。検出は名前の完全一致で行われるため、綴りや大文字と小文字が異なる名前は検出されません。この警告には警告の種類（type）がないため、個別に抑止する方法はありません。利用できる手段は、警告をビルドの失敗にする"
 " ``sphinx-build -W`` だけです。"
 
-#: ../../source/user_guide/configuration.rst:762
+#: ../../source/user_guide/configuration.rst:901
 msgid "Removed value"
 msgstr "削除された値"
 
-#: ../../source/user_guide/configuration.rst:763
+#: ../../source/user_guide/configuration.rst:902
 msgid "Removed in"
 msgstr "削除されたバージョン"
 
-#: ../../source/user_guide/configuration.rst:764
+#: ../../source/user_guide/configuration.rst:903
 msgid "What to do instead"
 msgstr "代わりの方法"
 
-#: ../../source/user_guide/configuration.rst:765
+#: ../../source/user_guide/configuration.rst:904
 msgid "``typst_template_assets``"
 msgstr "``typst_template_assets``"
 
-#: ../../source/user_guide/configuration.rst:766
+#: ../../source/user_guide/configuration.rst:905
 msgid "v0.9.0"
 msgstr "v0.9.0"
 
-#: ../../source/user_guide/configuration.rst:767
+#: ../../source/user_guide/configuration.rst:906
 msgid ""
 "Delete the setting. Every used template's bundle directory is now copied "
 "wholesale, so MORE files reach the output than the explicit list used to "
 "select -- no asset list is needed."
-msgstr ""
-"設定を削除してください。現在は、使用されるすべてのテンプレートのバンドルディレクトリが丸ごとコピーされます。そのため、以前の明示的なリストで選んでいたときよりも「多くの」ファイルが出力に含まれます。アセットのリストは不要です。"
+msgstr "設定を削除してください。現在は、使用されるすべてのテンプレートのバンドルディレクトリが丸ごとコピーされます。そのため、以前の明示的なリストで選んでいたときよりも「多くの」ファイルが出力に含まれます。アセットのリストは不要です。"
 
-#: ../../source/user_guide/configuration.rst:770
+#: ../../source/user_guide/configuration.rst:909
 msgid "``typst_authors``"
 msgstr "``typst_authors``"
 
-#: ../../source/user_guide/configuration.rst:771
+#: ../../source/user_guide/configuration.rst:910
 msgid "v0.7.1"
 msgstr "v0.7.1"
 
-#: ../../source/user_guide/configuration.rst:772
+#: ../../source/user_guide/configuration.rst:911
 msgid ""
 "Express rich author structure through ``typst_template_function``'s "
 "``params`` route (see `Author Information`_ above). Author department, "
@@ -1313,65 +1388,63 @@ msgstr ""
 "著者の詳細な情報は、``typst_template_function`` の ``params`` で指定してください（上の `著者情報`_ "
 "を参照）。著者の所属部署、組織、メールアドレスは、この方法で指定しない限り出力に含まれません。 # noqa"
 
-#: ../../source/user_guide/configuration.rst:776
+#: ../../source/user_guide/configuration.rst:915
 msgid "``typst_toctree_defaults``"
 msgstr "``typst_toctree_defaults``"
 
-#: ../../source/user_guide/configuration.rst:777
+#: ../../source/user_guide/configuration.rst:916
 msgid "v0.6.3"
 msgstr "v0.6.3"
 
-#: ../../source/user_guide/configuration.rst:778
+#: ../../source/user_guide/configuration.rst:917
 msgid ""
 "No replacement -- it was registered but never read even when it existed, "
 "so deleting it changes no build output."
 msgstr "代わりの設定はありません。登録されていた当時から一度も読み取られていなかったため、削除してもビルド出力は変わりません。"
 
-#: ../../source/user_guide/configuration.rst:780
+#: ../../source/user_guide/configuration.rst:919
 msgid "``typst_debug``"
 msgstr "``typst_debug``"
 
-#: ../../source/user_guide/configuration.rst:781
+#: ../../source/user_guide/configuration.rst:920
 msgid "v0.9.8"
 msgstr "v0.9.8"
 
-#: ../../source/user_guide/configuration.rst:782
+#: ../../source/user_guide/configuration.rst:921
 msgid ""
-"Delete the setting. There is no replacement -- it was registered but never"
-" read, so deleting it changes no build output."
-msgstr ""
-"設定を削除してください。代わりの設定はありません。登録されていただけで一度も読み取られていなかったため、削除してもビルド出力は変わりません。"
+"Delete the setting. There is no replacement -- it was registered but "
+"never read, so deleting it changes no build output."
+msgstr "設定を削除してください。代わりの設定はありません。登録されていただけで一度も読み取られていなかったため、削除してもビルド出力は変わりません。"
 
-#: ../../source/user_guide/configuration.rst:784
+#: ../../source/user_guide/configuration.rst:923
 msgid "``typst_use_mitex``"
 msgstr "``typst_use_mitex``"
 
-#: ../../source/user_guide/configuration.rst:785
-#: ../../source/user_guide/configuration.rst:789
+#: ../../source/user_guide/configuration.rst:924
+#: ../../source/user_guide/configuration.rst:928
 msgid "v1.0.0"
 msgstr "v1.0.0"
 
-#: ../../source/user_guide/configuration.rst:786
+#: ../../source/user_guide/configuration.rst:925
 msgid ""
 "Delete the setting. Math is always rendered through mitex (see `Math "
 "Rendering`_ above), whatever value it held."
-msgstr ""
-"設定を削除してください。設定されていた値にかかわらず、数式は常にmitexを通じて描画されます（上の `数式の描画`_ を参照）。 # noqa"
+msgstr "設定を削除してください。設定されていた値にかかわらず、数式は常にmitexを通じて描画されます（上の `数式の描画`_ を参照）。 # noqa"
 
-#: ../../source/user_guide/configuration.rst:788
+#: ../../source/user_guide/configuration.rst:927
 msgid "``typst_package_imports``"
 msgstr "``typst_package_imports``"
 
-#: ../../source/user_guide/configuration.rst:790
+#: ../../source/user_guide/configuration.rst:929
 msgid ""
-"Delete the setting. The template package import (``#import \"<package>\": "
-"<function>``) is always generated from ``typst_template_package`` and "
+"Delete the setting. The template package import (``#import \"<package>\":"
+" <function>``) is always generated from ``typst_template_package`` and "
 "``typst_template_function``."
 msgstr ""
 "設定を削除してください。テンプレートパッケージのインポート（``#import \"<package>\": <function>``）は、常に "
 "``typst_template_package`` と ``typst_template_function`` から生成されます。"
 
-#: ../../source/user_guide/configuration.rst:794
+#: ../../source/user_guide/configuration.rst:933
 msgid ""
 "A ``conf.py`` setting more than one of these emits one separate warning "
 "per name, in the order listed above, never a single combined warning."
@@ -1379,11 +1452,11 @@ msgstr ""
 "これらを2つ以上設定している ``conf.py`` "
 "では、上の表の順に、名前ごとに別々の警告が1つずつ出力されます。1つの警告にまとめられることはありません。"
 
-#: ../../source/user_guide/configuration.rst:797
+#: ../../source/user_guide/configuration.rst:936
 msgid ""
 "**Renamed value.** ``typst_package`` was renamed to "
-"``typst_template_package`` in v1.0.0. Unlike the removed values above, the"
-" old name still works in v1.0.0: a ``conf.py`` setting only "
+"``typst_template_package`` in v1.0.0. Unlike the removed values above, "
+"the old name still works in v1.0.0: a ``conf.py`` setting only "
 "``typst_package`` builds exactly as before and prints one warning naming "
 "both names; one setting both uses ``typst_template_package`` and prints "
 "one warning naming both. The old name is removed in v2.0.0. Rename the "
@@ -1396,23 +1469,23 @@ msgstr ""
 "が使われ、両方の名前を示す警告が1つ表示されます。古い名前はv2.0.0で削除されます。移行するには、設定名を変更してください（上の "
 "`テンプレートパッケージ`_ を参照）。 # noqa"
 
-#: ../../source/user_guide/configuration.rst:806
+#: ../../source/user_guide/configuration.rst:945
 msgid "See Also"
 msgstr "関連項目"
 
-#: ../../source/user_guide/configuration.rst:808
+#: ../../source/user_guide/configuration.rst:947
 msgid ":doc:`output_layout` - The wrapper/content output contract"
 msgstr ":doc:`output_layout` - ラッパーとコンテンツファイルの出力に関する取り決め"
 
-#: ../../source/user_guide/configuration.rst:809
+#: ../../source/user_guide/configuration.rst:948
 msgid ":doc:`builders` - Understanding the typst and typstpdf builders"
 msgstr ":doc:`builders` - typstビルダーとtypstpdfビルダーの説明"
 
-#: ../../source/user_guide/configuration.rst:810
+#: ../../source/user_guide/configuration.rst:949
 msgid ":doc:`templates` - Customizing Typst templates"
 msgstr ":doc:`templates` - Typstテンプレートのカスタマイズ"
 
-#: ../../source/user_guide/configuration.rst:811
+#: ../../source/user_guide/configuration.rst:950
 msgid ":doc:`/examples/advanced` - Advanced configuration examples"
 msgstr ":doc:`/examples/advanced` - 高度な設定の例"
 
@@ -1435,7 +1508,8 @@ msgstr ":doc:`/examples/advanced` - 高度な設定の例"
 #~ msgstr "シンプルな形式"
 
 #~ msgid ""
-#~ "These are the only two supported ``typst_elements`` keys for paper size "
+#~ "These are the only two supported "
+#~ "``typst_elements`` keys for paper size "
 #~ "and base font size."
 #~ msgstr ""
 
@@ -1452,49 +1526,75 @@ msgstr ":doc:`/examples/advanced` - 高度な設定の例"
 #~ msgstr "詳細な著者情報を含めます："
 
 #~ msgid ""
-#~ "When your project uses the bundled default template, ``lang`` is derived "
-#~ "automatically from Sphinx's own ``language`` setting -- no explicit "
-#~ "configuration is needed. The derivation rule is simple: take the part of "
-#~ "the value before the first underscore, hyphen, or at-sign, and lowercase "
-#~ "it. For example:"
+#~ "When your project uses the bundled "
+#~ "default template, ``lang`` is derived "
+#~ "automatically from Sphinx's own ``language``"
+#~ " setting -- no explicit configuration "
+#~ "is needed. The derivation rule is "
+#~ "simple: take the part of the value"
+#~ " before the first underscore, hyphen, "
+#~ "or at-sign, and lowercase it. For"
+#~ " example:"
 #~ msgstr ""
 
 #~ msgid "Scope: default template only"
 #~ msgstr ""
 
 #~ msgid ""
-#~ "Automatic derivation applies **only** when the bundled default template is"
-#~ " what actually gets used. It does **not** apply when ``typst_template`` is"
-#~ " configured, when ``typst_package`` is configured, or when a file named "
-#~ "``base.typ`` sits next to your ``conf.py`` in the source directory (which "
-#~ "silently shadows the bundled template). The reason: a template that does "
-#~ "not declare a ``lang`` parameter would receive an argument it never asked "
-#~ "for, and Typst aborts the compile on an undeclared argument."
+#~ "Automatic derivation applies **only** when "
+#~ "the bundled default template is what "
+#~ "actually gets used. It does **not** "
+#~ "apply when ``typst_template`` is configured,"
+#~ " when ``typst_package`` is configured, or"
+#~ " when a file named ``base.typ`` sits"
+#~ " next to your ``conf.py`` in the "
+#~ "source directory (which silently shadows "
+#~ "the bundled template). The reason: a "
+#~ "template that does not declare a "
+#~ "``lang`` parameter would receive an "
+#~ "argument it never asked for, and "
+#~ "Typst aborts the compile on an "
+#~ "undeclared argument."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "If you use a custom template or package and want the same behavior, opt in"
-#~ " explicitly: declare a ``lang`` parameter in your own ``project()`` (or "
-#~ "equivalent entry function) and then set it through ``typst_elements``, as "
-#~ "shown below."
+#~ "If you use a custom template or"
+#~ " package and want the same behavior,"
+#~ " opt in explicitly: declare a "
+#~ "``lang`` parameter in your own "
+#~ "``project()`` (or equivalent entry function)"
+#~ " and then set it through "
+#~ "``typst_elements``, as shown below."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "**Output filename stem** -- governs both the emitted ``.typ`` file and, "
-#~ "under the ``typstpdf`` builder, the compiled ``.pdf``. A literal trailing "
-#~ "``.typ`` is stripped if present, and nothing else is, so a stem containing"
-#~ " a period such as ``v1.2-manual`` is preserved intact. A path component is"
-#~ " not supported: a path-bearing value produces a build warning and the file"
-#~ " is written under its basename next to the source document."
+#~ "**Output filename stem** -- governs both"
+#~ " the emitted ``.typ`` file and, under"
+#~ " the ``typstpdf`` builder, the compiled "
+#~ "``.pdf``. A literal trailing ``.typ`` is"
+#~ " stripped if present, and nothing "
+#~ "else is, so a stem containing a"
+#~ " period such as ``v1.2-manual`` is "
+#~ "preserved intact. A path component is"
+#~ " not supported: a path-bearing value"
+#~ " produces a build warning and the "
+#~ "file is written under its basename "
+#~ "next to the source document."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "**Document class** (usually \"typst\") -- **accepted and ignored**: "
-#~ "typsphinx reads nothing from this position today, and a five-element tuple"
-#~ " is valid and behaves identically to a four-element one. Real five-element"
-#~ " tuples already exist in this repository -- ``docs/source/conf.py`` and "
-#~ "both ``examples/charged-ieee`` configs (``approach1`` and ``approach2``) "
-#~ "all set one -- so this is not merely a hypothetical shape."
+#~ "**Document class** (usually \"typst\") -- "
+#~ "**accepted and ignored**: typsphinx reads "
+#~ "nothing from this position today, and"
+#~ " a five-element tuple is valid "
+#~ "and behaves identically to a four-"
+#~ "element one. Real five-element tuples"
+#~ " already exist in this repository --"
+#~ " ``docs/source/conf.py`` and both ``examples"
+#~ "/charged-ieee`` configs (``approach1`` and "
+#~ "``approach2``) all set one -- so "
+#~ "this is not merely a hypothetical "
+#~ "shape."
 #~ msgstr ""
 
 #~ msgid "Control how template assets (fonts, images, logos) are copied:"
@@ -1510,115 +1610,247 @@ msgstr ":doc:`/examples/advanced` - 高度な設定の例"
 #~ msgstr "``None`` （デフォルト）: テンプレートディレクトリ全体を自動的にコピー"
 
 #~ msgid ""
-#~ "List of paths: Copy only specified files/directories (supports glob "
-#~ "patterns)"
+#~ "List of paths: Copy only specified "
+#~ "files/directories (supports glob patterns)"
 #~ msgstr "パスのリスト: 指定されたファイル/ディレクトリのみをコピー（globパターンをサポート）"
 
 #~ msgid "Empty list ``[]``: Disable automatic asset copying"
 #~ msgstr "空のリスト ``[]``: アセットの自動コピーを無効化"
 
 #~ msgid ""
-#~ "This setting only applies to local custom templates (``typst_template``). "
-#~ "Typst Universe packages (``typst_package``) handle assets automatically."
+#~ "This setting only applies to local "
+#~ "custom templates (``typst_template``). Typst "
+#~ "Universe packages (``typst_package``) handle "
+#~ "assets automatically."
 #~ msgstr ""
 #~ "この設定は、ローカルのカスタムテンプレート（``typst_template``）にのみ適用されます。Typst "
 #~ "Universeパッケージ（``typst_package``）は、アセットを自動的に処理します。"
 
 #~ msgid ""
-#~ "Automatic derivation applies on every route **except** ``typst_package``: "
-#~ "the bundled default template, an explicit ``typst_template``, and a "
-#~ "``<srcdir>/base.typ`` shadow of the bundled template all receive the auto-"
-#~ "derived ``lang`` argument unconditionally. It is withheld only when "
-#~ "``typst_package`` is configured, because typsphinx never introspects a "
-#~ "third-party Typst Universe function's signature and would otherwise hand "
-#~ "it an argument it never declared."
+#~ "Automatic derivation applies on every "
+#~ "route **except** ``typst_package``: the "
+#~ "bundled default template, an explicit "
+#~ "``typst_template``, and a ``<srcdir>/base.typ`` "
+#~ "shadow of the bundled template all "
+#~ "receive the auto-derived ``lang`` "
+#~ "argument unconditionally. It is withheld "
+#~ "only when ``typst_package`` is configured, "
+#~ "because typsphinx never introspects a "
+#~ "third-party Typst Universe function's "
+#~ "signature and would otherwise hand it"
+#~ " an argument it never declared."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "A misconfigured registry or an unwritable template bundle stops the build "
-#~ "with an ``ExtensionError``. The table below identifies each config-caused "
-#~ "shape by the leading clause of the message it raises; column three names "
-#~ "what to change."
+#~ "A misconfigured registry or an "
+#~ "unwritable template bundle stops the "
+#~ "build with an ``ExtensionError``. The "
+#~ "table below identifies each config-"
+#~ "caused shape by the leading clause "
+#~ "of the message it raises; column "
+#~ "three names what to change."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "**Document registry key** -- the registry key into "
-#~ "``typst_document_templates`` that this entry's wrapper resolves its "
-#~ "template, package, and template function through. An absent element [4] "
-#~ "resolves to the reserved ``\"typst\"`` registry key, which typsphinx "
-#~ "synthesizes on every build from the global ``typst_template`` / "
-#~ "``typst_package`` / ``typst_template_function`` settings -- so a four-"
-#~ "element entry and a five-element entry naming ``\"typst\"`` behave "
-#~ "identically. The lookup is exact string equality and is never case-folded:"
-#~ " a registry declaring ``\"Paper\"`` does not satisfy an entry naming "
-#~ "``\"paper\"``. See `Per-Document Templates`_ below for the registry "
-#~ "itself, including what happens when a named key is not registered. Real "
-#~ "five-element tuples already exist in this repository -- "
-#~ "``docs/source/conf.py`` and both ``examples/charged-ieee`` configs "
-#~ "(``approach1`` and ``approach2``) all set one -- so this is not merely a "
+#~ "**Document registry key** -- the "
+#~ "registry key into ``typst_document_templates`` "
+#~ "that this entry's wrapper resolves its"
+#~ " template, package, and template function"
+#~ " through. An absent element [4] "
+#~ "resolves to the reserved ``\"typst\"`` "
+#~ "registry key, which typsphinx synthesizes "
+#~ "on every build from the global "
+#~ "``typst_template`` / ``typst_package`` / "
+#~ "``typst_template_function`` settings -- so a"
+#~ " four-element entry and a five-"
+#~ "element entry naming ``\"typst\"`` behave "
+#~ "identically. The lookup is exact string"
+#~ " equality and is never case-folded:"
+#~ " a registry declaring ``\"Paper\"`` does"
+#~ " not satisfy an entry naming "
+#~ "``\"paper\"``. See `Per-Document Templates`_"
+#~ " below for the registry itself, "
+#~ "including what happens when a named "
+#~ "key is not registered. Real five-"
+#~ "element tuples already exist in this "
+#~ "repository -- ``docs/source/conf.py`` and both"
+#~ " ``examples/charged-ieee`` configs (``approach1``"
+#~ " and ``approach2``) all set one --"
+#~ " so this is not merely a "
 #~ "hypothetical shape."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "The first entry has no element [4], so its wrapper resolves through the "
-#~ "synthesized reserved ``typst`` key -- using whatever ``typst_template`` / "
-#~ "``typst_package`` / ``typst_template_function`` are globally configured. "
-#~ "The second entry's element [4] names ``report``, so its wrapper instead "
-#~ "uses ``report``'s own ``_typst/report.typ`` template, independent of the "
-#~ "global settings. This is the only place the published documentation shows "
-#~ "a non-default registry key."
+#~ "The first entry has no element "
+#~ "[4], so its wrapper resolves through "
+#~ "the synthesized reserved ``typst`` key "
+#~ "-- using whatever ``typst_template`` / "
+#~ "``typst_package`` / ``typst_template_function`` are"
+#~ " globally configured. The second entry's"
+#~ " element [4] names ``report``, so its"
+#~ " wrapper instead uses ``report``'s own "
+#~ "``_typst/report.typ`` template, independent of "
+#~ "the global settings. This is the "
+#~ "only place the published documentation "
+#~ "shows a non-default registry key."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "The wrapper for a key using ``package`` imports the Typst Universe package"
-#~ " directly, matching the shape shown in `Typst Package`_ above -- and no "
-#~ "bundle is copied for that key."
+#~ "The wrapper for a key using "
+#~ "``package`` imports the Typst Universe "
+#~ "package directly, matching the shape "
+#~ "shown in `Typst Package`_ above -- "
+#~ "and no bundle is copied for that"
+#~ " key."
 #~ msgstr ""
 
 #~ msgid "Enable LaTeX math rendering with mitex:"
 #~ msgstr "mitexを使用してLaTeX数式レンダリングを有効化します："
 
 #~ msgid ""
-#~ "When enabled, LaTeX math expressions are converted to Typst using the "
-#~ "mitex package. When disabled, math is passed directly as Typst math "
-#~ "syntax."
-#~ msgstr ""
-#~ "有効にすると、LaTeX数式はmitexパッケージを使用してTypstに変換されます。無効にすると、数式はTypstの数式構文として直接渡されます。"
+#~ "When enabled, LaTeX math expressions are"
+#~ " converted to Typst using the mitex"
+#~ " package. When disabled, math is "
+#~ "passed directly as Typst math syntax."
+#~ msgstr "有効にすると、LaTeX数式はmitexパッケージを使用してTypstに変換されます。無効にすると、数式はTypstの数式構文として直接渡されます。"
 
 #~ msgid ""
-#~ "If it is, ``params`` is the **complete, exclusive** parameter set, on "
-#~ "every route (``typst_template``, ``typst_package``, and the bundled "
-#~ "default alike): the auto-derived ``title``/``authors``/``date``, the "
-#~ "``typst_elements`` allowlist merge, and the three ``toctree_*`` keys are "
-#~ "all discarded wholesale, not merged key-by-key. An explicitly empty "
-#~ "``params: {}`` passes **nothing at all** -- the predicate is the presence "
-#~ "of the ``params`` key, not the truthiness of the dict it holds, so a zero-"
-#~ "named-parameter custom template (``#let project(body) = {...}``) is a "
-#~ "legitimate configuration."
+#~ "If it is, ``params`` is the "
+#~ "**complete, exclusive** parameter set, on "
+#~ "every route (``typst_template``, ``typst_package``,"
+#~ " and the bundled default alike): the"
+#~ " auto-derived ``title``/``authors``/``date``, the"
+#~ " ``typst_elements`` allowlist merge, and "
+#~ "the three ``toctree_*`` keys are all "
+#~ "discarded wholesale, not merged key-"
+#~ "by-key. An explicitly empty ``params: "
+#~ "{}`` passes **nothing at all** -- "
+#~ "the predicate is the presence of "
+#~ "the ``params`` key, not the truthiness"
+#~ " of the dict it holds, so a "
+#~ "zero-named-parameter custom template "
+#~ "(``#let project(body) = {...}``) is a"
+#~ " legitimate configuration."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "A ``typst_package`` build with ``typst_template_mapping`` not set at all "
-#~ "reaches this same case by a side door rather than by a rule of its own: "
-#~ "typsphinx passes only what was explicitly mapped, and nothing was, so the "
-#~ "mapping is empty and can target nothing -- and the ``title``/``authors``/ "
-#~ "``date`` back-fill that would otherwise supply a default is itself "
-#~ "withheld on the package route (see :doc:`templates`'s Configuration-Based "
+#~ "A ``typst_package`` build with "
+#~ "``typst_template_mapping`` not set at all "
+#~ "reaches this same case by a side"
+#~ " door rather than by a rule of"
+#~ " its own: typsphinx passes only what"
+#~ " was explicitly mapped, and nothing "
+#~ "was, so the mapping is empty and"
+#~ " can target nothing -- and the "
+#~ "``title``/``authors``/ ``date`` back-fill that"
+#~ " would otherwise supply a default is"
+#~ " itself withheld on the package route"
+#~ " (see :doc:`templates`'s Configuration-Based "
 #~ "Templates section)."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "Automatic derivation applies on every route **except** ``typst_package``: "
-#~ "the bundled default template, an explicit ``typst_template``, and a "
-#~ "``<srcdir>/_typst/base.typ`` shadow of the bundled template all receive "
-#~ "the auto-derived ``lang`` argument unconditionally. It is withheld only "
-#~ "when ``typst_package`` is configured, because typsphinx never introspects "
-#~ "a third-party Typst Universe function's signature and would otherwise hand"
-#~ " it an argument it never declared."
+#~ "Automatic derivation applies on every "
+#~ "route **except** ``typst_package``: the "
+#~ "bundled default template, an explicit "
+#~ "``typst_template``, and a "
+#~ "``<srcdir>/_typst/base.typ`` shadow of the "
+#~ "bundled template all receive the "
+#~ "auto-derived ``lang`` argument unconditionally."
+#~ " It is withheld only when "
+#~ "``typst_package`` is configured, because "
+#~ "typsphinx never introspects a third-"
+#~ "party Typst Universe function's signature "
+#~ "and would otherwise hand it an "
+#~ "argument it never declared."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "If you use ``typst_package`` and want the same behavior, opt in "
-#~ "explicitly: declare a ``lang`` parameter in your own wrapping template and"
-#~ " then set it through ``typst_elements``, as shown below."
+#~ "If you use ``typst_package`` and want"
+#~ " the same behavior, opt in "
+#~ "explicitly: declare a ``lang`` parameter "
+#~ "in your own wrapping template and "
+#~ "then set it through ``typst_elements``, "
+#~ "as shown below."
 #~ msgstr ""
+
+#~ msgid ""
+#~ "Move the template out of ``srcdir`` "
+#~ "(or an ancestor of it) and out "
+#~ "of any directory named in Sphinx's "
+#~ "``templates_path`` -- this repository uses "
+#~ "``_typst/``."
+#~ msgstr ""
+#~ "テンプレートを、``srcdir`` （またはその上位ディレクトリ）の直下や、Sphinxの "
+#~ "``templates_path`` に指定されたディレクトリから、別の場所に移します。このリポジトリでは "
+#~ "``_typst/`` を使っています。"
+
+#~ msgid ""
+#~ "A user who has named both the "
+#~ "template function and its arguments has"
+#~ " already made a more specific "
+#~ "decision than either -- that sentence"
+#~ " described the *intent* here before "
+#~ "this rule was implemented; it is "
+#~ "now literally what the code does, "
+#~ "with no residual merge behind it."
+#~ msgstr ""
+#~ "テンプレート関数とその引数の両方を指定したユーザーは、どちらか一方だけの場合よりも具体的な選択をすでに済ませています。この一文は、規則が実装される前はここで"
+#~ " *意図* を述べたものでした。現在は文字どおりコードの動作であり、裏で残りの値がマージされることもありません。"
+
+#~ msgid ""
+#~ "A ``typst_template_package`` build with "
+#~ "``typst_template_mapping`` not set at all "
+#~ "reaches this same case by a side"
+#~ " door rather than by a rule of"
+#~ " its own: typsphinx passes only what"
+#~ " was explicitly mapped, and nothing "
+#~ "was, so the mapping is empty and"
+#~ " can target nothing -- and the "
+#~ "``title``/``authors``/ ``date`` back-fill that"
+#~ " would otherwise supply a default is"
+#~ " itself withheld on the package route"
+#~ " (see :doc:`templates`'s Configuration-Based "
+#~ "Templates section)."
+#~ msgstr ""
+#~ "``typst_template_mapping`` をまったく設定せずに "
+#~ "``typst_template_package`` "
+#~ "を使うビルドも、同じ状態になります。ただし、専用の規則があるわけではなく、結果としてそうなるだけです。typsphinxは明示的に対応付けられたものだけを渡します。何も対応付けられていなければマッピングは空で、対応付けの先もありません。さらに、通常なら既定値を補う"
+#~ " ``title``/``authors``/``date`` "
+#~ "の補完も、パッケージを使う経路では行われません（:doc:`templates` "
+#~ "の「設定によるテンプレート」セクションを参照）。"
+
+#~ msgid ""
+#~ "If you use ``typst_template_package`` and "
+#~ "want the same behavior, opt in "
+#~ "explicitly: declare a ``lang`` parameter "
+#~ "in your own wrapping template and "
+#~ "then set it through ``typst_elements``, "
+#~ "as shown below."
+#~ msgstr ""
+#~ "``typst_template_package`` "
+#~ "で同じ動作が必要な場合は、明示的に有効にしてください。パッケージを包むカスタムテンプレートで ``lang`` "
+#~ "パラメーターを宣言し、以下のように ``typst_elements`` で値を設定します。"
+
+#~ msgid ""
+#~ "typsphinx integrates with Sphinx's standard"
+#~ " extension mechanism. For custom nodes "
+#~ "from third-party extensions (for example"
+#~ " sphinxcontrib-mermaid), register Typst "
+#~ "handlers in your ``conf.py``:"
+#~ msgstr ""
+#~ "typsphinxは、Sphinxの標準の拡張の仕組みに対応しています。サードパーティ拡張機能（sphinxcontrib-"
+#~ "mermaidなど）の独自ノードについては、``conf.py`` でTypst用のハンドラーを登録してください："
+
+#~ msgid ""
+#~ "typsphinx uses Sphinx's standard "
+#~ "``app.add_node()`` API; no custom registry "
+#~ "is needed."
+#~ msgstr "typsphinxはSphinxの標準API ``app.add_node()`` を使用するため、独自のレジストリは不要です。"
+
+#~ msgid ""
+#~ "You can add Typst support for any"
+#~ " extension by registering handlers in "
+#~ "``conf.py`` this way."
+#~ msgstr "このように ``conf.py`` でハンドラーを登録すれば、どの拡張機能にもTypstのサポートを追加できます。"
+
