@@ -11,30 +11,36 @@ msgstr ""
 "POT-Creation-Date: 2026-11-05 14:21+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language: ja\n"
 "Language-Team: ja <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: ../../source/user_guide/bibliography.rst:2
 msgid "Bibliography and Citations"
-msgstr ""
+msgstr "参考文献と引用"
 
 #: ../../source/user_guide/bibliography.rst:4
 msgid ""
 "typsphinx renders bibliographies and citations by rendering "
-"`sphinxcontrib-bibtex <https://pypi.org/project/sphinxcontrib-"
-"bibtex/>`_'s *resolved* citation nodes as ordinary Typst content. That is"
-" the defining guarantee for this feature: typsphinx carries **zero** "
-"bibliography-specific code. By the time a document reaches the Typst "
-"translator, sphinxcontrib-bibtex has already turned every ``:cite:`` role"
-" and every ``.. bibliography::`` directive into plain docutils citation, "
-"reference and inline nodes, and the generic visitors that already existed"
-" handle them. Nothing in the pipeline knows what a BibTeX key is."
+"`sphinxcontrib-bibtex <https://pypi.org/project/sphinxcontrib-bibtex/>`_'s"
+" *resolved* citation nodes as ordinary Typst content. That is the defining"
+" guarantee for this feature: typsphinx carries **zero** bibliography-"
+"specific code. By the time a document reaches the Typst translator, "
+"sphinxcontrib-bibtex has already turned every ``:cite:`` role and every "
+"``.. bibliography::`` directive into plain docutils citation, reference "
+"and inline nodes, and the generic visitors that already existed handle "
+"them. Nothing in the pipeline knows what a BibTeX key is."
 msgstr ""
+"typsphinxは、`sphinxcontrib-bibtex <https://pypi.org/project/sphinxcontrib-"
+"bibtex/>`_ が *解決した* "
+"引用ノードを通常のTypstの内容として描画することで、参考文献と引用を出力します。この機能の基本となる保証は、typsphinxに参考文献専用のコードが"
+" **一切ない** ことです。文書がTypstのトランスレーターに届く時点で、sphinxcontrib-bibtexはすべての "
+"``:cite:`` ロールと ``.. bibliography::`` "
+"ディレクティブを、docutilsの通常の引用、参照、インラインの各ノードに変換し終えています。それらを処理するのは、以前からある汎用のvisitorです。この処理の流れの中に、BibTeXのキーを認識する部分はありません。"
 
 #: ../../source/user_guide/bibliography.rst:14
 msgid ""
@@ -42,153 +48,175 @@ msgid ""
 "what typsphinx supports, and the constraints you can trip are its "
 "constraints rather than typsphinx's."
 msgstr ""
+"つまり、sphinxcontrib-"
+"bibtexがサポートするものは、typsphinxでもサポートされます。また、注意が必要な制約は、typsphinxではなくsphinxcontrib-"
+"bibtexの制約です。"
 
 #: ../../source/user_guide/bibliography.rst:19
 msgid "Plain reStructuredText Citations"
-msgstr ""
+msgstr "通常のreStructuredTextの引用"
 
 #: ../../source/user_guide/bibliography.rst:21
 msgid ""
 "Plain reStructuredText citations need no extension at all. A ``[Ref]_`` "
 "reference and its ``.. [Ref]`` citation target render directly:"
 msgstr ""
+"通常のreStructuredTextの引用には、拡張機能は必要ありません。``[Ref]_`` という参照と、そのターゲットである ``.. "
+"[Ref]`` は、そのまま描画されます："
 
 #: ../../source/user_guide/bibliography.rst:30
 msgid ""
 "The rest of this page covers BibTeX-based citations, which need "
 "sphinxcontrib-bibtex."
-msgstr ""
+msgstr "このページの残りの部分では、sphinxcontrib-bibtexが必要な、BibTeXを使った引用について説明します。"
 
 #: ../../source/user_guide/bibliography.rst:34
 msgid "Setup"
-msgstr ""
+msgstr "セットアップ"
 
 #: ../../source/user_guide/bibliography.rst:36
 msgid ""
 "``sphinxcontrib-bibtex`` is **not** a typsphinx dependency. typsphinx "
-"itself carries only Sphinx, docutils and Typst at runtime, so you install"
-" the bibliography extension yourself::"
+"itself carries only Sphinx, docutils and Typst at runtime, so you install "
+"the bibliography extension yourself::"
 msgstr ""
+"``sphinxcontrib-bibtex`` はtypsphinxの依存関係には "
+"**含まれていません**。typsphinxが実行時に必要とするのは、Sphinx、docutils、Typstだけです。参考文献の拡張機能は、別途インストールしてください："
 
 #: ../../source/user_guide/bibliography.rst:42
 msgid ""
 "Then enable it in your own ``conf.py`` alongside typsphinx, and point it "
 "at your ``.bib`` files:"
-msgstr ""
+msgstr "次に、``conf.py`` でtypsphinxと一緒に有効にし、``.bib`` ファイルを指定します："
 
 #: ../../source/user_guide/bibliography.rst:54
 msgid ""
 "No typsphinx setting needs to change. There is no bibliography-related "
-"configuration value in typsphinx, because there is no bibliography-"
-"related code path to configure."
+"configuration value in typsphinx, because there is no bibliography-related"
+" code path to configure."
 msgstr ""
+"typsphinxの設定を変更する必要はありません。参考文献に関するコードがないため、参考文献に関する設定値もtypsphinxにはありません。"
 
 #: ../../source/user_guide/bibliography.rst:59
 msgid "What Is Supported"
-msgstr ""
+msgstr "サポートされるもの"
 
 #: ../../source/user_guide/bibliography.rst:61
 msgid ""
 "Every form below is exercised end to end by the test suite, in both the "
 "emitted ``.typ`` markup and the compiled PDF."
 msgstr ""
+"以下のすべての形式は、出力される ``.typ`` "
+"のマークアップとコンパイル後のPDFの両方について、テストスイートで一連の処理を通して確認されています。"
 
 #: ../../source/user_guide/bibliography.rst:65
 msgid "Parenthetical Citations"
-msgstr ""
+msgstr "括弧付きの引用"
 
 #: ../../source/user_guide/bibliography.rst:67
 msgid ""
 "``:cite:p:`` renders as a bracketed citation group, the usual "
 "``[1]``-style parenthetical reference:"
-msgstr ""
+msgstr "``:cite:p:`` は角括弧で囲まれた引用になります。一般的な ``[1]`` 形式の括弧付きの参照です："
 
 #: ../../source/user_guide/bibliography.rst:75
 msgid "Textual Citations"
-msgstr ""
+msgstr "本文中の引用"
 
 #: ../../source/user_guide/bibliography.rst:77
 msgid ""
 "``:cite:t:`` renders the author name *outside* the bracket group, so the "
 "citation reads as part of the sentence:"
-msgstr ""
+msgstr "``:cite:t:`` は著者名を角括弧の *外側* に表示するため、引用が文の一部として読めます："
 
 #: ../../source/user_guide/bibliography.rst:85
 msgid "Multi-Key Citations"
-msgstr ""
+msgstr "複数のキーの引用"
 
 #: ../../source/user_guide/bibliography.rst:87
 msgid ""
-"A single role naming several keys renders as **one** bracketed group, not"
-" as one group per key:"
-msgstr ""
+"A single role naming several keys renders as **one** bracketed group, not "
+"as one group per key:"
+msgstr "1つのロールに複数のキーを指定すると、キーごとに分かれるのではなく、**1つ** の角括弧にまとめて表示されます："
 
 #: ../../source/user_guide/bibliography.rst:95
 msgid "Footnote Citations"
-msgstr ""
+msgstr "脚注による引用"
 
 #: ../../source/user_guide/bibliography.rst:97
 msgid ""
-"``:footcite:`` paired with ``.. footbibliography::`` renders as real "
-"Typst footnotes, printed at the foot of the page where the citing site "
-"appears -- not collected into a list at the end of the document:"
+"``:footcite:`` paired with ``.. footbibliography::`` renders as real Typst"
+" footnotes, printed at the foot of the page where the citing site appears "
+"-- not collected into a list at the end of the document:"
 msgstr ""
+"``:footcite:`` と ``.. footbibliography::`` "
+"を組み合わせると、Typstの本物の脚注になります。文書の末尾にまとめられるのではなく、引用した箇所があるページの下部に表示されます："
 
 #: ../../source/user_guide/bibliography.rst:107
 msgid ""
-"Citing the same key a second time emits a bare reuse reference rather "
-"than a second footnote body, so the entry text is not duplicated on the "
-"page."
+"Citing the same key a second time emits a bare reuse reference rather than"
+" a second footnote body, so the entry text is not duplicated on the page."
 msgstr ""
+"同じキーをもう一度引用すると、脚注の本文が再び出力されるのではなく、既存の脚注への参照だけが出力されます。そのため、文献の記述がページ上で重複することはありません。"
 
 #: ../../source/user_guide/bibliography.rst:111
 msgid "Reference Lists"
-msgstr ""
+msgstr "参考文献リスト"
 
 #: ../../source/user_guide/bibliography.rst:113
 msgid ""
-"``.. bibliography::`` renders as a Typst ``grid``: one row per entry, "
-"each row carrying the pybtex label and the formatted entry body."
+"``.. bibliography::`` renders as a Typst ``grid``: one row per entry, each"
+" row carrying the pybtex label and the formatted entry body."
 msgstr ""
+"``.. bibliography::`` は、Typstの ``grid`` "
+"として描画されます。文献ごとに1行で、各行にはpybtexのラベルと整形済みの文献の記述が入ります。"
 
 #: ../../source/user_guide/bibliography.rst:123
 msgid ""
-"A bare directive renders only the entries actually cited somewhere in the"
-" project, not every entry in your ``.bib`` files. Add the ``:all:`` "
-"option if you want the whole file listed."
+"A bare directive renders only the entries actually cited somewhere in the "
+"project, not every entry in your ``.bib`` files. Add the ``:all:`` option "
+"if you want the whole file listed."
 msgstr ""
+"オプションなしのディレクティブが描画するのは、プロジェクトのどこかで実際に引用されている文献だけで、``.bib`` "
+"ファイルのすべての文献ではありません。ファイル全体を一覧にするには、``:all:`` オプションを付けてください。"
 
 #: ../../source/user_guide/bibliography.rst:128
 msgid "Several Reference Lists in One Project"
-msgstr ""
+msgstr "1つのプロジェクトでの複数の参考文献リスト"
 
 #: ../../source/user_guide/bibliography.rst:130
 msgid ""
 "Multiple ``.. bibliography::`` directives render as independent grids. A "
 "common shape is one chapter-local list narrowed with ``:filter:`` plus a "
-"corpus-wide list at the end of the project; each renders its own rows, "
-"and neither interferes with the other. See the first constraint below for"
-" how that interacts with an entry two lists both own."
+"corpus-wide list at the end of the project; each renders its own rows, and"
+" neither interferes with the other. See the first constraint below for how"
+" that interacts with an entry two lists both own."
 msgstr ""
+"複数の ``.. bibliography::`` "
+"ディレクティブは、それぞれ独立したgridとして描画されます。よくある構成は、``:filter:`` "
+"で絞り込んだ章ごとのリストと、プロジェクトの末尾に置く全体のリストの組み合わせです。どちらも自分の行を描画し、互いに干渉しません。両方のリストに含まれる文献の扱いについては、後述の最初の制約を参照してください。"
 
 #: ../../source/user_guide/bibliography.rst:137
 msgid "Citations Across the ``#include()`` Boundary"
-msgstr ""
+msgstr "``#include()`` の境界を越える引用"
 
 #: ../../source/user_guide/bibliography.rst:139
 msgid ""
 "A citing site in an included document resolves against a ``.. "
-"bibliography::`` living in a *different* document, and the resulting link"
-" survives the Typst ``#include()`` boundary into the compiled PDF. This "
+"bibliography::`` living in a *different* document, and the resulting link "
+"survives the Typst ``#include()`` boundary into the compiled PDF. This "
 "works for the ordinary layout in which a master document is a pure "
-"toctree, every chapter is an included file, and the reference list sits "
-"in its own chapter -- so every single citation has to cross an include "
+"toctree, every chapter is an included file, and the reference list sits in"
+" its own chapter -- so every single citation has to cross an include "
 "boundary to reach its entry."
 msgstr ""
+"取り込まれた文書の中の引用は、*別の* 文書にある ``.. bibliography::`` に対して解決されます。そのリンクは、Typstの "
+"``#include()`` "
+"の境界を越えて、コンパイル後のPDFでも機能します。これは、マスター文書がtoctreeだけで、すべての章が取り込まれるファイルであり、参考文献リストが独立した章にあるという、よくある構成でも動作します。この構成では、どの引用も、文献にたどり着くためにincludeの境界を越える必要があります。"
 
 #: ../../source/user_guide/bibliography.rst:147
 msgid "Constraints You Can Trip"
-msgstr ""
+msgstr "注意が必要な制約"
 
 #: ../../source/user_guide/bibliography.rst:149
 msgid ""
@@ -196,45 +224,57 @@ msgid ""
 "the behaviour of sphinxcontrib-bibtex that typsphinx faithfully passes "
 "through."
 msgstr ""
+"以下の3つの制約は、理論上のものではなく、実際に測定した動作です。いずれもsphinxcontrib-"
+"bibtexの動作で、typsphinxはそれをそのまま反映しています。"
 
 #: ../../source/user_guide/bibliography.rst:153
 msgid "Entries Appear Once Per Reference List, Not Once Per Document"
-msgstr ""
+msgstr "文献が現れるのは、文書ごとではなく参考文献リストごとに1回"
 
 #: ../../source/user_guide/bibliography.rst:155
 msgid ""
 "Exactly-once is a *per reference list* property. An entry owned by two "
-"``.. bibliography::`` directives -- say a chapter-local filtered list and"
-" a corpus-wide list -- legitimately renders **twice** in the finished "
-"PDF, once in each grid. That is correct output, not a duplication bug."
+"``.. bibliography::`` directives -- say a chapter-local filtered list and "
+"a corpus-wide list -- legitimately renders **twice** in the finished PDF, "
+"once in each grid. That is correct output, not a duplication bug."
 msgstr ""
+"1回だけという性質は、*参考文献リストごと* に成り立ちます。章ごとに絞り込んだリストと全体のリストのように、2つの ``.. "
+"bibliography::`` ディレクティブの両方に含まれる文献は、完成したPDFで各gridに1回ずつ、合計 **2回** "
+"表示されます。これは正しい出力で、重複の不具合ではありません。"
 
 #: ../../source/user_guide/bibliography.rst:160
 msgid ""
 "On the test suite's own four-entry fixture the measured entry-body "
-"occurrence counts in the compiled PDF are 1, 2, 1 and 0: the ``2`` is the"
-" key that two bibliographies both own, and the ``0`` is an entry nothing "
-"cites. If you are writing your own check over generated output, count per"
-" grid rather than per document."
+"occurrence counts in the compiled PDF are 1, 2, 1 and 0: the ``2`` is the "
+"key that two bibliographies both own, and the ``0`` is an entry nothing "
+"cites. If you are writing your own check over generated output, count per "
+"grid rather than per document."
 msgstr ""
+"テストスイートにある4件の文献のフィクスチャでは、コンパイル後のPDFに文献の記述が現れる回数は、それぞれ1、2、1、0回でした。``2`` "
+"は2つの参考文献リストの両方に含まれるキー、``0`` "
+"はどこからも引用されていない文献です。生成された出力を自分で検査する場合は、文書ごとではなくgridごとに数えてください。"
 
 #: ../../source/user_guide/bibliography.rst:167
 msgid "The Key-on-Left ``:filter:`` Form Degrades Silently"
-msgstr ""
+msgstr "変数keyを左に置いた ``:filter:`` は警告なしに機能しなくなる"
 
 #: ../../source/user_guide/bibliography.rst:169
 msgid "``:filter:`` expressions must put the key *string* on the left:"
-msgstr ""
+msgstr "``:filter:`` の式では、キーの *文字列* を左側に置く必要があります："
 
 #: ../../source/user_guide/bibliography.rst:176
 msgid ""
-"Writing the comparison the other way round -- ``key == \"Smith2020\"`` --"
-" is a **silent** failure. The grid simply empties, while the build still "
-"exits 0 with **zero warnings, even under** ``-W``. The citing sites do "
-"not warn either, because they fall back to a corpus-wide bibliography "
+"Writing the comparison the other way round -- ``key == \"Smith2020\"`` -- "
+"is a **silent** failure. The grid simply empties, while the build still "
+"exits 0 with **zero warnings, even under** ``-W``. The citing sites do not"
+" warn either, because they fall back to a corpus-wide bibliography "
 "elsewhere in the project, so sphinxcontrib-bibtex's "
 "``bibtex.key_not_found`` never fires."
 msgstr ""
+"比較を逆向きに ``key == \"Smith2020\"`` と書くと、**何の通知もなく** "
+"失敗します。gridが空になるだけで、ビルドは終了コード0で終わり、``-W`` を付けても "
+"**警告は1件も出ません**。引用した箇所でも、プロジェクトの別の場所にある全体の参考文献リストにフォールバックするため、警告は出ません。したがって、sphinxcontrib-"
+"bibtexの ``bibtex.key_not_found`` も発生しません。"
 
 #: ../../source/user_guide/bibliography.rst:182
 msgid ""
@@ -243,28 +283,35 @@ msgid ""
 "expect are present. A clean strict build is not evidence that the filter "
 "matched anything."
 msgstr ""
+"そのため、ビルドに警告がないことを確認しても、この問題は検出できません。``:filter:`` を使う場合は、*描画された* "
+"出力を確認してください。gridを見て、期待した行があることを確かめます。警告を許さないビルドが問題なく終わっても、フィルターが何かに一致した証拠にはなりません。"
 
 #: ../../source/user_guide/bibliography.rst:187
 msgid "``:keyprefix:`` Is Load-Bearing"
-msgstr ""
+msgstr "``:keyprefix:`` は省略できない"
 
 #: ../../source/user_guide/bibliography.rst:189
 msgid ""
 "When the same key is rendered by two bibliographies in one project, the "
 "second one needs ``:keyprefix:`` to keep its anchors distinct:"
 msgstr ""
+"1つのプロジェクトで同じキーを2つの参考文献リストに描画する場合、アンカーを区別するために、2つ目のリストに ``:keyprefix:`` "
+"が必要です："
 
 #: ../../source/user_guide/bibliography.rst:198
 msgid ""
-"This is not cosmetic. Removing ``:keyprefix:`` in that situation is a "
-"hard ``bibtex.duplicate_citation`` failure under a strict (``-W``) build."
-" The prefix stays internal to the anchors -- it does not leak into the "
-"rendered labels or entry bodies."
+"This is not cosmetic. Removing ``:keyprefix:`` in that situation is a hard"
+" ``bibtex.duplicate_citation`` failure under a strict (``-W``) build. The "
+"prefix stays internal to the anchors -- it does not leak into the rendered"
+" labels or entry bodies."
 msgstr ""
+"これは見た目だけの問題ではありません。この状況で ``:keyprefix:`` を取り除くと、警告をエラーとして扱うビルド（``-W``）は "
+"``bibtex.duplicate_citation`` "
+"で失敗します。この接頭辞はアンカーの内部でだけ使われ、表示されるラベルや文献の記述には現れません。"
 
 #: ../../source/user_guide/bibliography.rst:204
 msgid "Citation Style Is Owned By pybtex"
-msgstr ""
+msgstr "引用スタイルはpybtexが決める"
 
 #: ../../source/user_guide/bibliography.rst:206
 msgid ""
@@ -274,51 +321,61 @@ msgid ""
 "whatever string pybtex produced for a label or an entry body is emitted "
 "into the Typst output as-is."
 msgstr ""
+"引用のラベルと各文献の記述の書式は、`pybtex <https://pypi.org/project/pybtex/>`_ "
+"が作ります。スタイルは、sphinxcontrib-bibtexの ``bibtex_default_style`` "
+"で選択します。typsphinxは書式を変更しません。ラベルや文献の記述としてpybtexが生成した文字列が、そのままTypstの出力に書き込まれます。"
 
 #: ../../source/user_guide/bibliography.rst:212
 msgid ""
 "In particular, **Typst's own** ``#bibliography()`` **and** ``#cite()`` "
-"**functions are deliberately not used.** A reference list is emitted as a"
-" ``grid`` of already-formatted rows, and a citation as an already-"
-"formatted reference. The consequences are worth stating plainly:"
+"**functions are deliberately not used.** A reference list is emitted as a "
+"``grid`` of already-formatted rows, and a citation as an already-formatted"
+" reference. The consequences are worth stating plainly:"
 msgstr ""
+"特に、**Typst自身の** ``#bibliography()`` **関数と** ``#cite()`` "
+"**関数は、意図的に使用していません。** 参考文献リストは整形済みの行からなる ``grid`` "
+"として、引用は整形済みの参照として出力されます。その結果、次のようになります："
 
 #: ../../source/user_guide/bibliography.rst:217
 msgid ""
 "Typst's CSL styles are **unavailable**. Supplying a ``.csl`` file has no "
 "effect on typsphinx output."
 msgstr ""
+"TypstのCSLスタイルは **使用できません**。``.csl`` ファイルを用意しても、typsphinxの出力には影響しません。"
 
 #: ../../source/user_guide/bibliography.rst:219
 msgid ""
 "Typst never sees your ``.bib`` files. It sees only text that pybtex "
 "already rendered."
-msgstr ""
+msgstr "Typstが ``.bib`` ファイルを読むことはありません。Typstに渡されるのは、pybtexが整形し終えたテキストだけです。"
 
 #: ../../source/user_guide/bibliography.rst:221
 msgid ""
 "To change how citations and entries look, configure pybtex and "
 "sphinxcontrib-bibtex -- not Typst."
-msgstr ""
+msgstr "引用や文献の見た目を変えるには、Typstではなく、pybtexとsphinxcontrib-bibtexを設定します。"
 
 #: ../../source/user_guide/bibliography.rst:224
 msgid ""
-"This is the same choice Sphinx's own LaTeX builder makes: it emits "
-"pybtex-rendered ``\\bibitem`` entries rather than handing the ``.bib`` "
-"file to BibTeX. Keeping the same ownership boundary is what lets the "
-"Typst, LaTeX and HTML builders agree on labels, bodies and ordering for "
-"the same sources, which the test suite asserts as a three-way comparison."
+"This is the same choice Sphinx's own LaTeX builder makes: it emits pybtex-"
+"rendered ``\\bibitem`` entries rather than handing the ``.bib`` file to "
+"BibTeX. Keeping the same ownership boundary is what lets the Typst, LaTeX "
+"and HTML builders agree on labels, bodies and ordering for the same "
+"sources, which the test suite asserts as a three-way comparison."
 msgstr ""
+"これは、Sphinx自身のLaTeXビルダーと同じ選択です。LaTeXビルダーも、``.bib`` "
+"ファイルをBibTeXに渡すのではなく、pybtexが整形した ``\\bibitem`` "
+"のエントリを出力します。役割の分担を同じにしているため、同じソースに対して、Typst、LaTeX、HTMLの各ビルダーのラベル、文献の記述、順序が一致します。テストスイートでは、この3つを比較して一致を確認しています。"
 
 #: ../../source/user_guide/bibliography.rst:231
 msgid "See Also"
-msgstr ""
+msgstr "関連項目"
 
 #: ../../source/user_guide/bibliography.rst:233
 msgid ":doc:`builders` - Understanding the typst and typstpdf builders"
-msgstr ""
+msgstr ":doc:`builders` - typstビルダーとtypstpdfビルダーの説明"
 
 #: ../../source/user_guide/bibliography.rst:234
-msgid ":doc:`configuration` - Configuration options available in ``conf.py``"
-msgstr ""
-
+msgid ""
+":doc:`configuration` - Configuration options available in ``conf.py``"
+msgstr ":doc:`configuration` - ``conf.py`` で使える設定オプション"

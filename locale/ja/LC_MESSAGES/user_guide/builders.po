@@ -10,12 +10,12 @@ msgstr ""
 "POT-Creation-Date: 2026-08-22 09:56+0000\n"
 "PO-Revision-Date: 2025-11-01 22:10+0900\n"
 "Last-Translator: YuSabo <yusabo90002@gmail.com>\n"
-"Language: ja\n"
 "Language-Team: Japanese\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: ../../source/user_guide/builders.rst:2
@@ -24,7 +24,7 @@ msgstr "ビルダー"
 
 #: ../../source/user_guide/builders.rst:4
 msgid "typsphinx provides two builders for different use cases."
-msgstr "typsphinxは、異なる用途に対応する2つのビルダーを提供しています。"
+msgstr "typsphinxは、異なる用途に対応する2つのビルダーを提供します。"
 
 #: ../../source/user_guide/builders.rst:7
 msgid "Overview"
@@ -42,7 +42,7 @@ msgstr "出力"
 
 #: ../../source/user_guide/builders.rst:15
 msgid "Use Case"
-msgstr "使用ケース"
+msgstr "用途"
 
 #: ../../source/user_guide/builders.rst:16
 msgid "``typst``"
@@ -54,7 +54,7 @@ msgstr "``.typ`` ファイル"
 
 #: ../../source/user_guide/builders.rst:18
 msgid "Edit Typst markup manually, use external Typst CLI"
-msgstr "Typstマークアップを手動で編集、外部のTypst CLIを使用"
+msgstr "Typstマークアップの手動編集、外部のTypst CLIの使用"
 
 #: ../../source/user_guide/builders.rst:19
 msgid "``typstpdf``"
@@ -66,11 +66,11 @@ msgstr "``.pdf`` ファイル"
 
 #: ../../source/user_guide/builders.rst:21
 msgid "Direct PDF generation, CI/CD pipelines"
-msgstr "直接PDF生成、CI/CDパイプライン"
+msgstr "PDFの直接生成、CI/CDパイプライン"
 
 #: ../../source/user_guide/builders.rst:24
 msgid "typst Builder"
-msgstr "typst ビルダー"
+msgstr "typstビルダー"
 
 #: ../../source/user_guide/builders.rst:26
 msgid "The ``typst`` builder generates Typst markup files (``.typ``)."
@@ -79,7 +79,7 @@ msgstr "``typst`` ビルダーは、Typstマークアップファイル（``.typ
 #: ../../source/user_guide/builders.rst:29
 #: ../../source/user_guide/builders.rst:77
 msgid "Usage"
-msgstr "使用方法"
+msgstr "使い方"
 
 #: ../../source/user_guide/builders.rst:38
 msgid "Generates ``.typ`` files in the output directory"
@@ -91,23 +91,28 @@ msgid ""
 "own target path, plus a **content** file named after the entry's source "
 "document"
 msgstr ""
+"``typst_documents`` の各エントリについて、そのエントリのターゲットパスに **ラッパー** "
+"ファイルを書き出し、さらにエントリのソース文書に基づく名前の **コンテンツ** ファイルを書き出します"
 
 #: ../../source/user_guide/builders.rst:42
 msgid ""
 "Every document in the project gets a content file, whether or not it is "
 "named in ``typst_documents``"
 msgstr ""
+"``typst_documents`` に指定されているかどうかにかかわらず、プロジェクト内のすべての文書についてコンテンツファイルを書き出します"
 
 #: ../../source/user_guide/builders.rst:44
 msgid ""
 "See :doc:`output_layout` for the full wrapper/content contract and which "
 "file to compile"
 msgstr ""
+"ラッパーとコンテンツファイルの取り決めの全体と、どのファイルをコンパイルすべきかについては、:doc:`output_layout` "
+"を参照してください"
 
 #: ../../source/user_guide/builders.rst:48
 #: ../../source/user_guide/builders.rst:91
 msgid "When to Use"
-msgstr "使用すべき場合"
+msgstr "適した場面"
 
 #: ../../source/user_guide/builders.rst:50
 msgid "You want to edit the generated Typst markup"
@@ -115,7 +120,7 @@ msgstr "生成されたTypstマークアップを編集したい場合"
 
 #: ../../source/user_guide/builders.rst:51
 msgid "You have a specific Typst CLI version"
-msgstr "特定のTypst CLIバージョンを使用する場合"
+msgstr "特定のバージョンのTypst CLIを使っている場合"
 
 #: ../../source/user_guide/builders.rst:52
 msgid "You need fine control over compilation"
@@ -123,7 +128,7 @@ msgstr "コンパイルを細かく制御する必要がある場合"
 
 #: ../../source/user_guide/builders.rst:53
 msgid "You want to learn Typst syntax"
-msgstr "Typst構文を学びたい場合"
+msgstr "Typstの構文を学びたい場合"
 
 #: ../../source/user_guide/builders.rst:56
 msgid "Manual Compilation"
@@ -135,13 +140,17 @@ msgid ""
 "**wrapper**, not the docname-named content file -- see "
 ":doc:`output_layout` for the full wrapper/content contract."
 msgstr ""
+"``.typ`` ファイルを生成したら、Typst "
+"CLIでコンパイルします。docnameに基づく名前のコンテンツファイルではなく、**ラッパー** "
+"をコンパイルしてください。ラッパーとコンテンツファイルの取り決めの全体は、:doc:`output_layout` を参照してください。"
 
 #: ../../source/user_guide/builders.rst:72
 msgid "typstpdf Builder"
-msgstr "typstpdf ビルダー"
+msgstr "typstpdfビルダー"
 
 #: ../../source/user_guide/builders.rst:74
-msgid "The ``typstpdf`` builder generates PDF files directly using typst-py."
+msgid ""
+"The ``typstpdf`` builder generates PDF files directly using typst-py."
 msgstr "``typstpdf`` ビルダーは、typst-pyを使用してPDFファイルを直接生成します。"
 
 #: ../../source/user_guide/builders.rst:86
@@ -154,7 +163,7 @@ msgstr "外部ツールは不要です"
 
 #: ../../source/user_guide/builders.rst:88
 msgid "Uses typst-py Python bindings"
-msgstr "typst-py Pythonバインディングを使用します"
+msgstr "typst-pyのPythonバインディングを使用します"
 
 #: ../../source/user_guide/builders.rst:93
 msgid "You want PDF output immediately"
@@ -162,7 +171,7 @@ msgstr "すぐにPDF出力が必要な場合"
 
 #: ../../source/user_guide/builders.rst:94
 msgid "You're running in CI/CD without Typst CLI"
-msgstr "Typst CLIなしでCI/CDを実行している場合"
+msgstr "Typst CLIのないCI/CD環境で実行する場合"
 
 #: ../../source/user_guide/builders.rst:95
 msgid "You want self-contained builds"
@@ -178,15 +187,15 @@ msgstr "利点"
 
 #: ../../source/user_guide/builders.rst:101
 msgid "**No external dependencies**: Everything runs in Python"
-msgstr "**外部依存関係なし**: すべてPython内で実行されます"
+msgstr "**外部依存なし**: すべてPython内で実行されます"
 
 #: ../../source/user_guide/builders.rst:102
 msgid "**Faster setup**: No need to install Typst CLI"
-msgstr "**高速なセットアップ**: Typst CLIをインストールする必要がありません"
+msgstr "**素早いセットアップ**: Typst CLIをインストールする必要がありません"
 
 #: ../../source/user_guide/builders.rst:103
 msgid "**Reproducible builds**: Same output across environments"
-msgstr "**再現可能なビルド**: 環境間で同じ出力を得られます"
+msgstr "**再現可能なビルド**: どの環境でも同じ出力が得られます"
 
 #: ../../source/user_guide/builders.rst:104
 msgid "**CI/CD friendly**: Works in restricted environments"
@@ -198,20 +207,20 @@ msgstr "設定"
 
 #: ../../source/user_guide/builders.rst:109
 msgid "Both builders share the same configuration options in ``conf.py``."
-msgstr "両方のビルダーは、``conf.py`` で同じ設定オプションを共有します。"
+msgstr "どちらのビルダーも、``conf.py`` の同じ設定オプションを使用します。"
 
 #: ../../source/user_guide/builders.rst:112
 msgid "Document Definitions"
-msgstr "ドキュメント定義"
+msgstr "文書の定義"
 
 #: ../../source/user_guide/builders.rst:122
 msgid ""
 "The second tuple element names the **wrapper** file for that entry, and "
-"only the wrapper -- it does not govern the entry's content file. With the"
-" configuration shown above, the builders emit four root-level ``.typ`` "
+"only the wrapper -- it does not govern the entry's content file. With the "
+"configuration shown above, the builders emit four root-level ``.typ`` "
 "files: wrappers ``main.typ`` and ``api-ref.typ``, and content files "
-"``index.typ`` and ``api.typ``, named after the two source documents shown"
-" above. Both entries use the same registry key -- the reserved "
+"``index.typ`` and ``api.typ``, named after the two source documents shown "
+"above. Both entries use the same registry key -- the reserved "
 "``\"typst\"`` key, since neither entry names a fifth element -- so its "
 "bundle is copied once, one directory down under the reserved output "
 "directory, rather than adding a root-level file. Under the ``typstpdf`` "
@@ -219,6 +228,14 @@ msgid ""
 "and no others. See :doc:`output_layout` for the full wrapper/content "
 "contract."
 msgstr ""
+"タプルの2番目の要素は、そのエントリの **ラッパー** "
+"ファイルの名前だけを指定します。エントリのコンテンツファイルには影響しません。上の設定では、出力のルートに4つの ``.typ`` "
+"ファイルが出力されます。ラッパーの ``main.typ`` と ``api-"
+"ref.typ``、そして上の2つのソース文書に基づく名前のコンテンツファイル ``index.typ`` と ``api.typ`` "
+"です。どちらのエントリも5番目の要素を指定していないため、同じレジストリキー、つまり予約キー ``\"typst\"`` "
+"を使用します。そのため、バンドルは1回だけコピーされます。コピー先は予約済みの出力ディレクトリの1階層下なので、ルートのファイルは増えません。``typstpdf``"
+" ビルダーでPDFになるのはラッパーだけです。つまり ``main.pdf`` と ``api-ref.pdf`` "
+"だけが生成されます。ラッパーとコンテンツファイルの取り決めの全体は、:doc:`output_layout` を参照してください。"
 
 #: ../../source/user_guide/builders.rst:135
 msgid "Builder-Specific Options"
@@ -228,7 +245,7 @@ msgstr "ビルダー固有のオプション"
 msgid ""
 "There are no builder-specific options currently. All ``typst_*`` "
 "configuration options apply to both builders."
-msgstr "現在、ビルダー固有のオプションはありません。すべての ``typst_*`` 設定オプションは両方のビルダーに適用されます。"
+msgstr "現在、ビルダー固有のオプションはありません。``typst_*`` 設定オプションは、すべて両方のビルダーに適用されます。"
 
 #: ../../source/user_guide/builders.rst:141
 msgid "Choosing a Builder"
@@ -236,7 +253,7 @@ msgstr "ビルダーの選択"
 
 #: ../../source/user_guide/builders.rst:143
 msgid "Use ``typst`` if:"
-msgstr "``typst`` を使用すべき場合："
+msgstr "``typst`` が適しているのは、次のような場合です："
 
 #: ../../source/user_guide/builders.rst:145
 msgid "You want to customize the generated Typst code"
@@ -244,27 +261,27 @@ msgstr "生成されたTypstコードをカスタマイズしたい場合"
 
 #: ../../source/user_guide/builders.rst:146
 msgid "You need specific Typst CLI features"
-msgstr "特定のTypst CLI機能が必要な場合"
+msgstr "Typst CLIの特定の機能が必要な場合"
 
 #: ../../source/user_guide/builders.rst:147
 msgid "You're learning Typst and want to see the markup"
-msgstr "Typstを学習中でマークアップを確認したい場合"
+msgstr "Typstを学習中で、マークアップを確認したい場合"
 
 #: ../../source/user_guide/builders.rst:149
 msgid "Use ``typstpdf`` if:"
-msgstr "``typstpdf`` を使用すべき場合："
+msgstr "``typstpdf`` が適しているのは、次のような場合です："
 
 #: ../../source/user_guide/builders.rst:151
 msgid "You just want PDF output"
-msgstr "単にPDF出力が必要な場合"
+msgstr "PDF出力だけが必要な場合"
 
 #: ../../source/user_guide/builders.rst:152
 msgid "You're building in CI/CD"
-msgstr "CI/CDでビルドしている場合"
+msgstr "CI/CDでビルドする場合"
 
 #: ../../source/user_guide/builders.rst:153
 msgid "You want the simplest workflow"
-msgstr "最もシンプルなワークフローが必要な場合"
+msgstr "最もシンプルなワークフローを求める場合"
 
 #: ../../source/user_guide/builders.rst:154
 msgid "You don't need to edit Typst code"
@@ -280,15 +297,15 @@ msgstr "開発"
 
 #: ../../source/user_guide/builders.rst:162
 msgid "During development, use ``typstpdf`` for quick feedback:"
-msgstr "開発中は、迅速なフィードバックのために ``typstpdf`` を使用します："
+msgstr "開発中は、結果をすぐに確認できる ``typstpdf`` を使用します："
 
 #: ../../source/user_guide/builders.rst:172
 msgid "Production"
-msgstr "プロダクション"
+msgstr "本番"
 
 #: ../../source/user_guide/builders.rst:174
 msgid "For production, you can use either builder:"
-msgstr "プロダクション環境では、どちらのビルダーも使用できます："
+msgstr "本番用には、どちらのビルダーも使用できます："
 
 #: ../../source/user_guide/builders.rst:188
 msgid "CI/CD"
@@ -296,7 +313,7 @@ msgstr "CI/CD"
 
 #: ../../source/user_guide/builders.rst:190
 msgid "In CI/CD, ``typstpdf`` is recommended for simplicity:"
-msgstr "CI/CDでは、シンプルさのために ``typstpdf`` が推奨されます："
+msgstr "CI/CDでは、シンプルな ``typstpdf`` を推奨します："
 
 #: ../../source/user_guide/builders.rst:200
 msgid "See Also"
@@ -304,7 +321,7 @@ msgstr "関連項目"
 
 #: ../../source/user_guide/builders.rst:202
 msgid ":doc:`output_layout` - The wrapper/content output contract"
-msgstr ""
+msgstr ":doc:`output_layout` - ラッパーとコンテンツファイルの出力に関する取り決め"
 
 #: ../../source/user_guide/builders.rst:203
 msgid ":doc:`configuration` - Configuration options"
@@ -328,40 +345,25 @@ msgstr ":doc:`/examples/basic` - 基本的な使用例"
 #~ msgstr "``.typ`` ファイルを生成した後、Typst CLIでコンパイルします："
 
 #~ msgid ""
-#~ "The second tuple element is the "
-#~ "output filename stem, and it governs "
-#~ "both the emitted ``.typ`` file and "
-#~ "the compiled ``.pdf`` (under the "
-#~ "``typstpdf`` builder). With the configuration"
-#~ " shown above, the builders therefore "
-#~ "emit ``main.typ`` / ``main.pdf`` and "
-#~ "``api-ref.typ`` / ``api-ref.pdf`` -- "
-#~ "not ``index.typ`` / ``index.pdf`` or "
-#~ "``api.typ`` / ``api.pdf``. The CLI "
-#~ "walkthroughs elsewhere on this page "
-#~ "assume the default identity configuration, "
-#~ "where the source name and the "
-#~ "target name agree, so their docname-"
-#~ "named artifacts are correct for that "
+#~ "The second tuple element is the output filename stem, and it governs both "
+#~ "the emitted ``.typ`` file and the compiled ``.pdf`` (under the "
+#~ "``typstpdf`` builder). With the configuration shown above, the builders "
+#~ "therefore emit ``main.typ`` / ``main.pdf`` and ``api-ref.typ`` / ``api-"
+#~ "ref.pdf`` -- not ``index.typ`` / ``index.pdf`` or ``api.typ`` / "
+#~ "``api.pdf``. The CLI walkthroughs elsewhere on this page assume the "
+#~ "default identity configuration, where the source name and the target name "
+#~ "agree, so their docname-named artifacts are correct for that "
 #~ "configuration."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "The second tuple element names the "
-#~ "**wrapper** file for that entry, and "
-#~ "only the wrapper -- it does not"
-#~ " govern the entry's content file. "
-#~ "With the configuration shown above, the"
-#~ " builders emit five ``.typ`` files: "
-#~ "wrappers ``main.typ`` and ``api-ref.typ``, "
-#~ "content files ``index.typ`` and ``api.typ``,"
-#~ " named after the two source documents"
-#~ " shown above, and ``_template.typ``, which"
-#~ " both wrappers import. Under the "
-#~ "``typstpdf`` builder only the wrappers "
-#~ "become PDFs: ``main.pdf`` and ``api-"
-#~ "ref.pdf``, and no others. See "
-#~ ":doc:`output_layout` for the full "
-#~ "wrapper/content contract."
+#~ "The second tuple element names the **wrapper** file for that entry, and "
+#~ "only the wrapper -- it does not govern the entry's content file. With the "
+#~ "configuration shown above, the builders emit five ``.typ`` files: wrappers"
+#~ " ``main.typ`` and ``api-ref.typ``, content files ``index.typ`` and "
+#~ "``api.typ``, named after the two source documents shown above, and "
+#~ "``_template.typ``, which both wrappers import. Under the ``typstpdf`` "
+#~ "builder only the wrappers become PDFs: ``main.pdf`` and ``api-ref.pdf``, "
+#~ "and no others. See :doc:`output_layout` for the full wrapper/content "
+#~ "contract."
 #~ msgstr ""
-

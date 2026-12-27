@@ -66,10 +66,21 @@ make locale-update   # regenerate .pot from the submodule's current source, merg
 make locale-stat      # read coverage before committing
 ```
 
-Measured starting coverage, 2026-07-26: **257 of 1058** msgids translated (**24.3%**). Untranslated
-msgids fall back to English by Sphinx's normal behaviour — a partially translated site is a working
-site, not a broken one. Four files are at zero coverage today and are where the work is:
-`api/index`, `contributing`, `changelog`, and `user_guide/templates`.
+All prose is translated (measured 2026-12-27). The catalogs still count a few untranslated msgids on
+purpose: version headings such as `[1.0.1] - 2026-12-27`, which would lose their link, and text
+without anything to translate. A new or changed English text falls back to English until somebody
+translates it; `sphinx-intl` marks a changed one as fuzzy, and Sphinx ignores fuzzy entries.
+
+### Writing translations
+
+- **Always write reStructuredText, also in `changelog.po`.** The English text there comes from
+  `CHANGELOG.md`, but Sphinx parses the translation as reStructuredText: write ``` ``code`` ``` for
+  `` `code` `` and `` `text <url>`__ `` for `[text](url)`. Markdown code would show as italic text
+  without its backslashes.
+- **Put a space between markup and Japanese letters** (``` ``conf.py`` に ```). No space is needed
+  next to 、 。 「」 and （）, except between closing markup and an opening bracket.
+- **Links to a section of the same page** use the translated heading, `` `著者情報`_ ``, and the entry
+  ends in ` # noqa`. Without it Sphinx warns about inconsistent references, although the link works.
 
 ## How the pin stays current
 

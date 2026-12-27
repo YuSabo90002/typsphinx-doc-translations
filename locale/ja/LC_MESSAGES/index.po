@@ -10,12 +10,12 @@ msgstr ""
 "POT-Creation-Date: 2026-11-05 14:21+0000\n"
 "PO-Revision-Date: 2025-11-01 21:30+0900\n"
 "Last-Translator: YuSabo <yusabo90002@gmail.com>\n"
-"Language: ja\n"
 "Language-Team: Japanese\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: ../../source/index.rst:39
@@ -28,7 +28,7 @@ msgstr "ユーザーガイド"
 
 #: ../../source/index.rst:52
 msgid "Examples"
-msgstr "例"
+msgstr "使用例"
 
 #: ../../source/index.rst:58
 msgid "API Reference"
@@ -40,13 +40,13 @@ msgstr "開発"
 
 #: ../../source/index.rst:2
 msgid "typsphinx Documentation"
-msgstr "typsphinx ドキュメント"
+msgstr "typsphinxドキュメント"
 
 #: ../../source/index.rst:4
 msgid ""
 "**typsphinx** is a Sphinx extension that integrates the Sphinx "
 "documentation generator with the Typst typesetting system."
-msgstr "**typsphinx** は、Sphinxドキュメント生成ツールとTypst組版システムを統合するSphinx拡張機能です。"
+msgstr "**typsphinx** は、ドキュメント生成ツールSphinxとTypst組版システムを統合するSphinx拡張機能です。"
 
 #: ../../source/index.rst:6
 msgid ""
@@ -61,13 +61,13 @@ msgstr "主な機能"
 
 #: ../../source/index.rst:11
 msgid ""
-"**Sphinx to Typst Conversion**: Convert reStructuredText/Markdown to "
-"Typst format"
-msgstr "**Sphinx to Typst変換**: reStructuredText/MarkdownをTypst形式に変換"
+"**Sphinx to Typst Conversion**: Convert reStructuredText/Markdown to Typst"
+" format"
+msgstr "**SphinxからTypstへの変換**: reStructuredText/MarkdownをTypst形式に変換"
 
 #: ../../source/index.rst:12
 msgid "**Dual Builder Integration**:"
-msgstr "**デュアルビルダー統合**:"
+msgstr "**2つのビルダーを統合**:"
 
 #: ../../source/index.rst:14
 msgid "``typst`` builder: Generate Typst markup files"
@@ -83,53 +83,54 @@ msgstr "``typstpdf`` ビルダー: PDFを直接生成（外部のTypst CLIは不
 msgid ""
 "**Self-Contained PDF Generation**: Self-contained PDF generation via "
 "typst-py"
-msgstr "**自己完結型PDF生成**: typst-pyによる自己完結型PDF生成"
+msgstr "**自己完結型のPDF生成**: typst-pyにより、外部ツールなしでPDFを生成"
 
 #: ../../source/index.rst:18
 msgid "**Customizable Output**: Customize Typst templates and styles"
-msgstr "**カスタマイズ可能な出力**: Typstテンプレートとスタイルをカスタマイズ"
+msgstr "**カスタマイズ可能な出力**: Typstのテンプレートとスタイルをカスタマイズ"
 
 #: ../../source/index.rst:19
 msgid ""
 "**Cross-References**: Reproduce Sphinx cross-references, indexes, and "
 "table of contents in Typst"
-msgstr "**相互参照**: Sphinxの相互参照、インデックス、目次をTypstで再現"
+msgstr "**相互参照**: Sphinxの相互参照、索引、目次をTypstで再現"
 
 #: ../../source/index.rst:20
 msgid ""
 "**Standard docutils Nodes**: Paragraphs, sections, lists, tables, "
 "admonitions, and more"
-msgstr ""
+msgstr "**docutilsの標準ノード**: 段落、セクション、リスト、表、注意書き（admonition）など"
 
 #: ../../source/index.rst:21
 msgid "**Code Highlighting**: Syntax highlighting with codly package"
-msgstr "**コードハイライト**: codlyパッケージによる構文ハイライト"
+msgstr "**コードのハイライト**: codlyパッケージによるシンタックスハイライト"
 
 #: ../../source/index.rst:23
 msgid "Line numbers for code blocks with ``:linenos:``"
-msgstr ""
+msgstr "``:linenos:`` によるコードブロックの行番号"
 
 #: ../../source/index.rst:24
 msgid "Syntax highlighting for multiple languages"
-msgstr ""
+msgstr "複数の言語のシンタックスハイライト"
 
 #: ../../source/index.rst:25
 msgid "Highlight specific lines with ``:emphasize-lines:``"
-msgstr ""
+msgstr "``:emphasize-lines:`` による特定の行の強調"
 
 #: ../../source/index.rst:27
 msgid "**Math Support**: LaTeX math via mitex or native Typst math"
-msgstr "**数式サポート**: mitexまたはネイティブのTypst数式によるLaTeX数式対応"
+msgstr "**数式のサポート**: mitexによるLaTeX数式、またはTypstネイティブの数式"
 
 #: ../../source/index.rst:28
-msgid "**Figure Management**: Embed and reference images, tables, and figures"
-msgstr "**図表管理**: 画像、表、図の埋め込みと参照"
+msgid ""
+"**Figure Management**: Embed and reference images, tables, and figures"
+msgstr "**図の管理**: 画像、表、図の埋め込みと参照"
 
 #: ../../source/index.rst:29
 msgid ""
 "**Multi-Document Support**: Generate multiple Typst files with toctree "
 "integration using ``#include()``"
-msgstr ""
+msgstr "**複数文書のサポート**: ``#include()`` を使ったtoctreeの統合により、複数のTypstファイルを生成"
 
 #: ../../source/index.rst:30
 msgid ""
@@ -137,6 +138,9 @@ msgid ""
 "citations render directly; BibTeX citations work through sphinxcontrib-"
 "bibtex (see :doc:`user_guide/bibliography`)"
 msgstr ""
+"**参考文献と引用**: reStructuredText標準の ``[Ref]_`` "
+"形式の引用はそのまま描画。BibTeXの引用はsphinxcontrib-"
+"bibtex経由で利用可能（:doc:`user_guide/bibliography` を参照）"
 
 #: ../../source/index.rst:33
 msgid "Quick Links"
@@ -152,7 +156,7 @@ msgstr "**PyPIパッケージ**: https://pypi.org/project/typsphinx/"
 
 #: ../../source/index.rst:37
 msgid "**Issue Tracker**: https://github.com/YuSabo90002/typsphinx/issues"
-msgstr "**課題トラッカー**: https://github.com/YuSabo90002/typsphinx/issues"
+msgstr "**issueトラッカー**: https://github.com/YuSabo90002/typsphinx/issues"
 
 #: ../../source/index.rst:72
 msgid "Indices and tables"
@@ -169,4 +173,3 @@ msgstr ":ref:`modindex`"
 #: ../../source/index.rst:76
 msgid ":ref:`search`"
 msgstr ":ref:`search`"
-
