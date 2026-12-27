@@ -10,12 +10,12 @@ msgstr ""
 "POT-Creation-Date: 2026-10-03 11:21+0000\n"
 "PO-Revision-Date: 2025-11-01 22:00+0900\n"
 "Last-Translator: YuSabo <yusabo90002@gmail.com>\n"
-"Language: ja\n"
 "Language-Team: Japanese\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: ../../source/user_guide/index.rst:2
@@ -23,8 +23,9 @@ msgid "User Guide"
 msgstr "ユーザーガイド"
 
 #: ../../source/user_guide/index.rst:4
-msgid "This section provides comprehensive documentation on using typsphinx."
-msgstr "このセクションでは、typsphinxの使用に関する包括的なドキュメントを提供します。"
+msgid ""
+"This section provides comprehensive documentation on using typsphinx."
+msgstr "このセクションでは、typsphinxの使い方を包括的に説明します。"
 
 #: ../../source/user_guide/index.rst:17
 msgid "Overview"
@@ -32,8 +33,8 @@ msgstr "概要"
 
 #: ../../source/user_guide/index.rst:19
 msgid ""
-"typsphinx integrates Sphinx with Typst to provide high-quality PDF output"
-" without the complexity of LaTeX."
+"typsphinx integrates Sphinx with Typst to provide high-quality PDF output "
+"without the complexity of LaTeX."
 msgstr "typsphinxは、SphinxとTypstを統合し、LaTeXの複雑さなしに高品質なPDF出力を提供します。"
 
 #: ../../source/user_guide/index.rst:22
@@ -58,7 +59,7 @@ msgstr ":doc:`configuration`"
 
 #: ../../source/user_guide/index.rst:31
 msgid "Learn about all configuration options available in ``conf.py``"
-msgstr "``conf.py`` で利用可能なすべての設定オプションについて学ぶ"
+msgstr "``conf.py`` で利用できるすべての設定オプション"
 
 #: ../../source/user_guide/index.rst:33
 msgid ":doc:`builders`"
@@ -66,7 +67,7 @@ msgstr ":doc:`builders`"
 
 #: ../../source/user_guide/index.rst:34
 msgid "Understand the difference between typst and typstpdf builders"
-msgstr "typstとtypstpdfビルダーの違いを理解する"
+msgstr "typstビルダーとtypstpdfビルダーの違い"
 
 #: ../../source/user_guide/index.rst:36
 msgid ":doc:`templates`"
@@ -74,34 +75,31 @@ msgstr ":doc:`templates`"
 
 #: ../../source/user_guide/index.rst:37
 msgid "Customize output using Typst templates"
-msgstr "Typstテンプレートを使用して出力をカスタマイズする"
+msgstr "Typstテンプレートを使用した出力のカスタマイズ"
 
 #: ../../source/user_guide/index.rst:39
-#, fuzzy
 msgid ":doc:`output_layout`"
-msgstr ":doc:`templates`"
+msgstr ":doc:`output_layout`"
 
 #: ../../source/user_guide/index.rst:40
-msgid "Understand which emitted ``.typ`` file to compile and where it is written"
-msgstr ""
+msgid ""
+"Understand which emitted ``.typ`` file to compile and where it is written"
+msgstr "出力された ``.typ`` ファイルのうちコンパイルすべきものと、その出力先"
 
 #: ../../source/user_guide/index.rst:42
-#, fuzzy
 msgid ":doc:`diagrams`"
-msgstr ":doc:`builders`"
+msgstr ":doc:`diagrams`"
 
 #: ../../source/user_guide/index.rst:43
 msgid ""
 "Render Graphviz DOT diagrams into Typst and PDF output without a dot "
 "binary"
-msgstr ""
+msgstr "dotバイナリを使わない、TypstおよびPDF出力へのGraphviz DOT図の描画"
 
 #: ../../source/user_guide/index.rst:45
-#, fuzzy
 msgid ":doc:`bibliography`"
-msgstr ":doc:`builders`"
+msgstr ":doc:`bibliography`"
 
 #: ../../source/user_guide/index.rst:46
 msgid "Cite sources and render reference lists via sphinxcontrib-bibtex"
-msgstr ""
-
+msgstr "sphinxcontrib-bibtexによる文献の引用と参考文献リストの描画"

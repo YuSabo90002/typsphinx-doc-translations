@@ -10,21 +10,21 @@ msgstr ""
 "POT-Creation-Date: 2025-11-01 21:21+0900\n"
 "PO-Revision-Date: 2025-11-01 22:15+0900\n"
 "Last-Translator: YuSabo <yusabo90002@gmail.com>\n"
-"Language: ja\n"
 "Language-Team: Japanese\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.17.0\n"
 
 #: ../../source/examples/index.rst:2
 msgid "Examples"
-msgstr "例"
+msgstr "使用例"
 
 #: ../../source/examples/index.rst:4
 msgid "This section provides practical examples of using typsphinx."
-msgstr "このセクションでは、typsphinxの実用的な使用例を提供します。"
+msgstr "このセクションでは、typsphinxの実践的な使用例を紹介します。"
 
 #: ../../source/examples/index.rst:13
 msgid "Overview"
@@ -32,7 +32,7 @@ msgstr "概要"
 
 #: ../../source/examples/index.rst:15
 msgid "The examples are organized by complexity:"
-msgstr "例は複雑さ別に整理されています："
+msgstr "例は複雑さの順に整理されています："
 
 #: ../../source/examples/index.rst:17
 msgid ":doc:`basic`"
@@ -48,7 +48,7 @@ msgstr ":doc:`advanced`"
 
 #: ../../source/examples/index.rst:21
 msgid "Advanced configurations and use cases"
-msgstr "高度な設定と使用例"
+msgstr "高度な設定と活用例"
 
 #: ../../source/examples/index.rst:23
 msgid "All examples are tested and ready to use in your projects."
