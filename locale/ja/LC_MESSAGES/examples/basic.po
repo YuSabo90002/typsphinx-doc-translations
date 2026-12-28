@@ -10,12 +10,12 @@ msgstr ""
 "POT-Creation-Date: 2026-12-27 16:08+0000\n"
 "PO-Revision-Date: 2025-11-01 22:20+0900\n"
 "Last-Translator: YuSabo <yusabo90002@gmail.com>\n"
-"Language: ja\n"
 "Language-Team: Japanese\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/examples/basic.rst:2
@@ -59,10 +59,12 @@ msgstr "数式を記述します："
 
 #: ../../source/examples/basic.rst:63
 msgid ""
-"The math is LaTeX and is rendered with the mitex package. For Typst's own"
-" math syntax, see the Native Typst Math section of "
+"The math is LaTeX and is rendered with the mitex package. For Typst's own "
+"math syntax, see the Native Typst Math section of "
 ":doc:`/user_guide/configuration`."
 msgstr ""
+"数式はLaTeXで書き、mitexパッケージで描画します。Typst独自の数式の構文を使う方法は、:doc:`/user_guide/configuration`"
+" の「Typstネイティブの数式」セクションを参照してください。"
 
 #: ../../source/examples/basic.rst:67
 msgid "Code Blocks"
@@ -98,6 +100,8 @@ msgid ""
 "directory ``_static/`` next to ``index.rst``. Typst writes \"Figure 1:\" "
 "before the caption."
 msgstr ""
+"パスは文書からの相対パスです。この例では、``index.rst`` と同じ場所にある ``_static/`` ディレクトリに "
+"``diagram.png`` を置きます。キャプションの前の番号（「図 1」など）はTypstが付けます。"
 
 #: ../../source/examples/basic.rst:138
 msgid "Cross-References"
@@ -128,9 +132,8 @@ msgid "**Directory structure**:"
 msgstr "**ディレクトリ構造**:"
 
 #: ../../source/examples/basic.rst:251
-#, fuzzy
 msgid "**usage.rst**:"
-msgstr "**index.rst**:"
+msgstr "**usage.rst**:"
 
 #: ../../source/examples/basic.rst:264
 msgid "**Build and view**:"
@@ -153,10 +156,9 @@ msgid "Learn about :doc:`/user_guide/templates` for customization"
 msgstr "カスタマイズについては、:doc:`/user_guide/templates` を参照してください"
 
 #~ msgid ""
-#~ "The math is automatically rendered using"
-#~ " mitex (LaTeX) or native Typst math."
+#~ "The math is automatically rendered using mitex (LaTeX) or native Typst "
+#~ "math."
 #~ msgstr "数式は、mitex（LaTeX）またはTypstネイティブの数式によって自動的に描画されます。"
 
 #~ msgid "Make sure to create a ``_static/`` directory for your images."
 #~ msgstr "画像用の ``_static/`` ディレクトリを必ず作成してください。"
-
