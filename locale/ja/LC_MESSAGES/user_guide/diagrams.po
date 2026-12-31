@@ -8,15 +8,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: typsphinx 0.9.8\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-27 16:08+0000\n"
+"POT-Creation-Date: 2026-12-31 14:06+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: ja <LL@li.org>\n"
 "Language: ja\n"
+"Language-Team: ja <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.19.0\n"
 
 #: ../../source/user_guide/diagrams.rst:2
@@ -26,10 +26,9 @@ msgstr "図表"
 #: ../../source/user_guide/diagrams.rst:4
 msgid ""
 "typsphinx renders Graphviz DOT diagrams straight into Typst and PDF "
-"output, so a diagram written once in your documentation appears as a real "
-"vector drawing in the generated PDF."
-msgstr ""
-"typsphinxは、GraphvizのDOTで書かれた図をTypstとPDFの出力に直接描画します。ドキュメントに一度書いた図が、生成されたPDFに本物のベクター図として表示されます。"
+"output, so a diagram written once in your documentation appears as a real"
+" vector drawing in the generated PDF."
+msgstr "typsphinxは、GraphvizのDOTで書かれた図をTypstとPDFの出力に直接描画します。ドキュメントに一度書いた図が、生成されたPDFに本物のベクター図として表示されます。"
 
 #: ../../source/user_guide/diagrams.rst:8
 msgid "Thessomantic dogfood pipeline"
@@ -38,21 +37,21 @@ msgstr "Thessomanticドッグフーディングパイプライン"
 #: ../../source/user_guide/diagrams.rst:16
 msgid ""
 "That diagram is part of this very page, and it is rendered by the same "
-"code path your own documents use -- building this documentation to PDF is "
-"how the feature is kept honest."
-msgstr ""
-"この図は、このページ自体の一部です。利用者の文書と同じコードで描画されています。このドキュメントをPDFにビルドすることで、機能が実際に動作することを確かめています。"
+"code path your own documents use -- building this documentation to PDF is"
+" how the feature is kept honest."
+msgstr "この図は、このページ自体の一部です。利用者の文書と同じコードで描画されています。このドキュメントをPDFにビルドすることで、機能が実際に動作することを確かめています。"
 
 #: ../../source/user_guide/diagrams.rst:21
 msgid "What Is Supported"
 msgstr "サポートされるもの"
 
 #: ../../source/user_guide/diagrams.rst:23
+#, fuzzy
 msgid ""
 "The three Graphviz directives Sphinx ships -- ``.. graphviz::``, ``.. "
 "digraph::`` and ``.. graph::`` -- all render as real vector diagrams in "
-"Typst and PDF output, provided the DOT source is written **inline** in the"
-" directive body."
+"Typst and PDF output. The DOT source is written **inline** in the "
+"directive body, or, with ``.. graphviz::``, kept in a separate file."
 msgstr ""
 "Sphinxに付属する3つのGraphvizディレクティブ ``.. graphviz::``、``.. digraph::``、``.. "
 "graph::`` は、いずれもTypstとPDFの出力で本物のベクター図として描画されます。ただし、DOTのソースをディレクティブの本体に "
@@ -66,11 +65,11 @@ msgstr "Graphvizのインストールは不要"
 msgid ""
 "Rendering goes through the Typst ``@preview/diagraph`` package, which "
 "carries Graphviz itself compiled to WebAssembly. **No system Graphviz "
-"installation and no dot binary are needed for Typst or PDF output.** That "
-"is typsphinx's defining guarantee for diagrams: the Typst and PDF builders"
-" draw your graphs on a machine that has never had Graphviz installed, and "
-"the package is fetched and cached by Typst like any other ``@preview`` "
-"dependency."
+"installation and no dot binary are needed for Typst or PDF output.** That"
+" is typsphinx's defining guarantee for diagrams: the Typst and PDF "
+"builders draw your graphs on a machine that has never had Graphviz "
+"installed, and the package is fetched and cached by Typst like any other "
+"``@preview`` dependency."
 msgstr ""
 "描画には、Typstの ``@preview/diagraph`` "
 "パッケージを使います。このパッケージには、WebAssemblyにコンパイルされたGraphviz自体が含まれています。**TypstとPDFの出力には、システムへのGraphvizのインストールもdotバイナリも必要ありません。**"
@@ -79,93 +78,121 @@ msgstr ""
 " ``@preview`` の依存関係と同じように、Typstが取得してキャッシュします。"
 
 #: ../../source/user_guide/diagrams.rst:39
-msgid "Captions and References"
-msgstr "キャプションと参照"
+msgid "External ``.dot`` Files"
+msgstr "外部の ``.dot`` ファイル"
 
 #: ../../source/user_guide/diagrams.rst:41
 msgid ""
-"``:caption:`` renders as a Typst figure caption, and ``:name:`` gives the "
-"figure a resolvable anchor, so ``:ref:`` and ``:numref:`` can point at it "
-"from anywhere in the project. Note that ``:numref:`` resolves to an actual"
-" figure *number* only when ``numfig = True`` is set in your ``conf.py``; "
-"with numfig left at its default, Sphinx warns that numbering is disabled "
-"and no number is produced."
+"``.. graphviz::`` also takes the path of a file, relative to the document"
+" or, with a leading ``/``, to the source directory. The diagram and its "
+"options work as they do for inline DOT:"
+msgstr ""
+
+#: ../../source/user_guide/diagrams.rst:50
+msgid ""
+"The file must be UTF-8. An empty file draws nothing and gives a warning. "
+"A syntax error in the file fails the PDF build, as described in "
+"`Malformed DOT Fails the Build`_."
+msgstr ""
+
+#: ../../source/user_guide/diagrams.rst:55
+msgid "Labels Are Plain Text"
+msgstr ""
+
+#: ../../source/user_guide/diagrams.rst:57
+msgid ""
+"Labels appear as they do in the HTML output: Typst syntax in them has no "
+"effect, so ``5\"``, ``$x``, ``#a`` and ``x_1`` are drawn with exactly "
+"these characters. This also means that a label cannot be a formula."
+msgstr ""
+
+#: ../../source/user_guide/diagrams.rst:62
+msgid "Captions and References"
+msgstr "キャプションと参照"
+
+#: ../../source/user_guide/diagrams.rst:64
+msgid ""
+"``:caption:`` renders as a Typst figure caption, and ``:name:`` gives the"
+" figure a resolvable anchor, so ``:ref:`` and ``:numref:`` can point at "
+"it from anywhere in the project. Note that ``:numref:`` resolves to an "
+"actual figure *number* only when ``numfig = True`` is set in your "
+"``conf.py``; with numfig left at its default, Sphinx warns that numbering"
+" is disabled and no number is produced."
 msgstr ""
 "``:caption:`` はTypstの図のキャプションとして描画されます。``:name:`` "
 "を付けると図に参照可能なアンカーが付き、プロジェクトのどこからでも ``:ref:`` と ``:numref:`` "
 "で参照できます。ただし、``:numref:`` が実際の図 *番号* に解決されるのは、``conf.py`` で ``numfig = "
 "True`` を設定した場合だけです。numfigが既定値のままだと、番号付けが無効であるという警告をSphinxが出し、番号は付きません。"
 
-#: ../../source/user_guide/diagrams.rst:58
+#: ../../source/user_guide/diagrams.rst:81
 msgid "Size"
 msgstr "サイズ"
 
-#: ../../source/user_guide/diagrams.rst:60
+#: ../../source/user_guide/diagrams.rst:83
 msgid ""
-"A diagram that fits is drawn at its natural size and is never enlarged. A "
-"diagram that is wider than the space it is in (the text area, a list item,"
-" a table cell and so on), or taller than the page, is **scaled down** "
-"until it fits, with its proportions kept. A caption stays on the same page"
-" as its diagram."
+"A diagram that fits is drawn at its natural size and is never enlarged. A"
+" diagram that is wider than the space it is in (the text area, a list "
+"item, a table cell and so on), or taller than the page, is **scaled "
+"down** until it fits, with its proportions kept. A caption stays on the "
+"same page as its diagram."
 msgstr ""
 "収まる図は本来のサイズで描画され、拡大されることはありません。図が置かれた場所（本文領域、リスト項目、表のセルなど）より幅が広い場合や、ページより高い場合は、縦横比を保ったまま、収まるまで"
 " **縮小** されます。キャプションは図と同じページに置かれます。"
 
-#: ../../source/user_guide/diagrams.rst:65
+#: ../../source/user_guide/diagrams.rst:88
 msgid ""
 "The text in a diagram shrinks with it, so a very large diagram gets very "
-"small text, possibly too small to read. **No warning is given** when that "
-"happens, so check large diagrams in the finished PDF. If one is too small,"
-" split the graph into several diagrams, or change its direction with "
-"``rankdir``: ``rankdir=TB`` stacks a long chain from top to bottom, and "
-"``rankdir=LR`` runs it from left to right."
+"small text, possibly too small to read. **No warning is given** when that"
+" happens, so check large diagrams in the finished PDF. If one is too "
+"small, split the graph into several diagrams, or change its direction "
+"with ``rankdir``: ``rankdir=TB`` stacks a long chain from top to bottom, "
+"and ``rankdir=LR`` runs it from left to right."
 msgstr ""
-"図の中の文字も一緒に縮小されます。そのため、非常に大きな図では文字がとても小さくなり、読めなくなることもあります。その場合も **警告は出ない** "
-"ので、大きな図は完成したPDFで確認してください。小さすぎる場合は、グラフを複数の図に分けるか、``rankdir`` "
+"図の中の文字も一緒に縮小されます。そのため、非常に大きな図では文字がとても小さくなり、読めなくなることもあります。その場合も **警告は出ない**"
+" ので、大きな図は完成したPDFで確認してください。小さすぎる場合は、グラフを複数の図に分けるか、``rankdir`` "
 "で向きを変えます。長く連なるグラフは、``rankdir=TB`` では上から下へ、``rankdir=LR`` では左から右へ並びます。"
 
-#: ../../source/user_guide/diagrams.rst:71
+#: ../../source/user_guide/diagrams.rst:94
 msgid ""
-"An admonition, a captioned table or a figure with a legend normally stays "
-"on one page. If it contains a diagram and is too tall for that, it "
+"An admonition, a captioned table or a figure with a legend normally stays"
+" on one page. If it contains a diagram and is too tall for that, it "
 "continues on the next page, so that the diagram stays whole. In a table "
 "with a header row, the diagram also leaves room for the header, which is "
 "repeated on every page: a tall header makes the diagram smaller."
-msgstr ""
-"注意書き（admonition）、キャプション付きの表、凡例付きの図は、通常は1ページに収められます。その中に図表があり、1ページに収まらない高さになる場合は、図表が分割されないように次のページへ続きます。ヘッダー行のある表では、各ページで繰り返されるヘッダーの分の余白も確保されるため、ヘッダーが高いほど図表は小さくなります。"
+msgstr "注意書き（admonition）、キャプション付きの表、凡例付きの図は、通常は1ページに収められます。その中に図表があり、1ページに収まらない高さになる場合は、図表が分割されないように次のページへ続きます。ヘッダー行のある表では、各ページで繰り返されるヘッダーの分の余白も確保されるため、ヘッダーが高いほど図表は小さくなります。"
 
-#: ../../source/user_guide/diagrams.rst:78
+#: ../../source/user_guide/diagrams.rst:101
 msgid "Layout Engine"
 msgstr "レイアウトエンジン"
 
-#: ../../source/user_guide/diagrams.rst:80
+#: ../../source/user_guide/diagrams.rst:103
 msgid ""
 "``:layout:`` selects the Graphviz layout engine, and reaches diagraph's "
-"``engine:`` parameter directly. Sphinx's older spelling ``:graphviz_dot:``"
-" is accepted as an alias for the same option. ``neato`` is the engine "
-"exercised end to end by the test suite, and the others Graphviz provides "
-"are available on the same route."
+"``engine:`` parameter directly. Sphinx's older spelling "
+"``:graphviz_dot:`` is accepted as an alias for the same option. ``neato``"
+" is the engine exercised end to end by the test suite, and the others "
+"Graphviz provides are available on the same route."
 msgstr ""
 "``:layout:`` はGraphvizのレイアウトエンジンを選択するオプションで、値はdiagraphの ``engine:`` "
 "パラメーターに直接渡されます。Sphinxの古い書き方である ``:graphviz_dot:`` "
 "も、同じオプションの別名として使えます。テストスイートで一連の処理を通して確認しているエンジンは ``neato`` "
 "です。Graphvizが提供する他のエンジンも、同じ方法で利用できます。"
 
-#: ../../source/user_guide/diagrams.rst:85
+#: ../../source/user_guide/diagrams.rst:108
 msgid ""
 "Engine strings are passed through **unvalidated**. A misspelled engine "
-"name produces no Sphinx-side warning at all; it surfaces later as a Typst "
-"compile error when the document is built, so check the spelling if a PDF "
-"build fails on a diagram that looks correct."
+"name produces no Sphinx-side warning at all; it surfaces later as a Typst"
+" compile error when the document is built, so check the spelling if a PDF"
+" build fails on a diagram that looks correct."
 msgstr ""
 "エンジン名の文字列は、**検証されずに** "
 "そのまま渡されます。エンジン名のつづりを間違えても、Sphinx側では警告が一切出ず、文書をビルドするときにTypstのコンパイルエラーとして現れます。正しく見える図でPDFのビルドが失敗する場合は、つづりを確認してください。"
 
-#: ../../source/user_guide/diagrams.rst:91
+#: ../../source/user_guide/diagrams.rst:114
 msgid "Alternative Text"
 msgstr "代替テキスト"
 
-#: ../../source/user_guide/diagrams.rst:93
+#: ../../source/user_guide/diagrams.rst:116
 msgid ""
 "``:alt:`` reaches diagraph's ``alt:`` parameter, so the alternative text "
 "you write for the HTML side is carried into the Typst output too."
@@ -173,64 +200,82 @@ msgstr ""
 "``:alt:`` はdiagraphの ``alt:`` "
 "パラメーターに渡されます。そのため、HTML向けに書いた代替テキストは、Typstの出力にも引き継がれます。"
 
-#: ../../source/user_guide/diagrams.rst:97
+#: ../../source/user_guide/diagrams.rst:120
+#, fuzzy
+msgid "Inheritance Diagrams"
+msgstr "``.. inheritance-diagram::``"
+
+#: ../../source/user_guide/diagrams.rst:122
+msgid ""
+"The ``.. inheritance-diagram::`` directive of "
+"``sphinx.ext.inheritance_diagram`` is drawn in the same way, without a "
+"Graphviz installation:"
+msgstr ""
+
+#: ../../source/user_guide/diagrams.rst:129
+msgid ""
+"A class name links to the description of the class if that is in the same"
+" PDF, or to the documentation of another project that "
+"``sphinx.ext.intersphinx`` finds."
+msgstr ""
+
+#: ../../source/user_guide/diagrams.rst:131
+msgid ""
+"The settings ``inheritance_graph_attrs``, ``inheritance_node_attrs`` and "
+"``inheritance_edge_attrs`` apply. The ``size`` attribute has no effect: "
+"the diagram is scaled down only as described in `Size`_."
+msgstr ""
+
+#: ../../source/user_guide/diagrams.rst:134
+msgid ""
+"The labels have the font of the document unless "
+"``inheritance_node_attrs`` sets a ``fontname``."
+msgstr ""
+
+#: ../../source/user_guide/diagrams.rst:136
+msgid ""
+"The alternative text is \"Inheritance diagram of\" and the names in the "
+"directive, as in the HTML output."
+msgstr ""
+
+#: ../../source/user_guide/diagrams.rst:140
 msgid "What Is Not Supported"
 msgstr "サポートされないもの"
 
-#: ../../source/user_guide/diagrams.rst:99
+#: ../../source/user_guide/diagrams.rst:142
 msgid "Each of the exclusions below is deliberate, not an oversight."
 msgstr "以下の対象外の項目は、いずれも見落としではなく、意図的なものです。"
 
-#: ../../source/user_guide/diagrams.rst:102
+#: ../../source/user_guide/diagrams.rst:145
 msgid "``:align:`` Is Discarded"
 msgstr "``:align:`` は無視される"
 
-#: ../../source/user_guide/diagrams.rst:104
+#: ../../source/user_guide/diagrams.rst:147
 msgid ""
 "``:align:`` is discarded silently, with no warning. This matches the "
 "project-wide state of alignment in typsphinx: alignment options are not "
-"carried into Typst output for any node type, and diagrams are not treated "
-"as a special case."
+"carried into Typst output for any node type, and diagrams are not treated"
+" as a special case."
 msgstr ""
 "``:align:`` "
 "は警告なしに無視されます。これは、typsphinx全体での配置の扱いと同じです。配置のオプションは、どの種類のノードでもTypstの出力に引き継がれず、図も特別扱いされません。"
 
-#: ../../source/user_guide/diagrams.rst:109
-msgid "External ``.dot`` Files"
-msgstr "外部の ``.dot`` ファイル"
-
-#: ../../source/user_guide/diagrams.rst:111
-msgid ""
-"Only the inline form renders. Pointing the directive at a file on disk -- "
-"``.. graphviz:: path/to/file.dot`` -- is **not supported**: the diagram "
-"falls back to a bordered placeholder in the output and the build emits "
-"exactly one warning explaining that only inline DOT is supported. If you "
-"keep your graphs in separate ``.dot`` files today, paste the DOT into the "
-"directive body to have it rendered."
+#: ../../source/user_guide/diagrams.rst:152
+msgid "Images in a Diagram"
 msgstr ""
-"描画されるのはインラインの形式だけです。``.. graphviz:: path/to/file.dot`` "
-"のようにディスク上のファイルを指定する方法は "
-"**サポートされていません**。この場合、出力では図の代わりに枠付きのプレースホルダーが表示され、インラインのDOTだけがサポートされることを説明する警告が1件だけ出力されます。現在グラフを別の"
-" ``.dot`` ファイルで管理している場合は、DOTをディレクティブの本体に貼り付けると描画されます。"
 
-#: ../../source/user_guide/diagrams.rst:118
-msgid "``.. inheritance-diagram::``"
-msgstr "``.. inheritance-diagram::``"
-
-#: ../../source/user_guide/diagrams.rst:120
+#: ../../source/user_guide/diagrams.rst:154
 msgid ""
-"``.. inheritance-diagram::`` is **not** routed through diagraph. It still "
-"degrades to a bordered placeholder, with its own single warning, exactly "
-"as it did before diagram rendering was added."
+"An image that the DOT code names, as in ``image=\"logo.png\"``, is left "
+"out without a warning, both in inline code and in an external file: the "
+"diagram is drawn without it."
 msgstr ""
-"``.. inheritance-diagram::`` は、diagraphでは "
-"**処理されません**。図の描画機能が追加される前とまったく同じように、専用の警告が1件出て、枠付きのプレースホルダーになります。"
 
-#: ../../source/user_guide/diagrams.rst:125
+#: ../../source/user_guide/diagrams.rst:158
 msgid "Malformed DOT Fails the Build"
 msgstr "不正なDOTによるビルドの失敗"
 
-#: ../../source/user_guide/diagrams.rst:127
+#: ../../source/user_guide/diagrams.rst:160
 msgid ""
 "If the DOT source is syntactically broken, typsphinx's own translation "
 "stays clean -- it writes the diagram out with no warning -- but the "
@@ -240,26 +285,28 @@ msgstr ""
 "DOTのソースに構文エラーがあっても、typsphinx自体の変換は問題なく終わり、警告なしで図が書き出されます。しかし、その後のTypstのコンパイルは"
 " **失敗し**、次のようにGraphviz自身の診断メッセージが表示されます："
 
-#: ../../source/user_guide/diagrams.rst:134
+#: ../../source/user_guide/diagrams.rst:167
+#, fuzzy
 msgid ""
 "So a syntactically broken diagram currently fails the whole PDF build "
 "rather than degrading to an error block inside the page. That is the "
 "honest current behaviour; the intended handling of this case is still an "
-"open decision. Until it changes, treat a Typst compile failure mentioning "
-"``Diagraph error`` as a DOT syntax error in your own source, at the line "
-"the diagnostic names."
+"open decision. Until it changes, treat a Typst compile failure mentioning"
+" ``Diagraph error`` as a DOT syntax error in your own source, at the line"
+" the diagnostic names. For an external file, that is the line in the "
+"file."
 msgstr ""
 "つまり現在は、図に構文エラーがあると、ページ内のエラー表示に置き換わるのではなく、PDFのビルド全体が失敗します。この場合をどう扱うべきかは、まだ決まっていません。動作が変わるまでは、``Diagraph"
 " error`` を含むTypstのコンパイルの失敗は、診断メッセージが示す行にある、自分のソースのDOT構文エラーと考えてください。"
 
-#: ../../source/user_guide/diagrams.rst:141
+#: ../../source/user_guide/diagrams.rst:175
 msgid "HTML Output"
 msgstr "HTML出力"
 
-#: ../../source/user_guide/diagrams.rst:143
+#: ../../source/user_guide/diagrams.rst:177
 msgid ""
-"HTML output remains ``sphinx.ext.graphviz``'s responsibility, and the HTML"
-" side **does** require a real ``dot`` binary on the build machine. "
+"HTML output remains ``sphinx.ext.graphviz``'s responsibility, and the "
+"HTML side **does** require a real ``dot`` binary on the build machine. "
 "``sphinx.ext.graphviz`` must therefore be present in your ``extensions`` "
 "list for the directives to be recognised at all:"
 msgstr ""
@@ -267,15 +314,45 @@ msgstr ""
 "バイナリが **必要です**。また、ディレクティブが認識されるためには、``extensions`` リストに "
 "``sphinx.ext.graphviz`` が含まれている必要があります："
 
-#: ../../source/user_guide/diagrams.rst:155
+#: ../../source/user_guide/diagrams.rst:189
 msgid "On a machine without Graphviz installed, the HTML build logs::"
 msgstr "Graphvizがインストールされていないマシンでは、HTMLのビルドで次のログが出力されます："
 
-#: ../../source/user_guide/diagrams.rst:159
+#: ../../source/user_guide/diagrams.rst:193
 msgid ""
 "and the diagram is missing from the HTML pages, while the Typst and PDF "
 "build of the very same sources is unaffected and renders the diagram "
-"normally. That contrast is the practical point of this page: the PDF path "
-"needs no binary, and the HTML path does."
-msgstr ""
-"このとき、HTMLのページには図が表示されません。一方、同じソースのTypstとPDFのビルドは影響を受けず、図は通常どおり描画されます。実用上重要なのはこの違いです。PDFの出力にはバイナリが不要で、HTMLの出力には必要です。"
+"normally. That contrast is the practical point of this page: the PDF path"
+" needs no binary, and the HTML path does."
+msgstr "このとき、HTMLのページには図が表示されません。一方、同じソースのTypstとPDFのビルドは影響を受けず、図は通常どおり描画されます。実用上重要なのはこの違いです。PDFの出力にはバイナリが不要で、HTMLの出力には必要です。"
+
+#~ msgid ""
+#~ "Only the inline form renders. Pointing"
+#~ " the directive at a file on "
+#~ "disk -- ``.. graphviz:: path/to/file.dot`` "
+#~ "-- is **not supported**: the diagram "
+#~ "falls back to a bordered placeholder "
+#~ "in the output and the build emits"
+#~ " exactly one warning explaining that "
+#~ "only inline DOT is supported. If "
+#~ "you keep your graphs in separate "
+#~ "``.dot`` files today, paste the DOT "
+#~ "into the directive body to have it"
+#~ " rendered."
+#~ msgstr ""
+#~ "描画されるのはインラインの形式だけです。``.. graphviz:: path/to/file.dot`` "
+#~ "のようにディスク上のファイルを指定する方法は "
+#~ "**サポートされていません**。この場合、出力では図の代わりに枠付きのプレースホルダーが表示され、インラインのDOTだけがサポートされることを説明する警告が1件だけ出力されます。現在グラフを別の"
+#~ " ``.dot`` ファイルで管理している場合は、DOTをディレクティブの本体に貼り付けると描画されます。"
+
+#~ msgid ""
+#~ "``.. inheritance-diagram::`` is **not** "
+#~ "routed through diagraph. It still "
+#~ "degrades to a bordered placeholder, with"
+#~ " its own single warning, exactly as"
+#~ " it did before diagram rendering was"
+#~ " added."
+#~ msgstr ""
+#~ "``.. inheritance-diagram::`` は、diagraphでは "
+#~ "**処理されません**。図の描画機能が追加される前とまったく同じように、専用の警告が1件出て、枠付きのプレースホルダーになります。"
+

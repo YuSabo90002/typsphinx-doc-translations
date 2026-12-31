@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: typsphinx 0.4.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-30 13:53+0000\n"
+"POT-Creation-Date: 2026-12-31 14:06+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: ja\n"
@@ -41,23 +41,233 @@ msgstr ""
 msgid "[Unreleased]"
 msgstr ""
 
-#: ../../../CHANGELOG.md:10 ../../../CHANGELOG.md:60 ../../../CHANGELOG.md:112
-#: ../../../CHANGELOG.md:292 ../../../CHANGELOG.md:522
-#: ../../../CHANGELOG.md:546 ../../../CHANGELOG.md:635
-#: ../../../CHANGELOG.md:693 ../../../CHANGELOG.md:805
-#: ../../../CHANGELOG.md:918 ../../../CHANGELOG.md:984
-#: ../../../CHANGELOG.md:1060 ../../../CHANGELOG.md:1085
-#: ../../../CHANGELOG.md:1141 ../../../CHANGELOG.md:1190
-#: ../../../CHANGELOG.md:1241 ../../../CHANGELOG.md:1314
-#: ../../../CHANGELOG.md:1342 ../../../CHANGELOG.md:1400
-#: ../../../CHANGELOG.md:1432 ../../../CHANGELOG.md:1458
-#: ../../../CHANGELOG.md:1470 ../../../CHANGELOG.md:1489
-#: ../../../CHANGELOG.md:1499 ../../../CHANGELOG.md:1656
-#: ../../../CHANGELOG.md:1684 ../../../CHANGELOG.md:1701
+#: ../../../CHANGELOG.md:10 ../../../CHANGELOG.md:48 ../../../CHANGELOG.md:153
+#: ../../../CHANGELOG.md:437 ../../../CHANGELOG.md:527
+#: ../../../CHANGELOG.md:705 ../../../CHANGELOG.md:869
+#: ../../../CHANGELOG.md:992 ../../../CHANGELOG.md:1067
+#: ../../../CHANGELOG.md:1144 ../../../CHANGELOG.md:1225
+#: ../../../CHANGELOG.md:1279 ../../../CHANGELOG.md:1415
+#: ../../../CHANGELOG.md:1472 ../../../CHANGELOG.md:1523
+#: ../../../CHANGELOG.md:1540 ../../../CHANGELOG.md:1560
+#: ../../../CHANGELOG.md:1670 ../../../CHANGELOG.md:1754
+#: ../../../CHANGELOG.md:1887
+msgid "Added"
+msgstr "追加"
+
+#: ../../../CHANGELOG.md:12
+msgid ""
+"`typst_compile_options` sets options of the Typst compiler for the "
+"`typstpdf` builder: `font_paths` for fonts in the project, "
+"`ignore_system_fonts`, `pdf_standards` such as PDF/A, and `sys_inputs` "
+"for values that a template reads from `sys.inputs` "
+"([#275](https://github.com/YuSabo90002/typsphinx/issues/275))."
+msgstr ""
+
+#: ../../../CHANGELOG.md:16
+msgid ""
+"Documents with math, admonitions and code blocks can be built as "
+"PDF/UA-1. An equation has its source as alternative text, and the icons "
+"are marked as decoration. If an image or a Graphviz diagram has no "
+"`:alt:`, the error names it. A `typst_dependencies` file needs the new "
+"definitions of the generated `deps.typ` for this "
+"([#309](https://github.com/YuSabo90002/typsphinx/issues/309))."
+msgstr ""
+
+#: ../../../CHANGELOG.md:22
+msgid "Planned for Future Releases"
+msgstr "今後のリリースでの予定"
+
+#: ../../../CHANGELOG.md:23
+msgid "Pre-commit hooks"
+msgstr "pre-commitフック"
+
+#: ../../../CHANGELOG.md:24
+msgid "Additional Typst Universe template integration"
+msgstr "Typst Universeのテンプレートとの連携の追加"
+
+#: ../../../CHANGELOG.md:26
+msgid "[1.2.0] - 2026-12-31"
+msgstr ""
+
+#: ../../../CHANGELOG.md:28
+msgid ""
+"1.2.0 adds an index with page numbers, draws external Graphviz files and "
+"inheritance diagrams, and corrects `:numref:`, enumerated lists and the "
+"table of contents. No setting has changed, so `conf.py` can stay as it "
+"is."
+msgstr ""
+
+#: ../../../CHANGELOG.md:32 ../../../CHANGELOG.md:144 ../../../CHANGELOG.md:210
+msgid "Documents that already built can look different:"
+msgstr "これまでビルドできていた文書でも、見た目が変わることがあります："
+
+#: ../../../CHANGELOG.md:34
+msgid ""
+"With the default template, the first section is now 1, not 2, so all "
+"section numbers change. Correct the numbers that you wrote by hand in the"
+" text."
+msgstr ""
+
+#: ../../../CHANGELOG.md:36
+msgid ""
+"With the default template, the PDF gets an index at the end if the "
+"document has index entries, and external links are blue and underlined."
+msgstr ""
+
+#: ../../../CHANGELOG.md:38
+msgid "The numbers of `:numref:` references and of enumerated lists can change."
+msgstr ""
+
+#: ../../../CHANGELOG.md:39
+msgid ""
+"Page breaks can move, because `autosummary` tables and diagrams that were"
+" missing are now in the output."
+msgstr ""
+
+#: ../../../CHANGELOG.md:42
+msgid ""
+"A PDF build can fail where it passed before: `.. graphviz:: file.dot` now"
+" reads the file, and a file that Graphviz cannot read is an error."
+msgstr ""
+
+#: ../../../CHANGELOG.md:45
+msgid ""
+"If your template is a copy of the default template or of the one in the "
+"advanced example, two entries under \"Fixed\" say what to change in it."
+msgstr ""
+
+#: ../../../CHANGELOG.md:50
+msgid ""
+"The PDF has an index with page numbers at the end, like the LaTeX output "
+"of Sphinx. It is built from the `index` directive and role, from object "
+"descriptions and from glossaries, including subentries, `see`, `seealso` "
+"and main entries, and holds only the entries of the documents in the same"
+" PDF ([#273](https://github.com/YuSabo90002/typsphinx/issues/273))."
+msgstr ""
+
+#: ../../../CHANGELOG.md:54
+msgid ""
+"With the default template, a PDF that has such entries now gets "
+"additional pages."
+msgstr ""
+
+#: ../../../CHANGELOG.md:55
+msgid ""
+"A template of your own prints the index if it calls `typsphinx-index()` "
+"from `/_typsphinx/index.typ`. If it does not, its PDF stays as it is. To "
+"leave the index out, use a template without the call. See "
+"[Index](https://typsphinx.readthedocs.io/en/latest/user_guide/templates.html"
+"#template-index)."
+msgstr ""
+
+#: ../../../CHANGELOG.md:59
+msgid ""
+"`.. graphviz:: file.dot` draws the diagram, like DOT code in the "
+"directive body. It was a bordered placeholder with a warning before "
+"([#277](https://github.com/YuSabo90002/typsphinx/issues/277))."
+msgstr ""
+
+#: ../../../CHANGELOG.md:62
+msgid ""
+"A file that Graphviz cannot read now fails the PDF build, as inline code "
+"does. A document that built with the placeholder can therefore fail until"
+" the file is corrected."
+msgstr ""
+
+#: ../../../CHANGELOG.md:64
+msgid "An empty file draws nothing and gives a warning."
+msgstr ""
+
+#: ../../../CHANGELOG.md:65
+#, fuzzy
+msgid ""
+"`.. inheritance-diagram::` draws the diagram. It was a bordered "
+"placeholder with a warning before "
+"([#278](https://github.com/YuSabo90002/typsphinx/issues/278))."
+msgstr ""
+"**RSTのコメントが通常のテキストとして描画される問題** （`#21 "
+"<https://github.com/YuSabo90002/typsphinx/issues/21>`__）"
+
+#: ../../../CHANGELOG.md:67
+msgid ""
+"A class name links to the description of the class in the same PDF, or to"
+" the documentation of another project that `sphinx.ext.intersphinx` "
+"finds."
+msgstr ""
+
+#: ../../../CHANGELOG.md:69
+msgid ""
+"The settings `inheritance_graph_attrs`, `inheritance_node_attrs` and "
+"`inheritance_edge_attrs` apply, except for `size`: a large diagram is "
+"scaled down to fit, like other Graphviz diagrams."
+msgstr ""
+
+#: ../../../CHANGELOG.md:72
+msgid ""
+"The cells in the columns of the `:stub-columns:` option of a table are "
+"bold. They looked like all other cells before. A template can change "
+"their style with a `show` rule for the label `<typsphinx-stub>`, see "
+"[Stub Columns of "
+"Tables](https://typsphinx.readthedocs.io/en/latest/user_guide/templates.html"
+"#template-stub-columns) "
+"([#279](https://github.com/YuSabo90002/typsphinx/issues/279))."
+msgstr ""
+
+#: ../../../CHANGELOG.md:78 ../../../CHANGELOG.md:175 ../../../CHANGELOG.md:227
+#: ../../../CHANGELOG.md:407 ../../../CHANGELOG.md:637
+#: ../../../CHANGELOG.md:661 ../../../CHANGELOG.md:750
+#: ../../../CHANGELOG.md:808 ../../../CHANGELOG.md:920
+#: ../../../CHANGELOG.md:1033 ../../../CHANGELOG.md:1099
+#: ../../../CHANGELOG.md:1175 ../../../CHANGELOG.md:1200
+#: ../../../CHANGELOG.md:1256 ../../../CHANGELOG.md:1305
+#: ../../../CHANGELOG.md:1356 ../../../CHANGELOG.md:1429
+#: ../../../CHANGELOG.md:1457 ../../../CHANGELOG.md:1515
+#: ../../../CHANGELOG.md:1547 ../../../CHANGELOG.md:1573
+#: ../../../CHANGELOG.md:1585 ../../../CHANGELOG.md:1604
+#: ../../../CHANGELOG.md:1614 ../../../CHANGELOG.md:1771
+#: ../../../CHANGELOG.md:1799 ../../../CHANGELOG.md:1816
 msgid "Fixed"
 msgstr "修正"
 
-#: ../../../CHANGELOG.md:12
+#: ../../../CHANGELOG.md:80
+msgid ""
+"External links are blue and underlined in PDFs with the default template."
+" The template had a rule for this, but it had no effect. If your template"
+" is a copy of the default one, move its `show link` rule into `project()`"
+" and replace `it.body` with `it`: with `it.body` the links no longer open"
+" the URL ([#302](https://github.com/YuSabo90002/typsphinx/issues/302))."
+msgstr ""
+
+#: ../../../CHANGELOG.md:85
+msgid ""
+"The styles in the template of the advanced example, "
+"`examples/advanced/_typst/custom.typ`, have an effect: headings, links, "
+"paragraphs and lists looked like the default of Typst before. If your "
+"template is a copy of it, move the `show` and `set` rules from the top "
+"level of the file into `project()` "
+"([#306](https://github.com/YuSabo90002/typsphinx/issues/306))."
+msgstr ""
+
+#: ../../../CHANGELOG.md:90
+msgid ""
+"The table of contents in the default PDF template has one title without a"
+" number. As in the LaTeX output of Sphinx, it is the `:caption:` of the "
+"first toctree, or \"Contents\" in the `language` of the project if that "
+"toctree has none. The first section is now 1, not 2, so the section "
+"numbers in existing PDFs change. Custom templates are unchanged. Fixed by"
+" [@sunxiuguo](https://github.com/sunxiuguo) in "
+"[#297](https://github.com/YuSabo90002/typsphinx/pull/297) "
+"([#293](https://github.com/YuSabo90002/typsphinx/issues/293))."
+msgstr ""
+
+#: ../../../CHANGELOG.md:97
+msgid ""
+"The PDF of the typsphinx documentation has one table of contents title "
+"without a number as well, and its first section is 1 "
+"([#299](https://github.com/YuSabo90002/typsphinx/issues/299))."
+msgstr ""
+
+#: ../../../CHANGELOG.md:100
 msgid ""
 "Enumerated lists keep their start number, their kind of numbering "
 "(letters or roman numerals) and the characters around the number. Every "
@@ -67,27 +277,94 @@ msgid ""
 "([#271](https://github.com/YuSabo90002/typsphinx/issues/271))."
 msgstr ""
 
-#: ../../../CHANGELOG.md:18
-msgid "Planned for Future Releases"
-msgstr "今後のリリースでの予定"
+#: ../../../CHANGELOG.md:105
+msgid ""
+"The table of an `autosummary` directive is in the output, and so are the "
+"pages that its `:toctree:` option generates. Both were missing without a "
+"warning. As in the HTML output, the first column is as wide as the "
+"longest name "
+"([#269](https://github.com/YuSabo90002/typsphinx/issues/269))."
+msgstr ""
 
-#: ../../../CHANGELOG.md:19
-msgid "Index generation"
-msgstr "索引の生成"
+#: ../../../CHANGELOG.md:109
+msgid ""
+"`genindex`, `modindex` or `search` in a toctree no longer aborts the PDF "
+"build. These pages exist only in the HTML output, so the entry is left "
+"out of the PDF "
+"([#270](https://github.com/YuSabo90002/typsphinx/issues/270))."
+msgstr ""
 
-#: ../../../CHANGELOG.md:20
-msgid "Pre-commit hooks"
-msgstr "pre-commitフック"
+#: ../../../CHANGELOG.md:112
+msgid ""
+"Labels in Graphviz diagrams are always plain text, as in the HTML output."
+" A short label could be taken for a Typst formula before: `5\"`, `$x` or "
+"`#a` aborted the PDF build, and `x_1` became a subscript "
+"([#295](https://github.com/YuSabo90002/typsphinx/issues/295))."
+msgstr ""
 
-#: ../../../CHANGELOG.md:21
-msgid "Additional Typst Universe template integration"
-msgstr "Typst Universeのテンプレートとの連携の追加"
+#: ../../../CHANGELOG.md:115
+msgid ""
+"Diagrams that already built can look different: a single letter is no "
+"longer italic, `alpha` is no longer the Greek letter, and the size of "
+"such nodes can change slightly."
+msgstr ""
 
-#: ../../../CHANGELOG.md:23
+#: ../../../CHANGELOG.md:117
+msgid "A label can no longer be a formula."
+msgstr ""
+
+#: ../../../CHANGELOG.md:118
+msgid ""
+"`:numref:` to a figure, a table or a code block shows the number of the "
+"caption in the same PDF "
+"([#283](https://github.com/YuSabo90002/typsphinx/issues/283)). The number"
+" was wrong or missing in these cases:"
+msgstr ""
+
+#: ../../../CHANGELOG.md:121
+msgid ""
+"`typst_documents` has several documents. This was the known limitation "
+"NUM-01."
+msgstr ""
+
+#: ../../../CHANGELOG.md:122
+msgid ""
+"The toctree is `:numbered:`. The reference was `Fig. 2.1` where the "
+"caption is `Figure 2`. To get the number of the section in the captions "
+"as well, see [#284](https://github.com/YuSabo90002/typsphinx/issues/284)."
+msgstr ""
+
+#: ../../../CHANGELOG.md:126
+msgid ""
+"If the target is not in the same PDF or its caption has no number, the "
+"reference shows the caption "
+"([#287](https://github.com/YuSabo90002/typsphinx/issues/287))."
+msgstr ""
+
+#: ../../../CHANGELOG.md:128
+msgid ""
+"`:numref:` to a section shows the number of the heading in the same PDF, "
+"without the punctuation around it: `Section 2.1` for a heading numbered "
+"`2.1.`. The number was wrong or empty with a `:numbered:` toctree, and "
+"the reference was the raw label without one. If the section is not in the"
+" same PDF or its heading has no number, the reference shows the title of "
+"the section "
+"([#285](https://github.com/YuSabo90002/typsphinx/issues/285))."
+msgstr ""
+
+#: ../../../CHANGELOG.md:133
+msgid ""
+"Preserve image and figure alternative text in Typst output for "
+"accessibility. Fixed by [@zimiDev](https://github.com/zimiDev) in "
+"[#280](https://github.com/YuSabo90002/typsphinx/pull/280) "
+"([#272](https://github.com/YuSabo90002/typsphinx/issues/272))."
+msgstr ""
+
+#: ../../../CHANGELOG.md:138
 msgid "[1.1.0] - 2026-12-30"
 msgstr ""
 
-#: ../../../CHANGELOG.md:25
+#: ../../../CHANGELOG.md:140
 msgid ""
 "1.1.0 runs the Typst functions that extensions register for their own "
 "nodes, updates three of the default Typst packages, and corrects the "
@@ -95,43 +372,27 @@ msgid ""
 "changed, so `conf.py` can stay as it is."
 msgstr ""
 
-#: ../../../CHANGELOG.md:29 ../../../CHANGELOG.md:95
-msgid "Documents that already built can look different:"
-msgstr "これまでビルドできていた文書でも、見た目が変わることがあります："
-
-#: ../../../CHANGELOG.md:31
+#: ../../../CHANGELOG.md:146
 msgid ""
 "Numbers of figures, tables, code blocks and equations can change. They "
 "now match `:numref:` and `:eq:`. Correct the numbers that you wrote by "
 "hand in the text."
 msgstr ""
 
-#: ../../../CHANGELOG.md:33
+#: ../../../CHANGELOG.md:148
 msgid ""
 "Line breaks and page breaks can move, because some formulas are set "
 "differently and rubrics and raw Typst blocks in list items now start on "
 "their own line."
 msgstr ""
 
-#: ../../../CHANGELOG.md:35
+#: ../../../CHANGELOG.md:150
 msgid ""
 "Nodes of extensions that already registered Typst functions can look "
 "different, because these functions had no effect before."
 msgstr ""
 
-#: ../../../CHANGELOG.md:38 ../../../CHANGELOG.md:322 ../../../CHANGELOG.md:412
-#: ../../../CHANGELOG.md:590 ../../../CHANGELOG.md:754
-#: ../../../CHANGELOG.md:877 ../../../CHANGELOG.md:952
-#: ../../../CHANGELOG.md:1029 ../../../CHANGELOG.md:1110
-#: ../../../CHANGELOG.md:1164 ../../../CHANGELOG.md:1300
-#: ../../../CHANGELOG.md:1357 ../../../CHANGELOG.md:1408
-#: ../../../CHANGELOG.md:1425 ../../../CHANGELOG.md:1445
-#: ../../../CHANGELOG.md:1555 ../../../CHANGELOG.md:1639
-#: ../../../CHANGELOG.md:1772
-msgid "Added"
-msgstr "追加"
-
-#: ../../../CHANGELOG.md:40
+#: ../../../CHANGELOG.md:155
 msgid ""
 "Typst functions that you register for a node with `app.add_node(..., "
 "typst=(visit, depart))` now run. Both builders use them, and "
@@ -150,18 +411,19 @@ msgstr ""
 "<https://typsphinx.readthedocs.io/en/latest/user_guide/configuration.html"
 "#third-party-extension-nodes>`__ を参照してください。"
 
-#: ../../../CHANGELOG.md:46 ../../../CHANGELOG.md:270 ../../../CHANGELOG.md:351
-#: ../../../CHANGELOG.md:476 ../../../CHANGELOG.md:534
-#: ../../../CHANGELOG.md:598 ../../../CHANGELOG.md:767
-#: ../../../CHANGELOG.md:894 ../../../CHANGELOG.md:963
-#: ../../../CHANGELOG.md:1038 ../../../CHANGELOG.md:1121
-#: ../../../CHANGELOG.md:1173 ../../../CHANGELOG.md:1308
-#: ../../../CHANGELOG.md:1390 ../../../CHANGELOG.md:1417
-#: ../../../CHANGELOG.md:1438 ../../../CHANGELOG.md:1511
+#: ../../../CHANGELOG.md:161 ../../../CHANGELOG.md:385
+#: ../../../CHANGELOG.md:466 ../../../CHANGELOG.md:591
+#: ../../../CHANGELOG.md:649 ../../../CHANGELOG.md:713
+#: ../../../CHANGELOG.md:882 ../../../CHANGELOG.md:1009
+#: ../../../CHANGELOG.md:1078 ../../../CHANGELOG.md:1153
+#: ../../../CHANGELOG.md:1236 ../../../CHANGELOG.md:1288
+#: ../../../CHANGELOG.md:1423 ../../../CHANGELOG.md:1505
+#: ../../../CHANGELOG.md:1532 ../../../CHANGELOG.md:1553
+#: ../../../CHANGELOG.md:1626
 msgid "Changed"
 msgstr "変更"
 
-#: ../../../CHANGELOG.md:48
+#: ../../../CHANGELOG.md:163
 msgid ""
 "The default Typst packages are updated: `mitex` to 0.2.8, `diagraph` to "
 "0.3.8 (with Graphviz 16.1.0) and `gentle-clues` to 1.3.3. This is what "
@@ -170,7 +432,7 @@ msgstr ""
 "既定のTypstパッケージを更新しました。``mitex`` は0.2.8、``diagraph`` は0.3.8（Graphviz "
 "16.1.0を含む）、``gentle-clues`` は1.3.3になりました。表示などに現れる違いは次のとおりです："
 
-#: ../../../CHANGELOG.md:50
+#: ../../../CHANGELOG.md:165
 #, python-brace-format
 msgid ""
 "Formulas: `\\lVert` and `\\rVert` are now one double bar each, which "
@@ -184,17 +446,17 @@ msgstr ""
 "で大きさが変わります。これまでは、高さの決まった縦線が2本並んでいました。``x_\\mathrm{a}^\\mathrm{b}`` "
 "では、2つの添字が上下にそろうようになりました。このような数式を含む行では、改行の位置が変わることがあります。"
 
-#: ../../../CHANGELOG.md:54
+#: ../../../CHANGELOG.md:169
 msgid ""
 "Formulas with `gather*` or `\\textperthousand` no longer abort the PDF "
 "build."
 msgstr "``gather*`` や ``\\textperthousand`` を含む数式で、PDFのビルドが中断しなくなりました。"
 
-#: ../../../CHANGELOG.md:55
+#: ../../../CHANGELOG.md:170
 msgid "Diagrams with `:layout: fdp` can place their nodes differently."
 msgstr "``:layout: fdp`` を指定した図では、ノードの配置が変わることがあります。"
 
-#: ../../../CHANGELOG.md:56
+#: ../../../CHANGELOG.md:171
 msgid ""
 "A template that pins the previous default version of one of these "
 "packages now gets the `template dependency drift` warning. Import "
@@ -203,7 +465,7 @@ msgstr ""
 "これらのパッケージのいずれかを以前の既定のバージョンに固定しているテンプレートでは、``template dependency drift`` "
 "の警告が出るようになりました。代わりに ``/_typsphinx/deps.typ`` をインポートするか、バージョンを変更してください。"
 
-#: ../../../CHANGELOG.md:62
+#: ../../../CHANGELOG.md:177
 msgid ""
 "A captioned figure, diagram, table or code block in the header row of a "
 "table that is longer than a page now has the same number on every page, "
@@ -214,7 +476,7 @@ msgid ""
 "([#243](https://github.com/YuSabo90002/typsphinx/issues/243))."
 msgstr ""
 
-#: ../../../CHANGELOG.md:68
+#: ../../../CHANGELOG.md:183
 msgid ""
 "Captioned figures, diagrams, tables and code blocks in a table where one "
 "of their cells spans rows now have the numbers that `:numref:` shows, and"
@@ -223,7 +485,7 @@ msgid ""
 "other rows ([#263](https://github.com/YuSabo90002/typsphinx/issues/263))."
 msgstr ""
 
-#: ../../../CHANGELOG.md:73
+#: ../../../CHANGELOG.md:188
 msgid ""
 "A figure without a caption is no longer counted, so the figures after it "
 "now have the numbers that `:numref:` shows. The same holds for a figure "
@@ -232,7 +494,7 @@ msgid ""
 "([#262](https://github.com/YuSabo90002/typsphinx/issues/262))."
 msgstr ""
 
-#: ../../../CHANGELOG.md:77
+#: ../../../CHANGELOG.md:192
 msgid ""
 "A rubric or a raw Typst block that follows text in a list item now starts"
 " on its own line. It continued the line of the text before it. This holds"
@@ -245,7 +507,7 @@ msgid ""
 "([#252](https://github.com/YuSabo90002/typsphinx/issues/252))."
 msgstr ""
 
-#: ../../../CHANGELOG.md:84
+#: ../../../CHANGELOG.md:199
 msgid ""
 "The message for a missing `typst` package no longer names an extra that "
 "does not exist. It now says `pip install typst`."
@@ -253,17 +515,17 @@ msgstr ""
 "``typst`` パッケージがないときのメッセージが、存在しないextraを案内しなくなりました。代わりに ``pip install "
 "typst`` を案内します。"
 
-#: ../../../CHANGELOG.md:86
+#: ../../../CHANGELOG.md:201
 msgid ""
 "The documentation is corrected: statements that did not match typsphinx, "
 "and examples that did not build."
 msgstr "ドキュメントを修正しました。typsphinxの動作と合わない説明と、ビルドできない例を直しています。"
 
-#: ../../../CHANGELOG.md:89
+#: ../../../CHANGELOG.md:204
 msgid "[1.0.1] - 2026-12-27"
 msgstr ""
 
-#: ../../../CHANGELOG.md:91
+#: ../../../CHANGELOG.md:206
 msgid ""
 "1.0.1 fixes the PDF output. No setting has changed, so `conf.py` can stay"
 " as it is. Many documents that aborted the PDF build now build, and "
@@ -272,28 +534,28 @@ msgstr ""
 "1.0.1はPDF出力を修正するリリースです。設定に変更はないため、``conf.py`` "
 "はそのまま使えます。PDFのビルドが中断していた多くの文書がビルドできるようになり、警告なしに欠けていた内容も表示されるようになりました。"
 
-#: ../../../CHANGELOG.md:97
+#: ../../../CHANGELOG.md:212
 msgid ""
 "Line breaks and page breaks can move. Images and footnotes that were "
 "missing now take space, large diagrams are scaled down, and descriptions "
 "of parameters can get longer."
 msgstr "改行や改ページの位置が変わることがあります。欠けていた画像や脚注が場所を取るようになり、大きな図は縮小され、パラメーターの説明が長くなることがあるためです。"
 
-#: ../../../CHANGELOG.md:99
+#: ../../../CHANGELOG.md:214
 msgid ""
 "Footnote numbers can change. Footnotes in headings, captions and table "
 "headers could be counted more than once, and some footnotes were not "
 "counted at all."
 msgstr "脚注の番号が変わることがあります。見出し、キャプション、表のヘッダーにある脚注は2回以上数えられることがあり、まったく数えられない脚注もありました。"
 
-#: ../../../CHANGELOG.md:102
+#: ../../../CHANGELOG.md:217
 msgid ""
 "Some documents that built with 1.0.0 can now abort the PDF build. Content"
 " that was ignored or printed as source is now processed, so anything in "
 "it that Typst cannot process stops the build. Known cases are:"
 msgstr "1.0.0でビルドできた文書でも、PDFのビルドが中断するようになることがあります。無視されていた内容や、ソースのまま表示されていた内容が処理されるようになったため、その中にTypstが処理できないものがあるとビルドが止まります。わかっているのは次の場合です："
 
-#: ../../../CHANGELOG.md:106
+#: ../../../CHANGELOG.md:221
 msgid ""
 "in the captions of code blocks, in `parsed-literal` blocks and in `acks` "
 "lists: raw Typst that starts with `#`, formulas with unknown LaTeX "
@@ -303,17 +565,17 @@ msgstr ""
 "コードブロックのキャプション、``parsed-literal`` ブロック、``acks`` リストの中にある、``#`` "
 "で始まる生のTypstコード、未知のLaTeXコマンドを含む数式、PDFにないターゲットへのリンク、存在しない画像ファイル。下の「コードとリテラル」を参照してください"
 
-#: ../../../CHANGELOG.md:109
+#: ../../../CHANGELOG.md:224
 msgid ""
 "images in running text that Typst cannot read, such as BMP or TIFF files;"
 " see \"Images and diagrams\" below"
 msgstr "本文の行の中にある、BMPやTIFFなどTypstが読み込めない画像。下の「画像と図」を参照してください"
 
-#: ../../../CHANGELOG.md:114
+#: ../../../CHANGELOG.md:229
 msgid "Images and diagrams"
 msgstr "画像と図"
 
-#: ../../../CHANGELOG.md:115
+#: ../../../CHANGELOG.md:230
 msgid ""
 "Graphviz diagrams that do not fit are no longer cut off in the PDF. A "
 "diagram wider than the space it is in, or taller than the page, is now "
@@ -324,7 +586,7 @@ msgid ""
 "of a very large diagram becomes very small, and no warning is given."
 msgstr "収まりきらないGraphvizの図が、PDFで途中で切れなくなりました。配置される場所の幅やページの高さを超える図は、縦横比とキャプションを保ったまま、収まるように縮小されます。もともと収まっていた図の見た目は変わりません。図を含む注意書き（admonition）、キャプション付きの表、図の凡例が1ページに収まらない場合は、末尾が失われず、次のページに続くようになりました。非常に大きな図では文字がとても小さくなりますが、警告は出ません。"
 
-#: ../../../CHANGELOG.md:121
+#: ../../../CHANGELOG.md:236
 msgid ""
 "A Graphviz diagram without a caption that follows text in a list item or "
 "in a figure legend no longer aborts the PDF build with `expected "
@@ -333,7 +595,7 @@ msgstr ""
 "リスト項目や図の凡例で、テキストの後にキャプションのないGraphvizの図を置いても、PDFのビルドが ``expected semicolon"
 " or line break`` で中断しなくなりました。"
 
-#: ../../../CHANGELOG.md:123
+#: ../../../CHANGELOG.md:238
 msgid ""
 "Images placed in running text now appear in the PDF. An image inside a "
 "paragraph, table cell, block quote, admonition or footnote, including a "
@@ -351,7 +613,7 @@ msgstr ""
 " ``unknown image format``、壊れたファイルや拡張子が正しくないファイルでは ``failed to decode "
 "image`` です。このような画像はPNGに変換してください。"
 
-#: ../../../CHANGELOG.md:131
+#: ../../../CHANGELOG.md:246
 msgid ""
 "A standalone `.. image::` with a `:target:` link no longer aborts the PDF"
 " build with `expected semicolon or line break` when another block follows"
@@ -361,7 +623,7 @@ msgstr ""
 "で、PDFのビルドが中断しなくなりました。これまでは、後に別のブロックが続くと ``expected semicolon or line "
 "break`` で、画像に ``:name:`` もあると ``expected comma`` で中断していました。"
 
-#: ../../../CHANGELOG.md:134
+#: ../../../CHANGELOG.md:249
 #, python-brace-format
 msgid ""
 "An image with an id after text in a field list or a definition term, for "
@@ -372,7 +634,7 @@ msgstr ""
 "など）があっても、PDFのビルドが ``cannot apply unary '+' to content`` や ``expected "
 "comma`` で中断しなくなりました。"
 
-#: ../../../CHANGELOG.md:137
+#: ../../../CHANGELOG.md:252
 msgid ""
 "A reference to an image in the caption or legend of a figure no longer "
 "aborts the PDF build with `label ... does not exist`. The same goes for a"
@@ -383,11 +645,11 @@ msgstr ""
 "で中断しなくなりました。凡例の中のGraphvizの図や、直前にターゲットがあるフィールドリストへの参照も同様です（`#237 "
 "<https://github.com/YuSabo90002/typsphinx/issues/237>`__）。"
 
-#: ../../../CHANGELOG.md:142
+#: ../../../CHANGELOG.md:257
 msgid "Tables"
 msgstr "表"
 
-#: ../../../CHANGELOG.md:143
+#: ../../../CHANGELOG.md:258
 msgid ""
 "Table cells can now hold every kind of content. Figures and Graphviz "
 "diagrams with a caption, admonitions with a title, definition lists, "
@@ -411,7 +673,7 @@ msgstr ""
 "<https://github.com/YuSabo90002/typsphinx/issues/238>`__）。制限が1つ残っています。1ページに収まらない表のヘッダー行にキャプション付きの図、表、コードブロックがあると、ページごとに数え直されるため、それより後の番号がずれます（`#243"
 " <https://github.com/YuSabo90002/typsphinx/issues/243>`__）。"
 
-#: ../../../CHANGELOG.md:154
+#: ../../../CHANGELOG.md:269
 msgid ""
 "The header row of a table that is longer than a page can now hold "
 "anything that is referred to: targets, footnotes, citations, glossaries, "
@@ -426,11 +688,11 @@ msgstr ""
 " times`` "
 "などで中断していました。また、脚注の本文が欠け、脚注の記号にはページごとに新しい番号が付いていました。現在は、脚注の本文は表が始まるページに1回だけ表示され、どのページの記号も同じ番号になります。"
 
-#: ../../../CHANGELOG.md:161
+#: ../../../CHANGELOG.md:276
 msgid "Footnotes, citations and references"
 msgstr "脚注、引用、参照"
 
-#: ../../../CHANGELOG.md:162
+#: ../../../CHANGELOG.md:277
 msgid ""
 "Citations, footnotes, inline targets and images with an id now work in "
 "section headings. A citation aborted the PDF build with `label ... occurs"
@@ -445,13 +707,13 @@ msgstr ""
 "で中断し、ターゲットや画像への参照でも中断していました。脚注は、目次のページと見出しの下の両方に表示されていました。現在は見出しのあるページに1回だけ表示され、目次のページには同じ番号の記号が付きます（`#237"
 " <https://github.com/YuSabo90002/typsphinx/issues/237>`__）。"
 
-#: ../../../CHANGELOG.md:168
+#: ../../../CHANGELOG.md:283
 msgid ""
 "Captions with citations, footnotes or targets now work with a template "
 "that prints a list of figures or tables."
 msgstr "図や表の一覧を出力するテンプレートでも、引用、脚注、ターゲットを含むキャプションが使えるようになりました。"
 
-#: ../../../CHANGELOG.md:170
+#: ../../../CHANGELOG.md:285
 msgid ""
 "A footnote now works wherever it is cited first, also when it contains a "
 "definition list, an option list, a glossary or an admonition with a "
@@ -461,20 +723,20 @@ msgid ""
 "without a warning."
 msgstr "脚注が、最初にどこで参照されても機能するようになりました。定義リスト、オプションリスト、用語集、タイトル付きの注意書きを含む脚注も同様です。これまで、このような脚注を定義リストの用語やフィールドリストで最初に参照するとPDFのビルドが中断し、タイトルで参照するとTypstのコードが表示されることがありました。用語集では、脚注を参照した用語が警告なしに欠けることがありました。"
 
-#: ../../../CHANGELOG.md:175
+#: ../../../CHANGELOG.md:290
 msgid ""
 "A footnote cited inside another footnote is now always printed. When the "
 "outer footnote stood near the end of a page, the inner one could be "
 "missing from the PDF without a warning."
 msgstr "脚注の中で参照した別の脚注が、必ず表示されるようになりました。これまでは、外側の脚注がページの終わり近くにあると、内側の脚注が警告なしにPDFから欠けることがありました。"
 
-#: ../../../CHANGELOG.md:178
+#: ../../../CHANGELOG.md:293
 msgid ""
 "Footnote marks are no longer followed by an extra space, so a comma after"
 " a mark now stands directly behind it."
 msgstr "脚注の記号の後に余分な空白が入らなくなりました。記号の後のカンマは、記号のすぐ後ろに付きます。"
 
-#: ../../../CHANGELOG.md:180
+#: ../../../CHANGELOG.md:295
 #, python-brace-format
 msgid ""
 "In MyST documents, a reference to a span or a literal with an id, such as"
@@ -484,7 +746,7 @@ msgstr ""
 "MyST文書で、``[text]{#id}`` のようなidの付いたスパンやリテラルを参照しても、PDFのビルドが ``label ... "
 "does not exist`` で中断しなくなりました。"
 
-#: ../../../CHANGELOG.md:182
+#: ../../../CHANGELOG.md:297
 msgid ""
 "`:download:` no longer prints the warning `Reference node has empty URL`."
 " Its text is in the PDF as before. The warning still appears for other "
@@ -493,11 +755,11 @@ msgstr ""
 "``:download:`` で警告 ``Reference node has empty URL`` "
 "が出なくなりました。テキストはこれまでどおりPDFに表示されます。URLのない他の参照では、引き続きこの警告が出ます。"
 
-#: ../../../CHANGELOG.md:185
+#: ../../../CHANGELOG.md:300
 msgid "Inline markup and admonitions"
 msgstr "インラインマークアップと注意書き"
 
-#: ../../../CHANGELOG.md:186
+#: ../../../CHANGELOG.md:301
 msgid ""
 "Subscripts, superscripts, footnote references, inline targets, `:index:`,"
 " `:envvar:`, `:pep:` and inline raw Typst can now stand anywhere in a "
@@ -515,7 +777,7 @@ msgstr ""
 "のいずれかで中断していました。一部はリスト項目、見出し、タイトルでも中断し、インラインの生のTypstコードは段落でも中断していました。フィールド名に強調、太字、リテラルがある場合も、ビルドが中断しなくなりました（`#236"
 " <https://github.com/YuSabo90002/typsphinx/issues/236>`__）。"
 
-#: ../../../CHANGELOG.md:194
+#: ../../../CHANGELOG.md:309
 msgid ""
 "The text of an inline target, for example ``_`this text` ``, now appears "
 "in the PDF. It was missing without a warning in paragraphs, headings, "
@@ -526,13 +788,13 @@ msgstr ""
 "text```）が、PDFに表示されるようになりました。これまでは、段落、見出し、表のセルなど、ほとんどの場所で警告なしに欠けていました。また、``:index:``、``:envvar:``、``:pep:``"
 " のテキストの前に余分な隙間ができなくなりました。"
 
-#: ../../../CHANGELOG.md:197
+#: ../../../CHANGELOG.md:312
 msgid ""
 "An admonition with a title inside another admonition, a note or a topic "
 "no longer replaces the title of the outer one."
 msgstr "注意書き、note、topicの中にタイトル付きの注意書きを置いても、外側のタイトルが内側のもので置き換わらなくなりました。"
 
-#: ../../../CHANGELOG.md:199
+#: ../../../CHANGELOG.md:314
 msgid ""
 "In MyST documents, bold text inside bold text and italic text inside "
 "italic text, such as `**a __b__ c**`, no longer abort the PDF build with "
@@ -541,11 +803,11 @@ msgstr ""
 "MyST文書で、``**a __b__ c**`` のように太字の中に太字がある場合や、斜体の中に斜体がある場合に、PDFのビルドが "
 "``unclosed delimiter`` で中断しなくなりました。"
 
-#: ../../../CHANGELOG.md:202
+#: ../../../CHANGELOG.md:317
 msgid "Code and literals"
 msgstr "コードとリテラル"
 
-#: ../../../CHANGELOG.md:203
+#: ../../../CHANGELOG.md:318
 msgid ""
 "Markup in `parsed-literal` blocks and in the captions of `code-block` and"
 " `literalinclude` now works in the PDF. Links, bold and italic text had "
@@ -566,7 +828,7 @@ msgstr ""
 "``acks`` "
 "リストの内容は、処理されるようになりました。そのため、1.0.0ではこれらの場所で出なかった、次のエラーでPDFのビルドが中断することがあります："
 
-#: ../../../CHANGELOG.md:212
+#: ../../../CHANGELOG.md:327
 msgid ""
 "``the character `#` is not valid in code``: raw Typst was printed as "
 "source and now runs as Typst code. Leave out the `#` of "
@@ -579,7 +841,7 @@ msgstr ""
 " は ``#`` を外して ``text(red)[Note]`` と書くか、``[#text(red)[Note]]`` "
 "のように全体を角括弧で囲んでください。``*Note*`` のようなTypstのマークアップにも角括弧が必要です。"
 
-#: ../../../CHANGELOG.md:216
+#: ../../../CHANGELOG.md:331
 #, python-brace-format
 msgid ""
 "`unknown command`: a formula uses a LaTeX command that mitex, the package"
@@ -590,13 +852,13 @@ msgstr ""
 "command``：数式用のパッケージであるmitexが知らないLaTeXコマンドを、数式で使っています。別のコマンドを使ってください。たとえば、``\\qty{1}{m}``"
 " の代わりに ``1\\,\\mathrm{m}`` と書きます。"
 
-#: ../../../CHANGELOG.md:218
+#: ../../../CHANGELOG.md:333
 msgid ""
 "`label ... does not exist`: a link goes to a target that is not in the "
 "PDF. Correct or remove the link."
 msgstr "``label ... does not exist``：PDFにないターゲットへのリンクがあります。リンクを修正するか、削除してください。"
 
-#: ../../../CHANGELOG.md:220
+#: ../../../CHANGELOG.md:335
 msgid ""
 "`file not found`: an image file is missing, or a remote image could not "
 "be loaded. 1.0.0 only gave a warning. Correct the address of the image or"
@@ -605,7 +867,7 @@ msgstr ""
 "``file not "
 "found``：画像ファイルが存在しないか、リモートの画像を読み込めませんでした。1.0.0では警告が出るだけでした。画像のアドレスを修正するか、画像を削除してください。"
 
-#: ../../../CHANGELOG.md:222
+#: ../../../CHANGELOG.md:337
 #, python-brace-format
 msgid ""
 "The variable part of `:samp:` and `:file:`, for example `name` in "
@@ -617,7 +879,7 @@ msgstr ""
 "など）が、斜体で表示されるようになりました。これまでPDFでは、どの部分を置き換えるのかがわかりませんでした（`#247 "
 "<https://github.com/YuSabo90002/typsphinx/issues/247>`__）。"
 
-#: ../../../CHANGELOG.md:225
+#: ../../../CHANGELOG.md:340
 msgid ""
 "Inline code that goes over a line end in the source is no longer broken "
 "at that place in the PDF. The line end is now printed as a space, as in "
@@ -631,17 +893,17 @@ msgstr ""
 "とコードブロックでは、改行がそのまま保たれます（`#250 "
 "<https://github.com/YuSabo90002/typsphinx/issues/250>`__）。"
 
-#: ../../../CHANGELOG.md:231
+#: ../../../CHANGELOG.md:346
 msgid "Lists, terms and fields"
 msgstr "リスト、用語、フィールド"
 
-#: ../../../CHANGELOG.md:232
+#: ../../../CHANGELOG.md:347
 msgid ""
 "A list that begins with a nested list, followed by more text in the same "
 "item, no longer aborts the PDF build."
 msgstr "入れ子のリストで始まり、同じ項目の中で後にテキストが続くリストで、PDFのビルドが中断しなくなりました。"
 
-#: ../../../CHANGELOG.md:234
+#: ../../../CHANGELOG.md:349
 msgid ""
 "A glossary entry with several terms now shows all of them, each on its "
 "own line above the definition. Only the last term was in the PDF, without"
@@ -653,13 +915,13 @@ msgstr ""
 " ``:term:`` で参照すると、ビルドが ``label ... does not exist`` で中断していました（`#245 "
 "<https://github.com/YuSabo90002/typsphinx/issues/245>`__）。"
 
-#: ../../../CHANGELOG.md:238
+#: ../../../CHANGELOG.md:353
 msgid ""
 "In MyST documents, a term with several definitions now shows all of them."
 " Only the first one was in the PDF, without a warning."
 msgstr "MyST文書で、複数の定義を持つ用語のすべての定義が表示されるようになりました。これまでは最初の定義しかPDFに表示されず、警告も出ませんでした。"
 
-#: ../../../CHANGELOG.md:240
+#: ../../../CHANGELOG.md:355
 msgid ""
 "The names in an `acks` list now keep their markup. Links, bold and italic"
 " text had no effect, formulas were printed as source, and comments were "
@@ -675,7 +937,7 @@ msgstr ""
 "リストの名前で、マークアップが保たれるようになりました。これまでは、リンク、太字、斜体は効かず、数式はソースのまま表示され、コメントも表示されていました。画像と脚注の本文は、警告なしに欠けていました。リスト内のターゲットを参照すると、PDFのビルドが中断していました。リストは引き続き1つの文として表示されますが、入れ子のリストなど、段落以外のものを含む項目がある場合は、箇条書きとして表示されるようになりました。名前の中の生のTypstコードも実行されるようになりました。これによって起こりうるエラーは、上の「コードとリテラル」に挙げています（`#246"
 " <https://github.com/YuSabo90002/typsphinx/issues/246>`__）。"
 
-#: ../../../CHANGELOG.md:247
+#: ../../../CHANGELOG.md:362
 msgid ""
 "The description of a single `:param:`, `:returns:`, `:raises:` or similar"
 " field can now hold lists, code blocks, tables, images, admonitions and "
@@ -696,23 +958,23 @@ msgstr ""
 "ディレクティブや生のTypstのブロックが、独立した行に置かれるようになりました。他の拡張機能がブロックを入れた段落も正しく処理されます（`#249"
 " <https://github.com/YuSabo90002/typsphinx/issues/249>`__）。"
 
-#: ../../../CHANGELOG.md:256 ../../../CHANGELOG.md:304
-#: ../../../CHANGELOG.md:1676 ../../../CHANGELOG.md:1721
+#: ../../../CHANGELOG.md:371 ../../../CHANGELOG.md:419
+#: ../../../CHANGELOG.md:1791 ../../../CHANGELOG.md:1836
 msgid "Documentation"
 msgstr "ドキュメント"
 
-#: ../../../CHANGELOG.md:257
+#: ../../../CHANGELOG.md:372
 msgid ""
 "The Diagrams page of the user guide has a new section, \"Size\". It "
 "explains when a diagram is scaled down and what helps when its text gets "
 "too small."
 msgstr "ユーザーガイドの「図表」のページに、新しいセクション「サイズ」を追加しました。図が縮小される条件と、文字が小さくなりすぎたときの対処方法を説明しています。"
 
-#: ../../../CHANGELOG.md:260
+#: ../../../CHANGELOG.md:375
 msgid "[1.0.0] - 2026-12-12"
 msgstr ""
 
-#: ../../../CHANGELOG.md:262
+#: ../../../CHANGELOG.md:377
 msgid ""
 "1.0.0 is the first stable release; from here on typsphinx follows "
 "Semantic Versioning. It contains breaking changes for `conf.py` files and"
@@ -731,7 +993,7 @@ msgstr ""
 "``typsphinx.pdf.compile_typst_to_pdf`` "
 "も削除されました。ドキュメントの変更履歴ページにあるガイド「0.10.xから1.0.0への移行」と、以下の各エントリの移行に関する記述を参照してください。"
 
-#: ../../../CHANGELOG.md:271
+#: ../../../CHANGELOG.md:386
 msgid ""
 "`typst_package` is renamed to `typst_template_package`, because it "
 "selects a Typst Universe *template* package (the packages every generated"
@@ -750,14 +1012,14 @@ msgstr ""
 "のエントリ内の ``package`` キーの名前は変わりません。移行方法：``conf.py`` の ``typst_package`` を "
 "``typst_template_package`` に改名してください。"
 
-#: ../../../CHANGELOG.md:279 ../../../CHANGELOG.md:514
-#: ../../../CHANGELOG.md:850 ../../../CHANGELOG.md:1005
-#: ../../../CHANGELOG.md:1128 ../../../CHANGELOG.md:1183
-#: ../../../CHANGELOG.md:1232
+#: ../../../CHANGELOG.md:394 ../../../CHANGELOG.md:629
+#: ../../../CHANGELOG.md:965 ../../../CHANGELOG.md:1120
+#: ../../../CHANGELOG.md:1243 ../../../CHANGELOG.md:1298
+#: ../../../CHANGELOG.md:1347
 msgid "Removed"
 msgstr "削除"
 
-#: ../../../CHANGELOG.md:280
+#: ../../../CHANGELOG.md:395
 msgid ""
 "`typst_use_mitex`: math is now always rendered through mitex (`mi(...)` "
 "inline, `mitex(...)` display); the `False` route and its limited LaTeX-"
@@ -770,7 +1032,7 @@ msgstr ""
 "を指定したときの経路と、そこで使われていた機能の限られたLaTeXからTypstへの変換処理はなくなりました。設定すると、この名前を示す警告が1つ出るだけで、出力は変わりません。移行方法：この設定を削除してください。Typst固有の数式を書くには、数式ノードに"
 " ``typst-native`` クラスを付けます。"
 
-#: ../../../CHANGELOG.md:285
+#: ../../../CHANGELOG.md:400
 msgid ""
 "`typst_package_imports`: the template package import (`#import "
 "\"<package>\": <function>`, or the whole module when no function is "
@@ -783,7 +1045,7 @@ msgstr ""
 "``typst_template_function`` "
 "から生成されます。設定すると、この名前を示す警告が1つ出ます。移行方法：この設定を削除してください。"
 
-#: ../../../CHANGELOG.md:289
+#: ../../../CHANGELOG.md:404
 msgid ""
 "`typsphinx.pdf.compile_typst_to_pdf`: the helper deprecated since 0.6.2 "
 "is gone. Migration: build PDFs with the `typstpdf` builder (`sphinx-build"
@@ -792,7 +1054,7 @@ msgstr ""
 "``typsphinx.pdf.compile_typst_to_pdf``：0.6.2から非推奨だったこのヘルパーを削除しました。移行方法：PDFは"
 " ``typstpdf`` ビルダー（``sphinx-build -b typstpdf``）でビルドしてください。"
 
-#: ../../../CHANGELOG.md:293
+#: ../../../CHANGELOG.md:408
 msgid ""
 "Option lists, definition-list classifiers and productionlists now render "
 "in Typst/PDF output instead of failing the PDF compile with `expected "
@@ -806,7 +1068,7 @@ msgstr ""
 "<https://github.com/YuSabo90002/typsphinx/issues/194>`__）。Typst用のvisitorがない種類のノードでも、コンパイルが失敗しなくなりました。この場合は、これまでどおり"
 " ``unknown node type`` の警告が記録され、テキストは残ります。"
 
-#: ../../../CHANGELOG.md:298
+#: ../../../CHANGELOG.md:413
 msgid ""
 "Horizontal lists (`hlist`), sidebars, `centered` text, `acks` and PEP 695"
 " type parameters now render in Typst/PDF output "
@@ -821,13 +1083,13 @@ msgstr ""
 " node type`` の警告を ``suppress_warnings = [\"typsphinx.unknown_node\"]`` "
 "で抑制できるようになりました。"
 
-#: ../../../CHANGELOG.md:305
+#: ../../../CHANGELOG.md:420
 msgid ""
 "README simplified: configuration, advanced usage and development details "
 "moved to the manual."
 msgstr "READMEを簡潔にしました。設定、高度な使い方、開発の詳細はマニュアルに移しました。"
 
-#: ../../../CHANGELOG.md:306
+#: ../../../CHANGELOG.md:421
 msgid ""
 "Documented the versioning and deprecation policy from 1.0.0, the stable "
 "API scope (configuration values, the `typst` / `typstpdf` builders and "
@@ -837,11 +1099,11 @@ msgstr ""
 "1.0.0以降のバージョニングと非推奨機能の方針、安定したAPIの範囲（設定値、``typst`` / ``typstpdf`` "
 "ビルダー、``/_typsphinx/deps.typ``。Pythonモジュールは内部用）、ガイド「0.10.xから1.0.0への移行」をドキュメントに追加しました。"
 
-#: ../../../CHANGELOG.md:310
+#: ../../../CHANGELOG.md:425
 msgid "[0.10.0] - 2026-11-03"
 msgstr ""
 
-#: ../../../CHANGELOG.md:312
+#: ../../../CHANGELOG.md:427
 msgid ""
 "0.10.0 contains breaking changes for custom templates. codly is upgraded "
 "from 1.3.0 to 2.0.0 (`@preview/codly:2.0.0`, which needs Typst 0.15), and"
@@ -862,7 +1124,7 @@ msgstr ""
 "設定呼び出しを使っていたカスタムテンプレートは、移行が必要です。テンプレートのページの ``deps.typ`` のセクションにある「codly "
 "1.3からの移行」の説明と、下の「変更」にある移行のエントリを参照してください。"
 
-#: ../../../CHANGELOG.md:324
+#: ../../../CHANGELOG.md:439
 msgid ""
 "**One shared dependencies file per build: "
 "`<outdir>/_typsphinx/deps.typ`.** Every `typst` and `typstpdf` build "
@@ -885,7 +1147,7 @@ msgstr ""
 "は、テンプレート作成者向けの公開された取り決めであり、テンプレートのページに一覧があります。``_typsphinx/`` "
 "は、``_template/`` と同じく予約された出力ディレクトリです。"
 
-#: ../../../CHANGELOG.md:333
+#: ../../../CHANGELOG.md:448
 msgid ""
 "**New `typst_dependencies` configuration value.** A path to one file, "
 "relative to the source directory or absolute (resolved like "
@@ -907,7 +1169,7 @@ msgstr ""
 "のエラーでビルドが止まります。サポートするのは既定のパッケージバージョンだけです。``deps.typ`` "
 "を置き換えてビルドした出力は保証されません。"
 
-#: ../../../CHANGELOG.md:341
+#: ../../../CHANGELOG.md:456
 msgid ""
 "**Template dependency drift warning.** After copying a used template "
 "bundle, the build prints one warning per (file, package) when a bundle "
@@ -923,7 +1185,7 @@ msgstr ""
 " "
 "...``）。ビルドは成功します。この検査は可能な範囲での補助です。コメントは無視し、実行時に組み立てられるインポート文字列や、他のファイルを経由したインポートは検出できません。"
 
-#: ../../../CHANGELOG.md:347
+#: ../../../CHANGELOG.md:462
 msgid ""
 "**Python 3.14 support.** The package declares the `Programming Language "
 ":: Python :: 3.14` classifier, and the CI test matrix (Ubuntu, Windows "
@@ -934,7 +1196,7 @@ msgstr ""
 "を追加しました。CIのテストマトリックス（Ubuntu、Windows、macOS）とtox（``py314``）で、テストスイートをPython"
 " 3.14でも実行するようになりました。"
 
-#: ../../../CHANGELOG.md:353
+#: ../../../CHANGELOG.md:468
 msgid ""
 "**Breaking: codly is upgraded from 1.3.0 to 2.0.0 "
 "(`@preview/codly:2.0.0`, which needs Typst 0.15).** codly 2.0 replaces "
@@ -949,7 +1211,7 @@ msgstr ""
 "などの範囲を限定したshowルールに置き換わりました。見た目はcodly "
 "2.0の既定（色、角の丸み、言語バッジ、複数の色を使う強調表示のパレット）に従います。1.3の見た目は再現していません。"
 
-#: ../../../CHANGELOG.md:358
+#: ../../../CHANGELOG.md:473
 msgid ""
 "**Every code block is now one code-mode `codly.new(raw(...), ...)` "
 "expression.** A `literal_block` or `doctest_block` is emitted as "
@@ -977,7 +1239,7 @@ msgstr ""
 "を含むキャプションもそのまま表示されます。``parsed-literal`` "
 "ブロックのテキストは残りますが、インラインマークアップは失われます。"
 
-#: ../../../CHANGELOG.md:369
+#: ../../../CHANGELOG.md:484
 msgid ""
 "**`/_typsphinx/deps.typ` exports `codly` as a module.** It imports "
 "`#import \"@preview/codly:2.0.0\" as codly`; `codly-init` and the state-"
@@ -990,7 +1252,7 @@ msgstr ""
 "と、状態を変更する形式の設定関数 ``codly`` はなくなり、互換用の処理はありません。``typsphinx-init`` "
 "は、``codly.lang-set_`` で ``codly-languages`` を登録するだけになりました。"
 
-#: ../../../CHANGELOG.md:373
+#: ../../../CHANGELOG.md:488
 msgid ""
 "**Migration for template authors.** Remove `#show: codly-init.with()`; "
 "replace a state-style `codly` configuration call with `#show: "
@@ -1005,7 +1267,7 @@ msgstr ""
 "を呼び出すため、``typst_dependencies`` のファイルでは、codlyをモジュールとして（``#import "
 "\"@preview/codly:2.0.0\" as codly``）インポートする必要があります。"
 
-#: ../../../CHANGELOG.md:378
+#: ../../../CHANGELOG.md:493
 msgid ""
 "**Raw blocks written by users are no longer rendered through codly.** "
 "`typsphinx-init` installs no rule that turns raw blocks into codly "
@@ -1018,7 +1280,7 @@ msgstr ""
 "ディレクティブの中のrawブロックは、Typstの通常の方法で描画されます。codlyで描画するには、``codly.new(...)`` "
 "で包んでください。"
 
-#: ../../../CHANGELOG.md:382
+#: ../../../CHANGELOG.md:497
 msgid ""
 "**Known limitation:** a form feed, vertical tab, NEL or U+2028 in code is"
 " passed through unchanged, and Typst splits the raw line there while "
@@ -1028,7 +1290,7 @@ msgstr ""
 "**既知の制限:** コード中の改ページ文字（form "
 "feed）、垂直タブ、NEL、U+2028は、変更せずにそのまま渡します。Typstはその位置でrawの行を分割しますが、Sphinxは改行文字だけで行を数えます。そのため、これらの文字より後では、表示される行番号や強調表示される行がずれることがあります。"
 
-#: ../../../CHANGELOG.md:386
+#: ../../../CHANGELOG.md:501
 msgid ""
 "**The five package versions have a single source.** They are defined "
 "once, in `typsphinx/typst_deps.py`, which generates the default "
@@ -1042,7 +1304,7 @@ msgstr ""
 "``templates/base.typ`` "
 "には、独自のパッケージインポートやcodlyの初期化がなくなりました。バージョンの更新は1か所の編集で済みます。"
 
-#: ../../../CHANGELOG.md:390
+#: ../../../CHANGELOG.md:505
 msgid ""
 "**The repository's own templates no longer pin package versions.** The "
 "docs template, the `examples/advanced` template and the test-fixture "
@@ -1053,7 +1315,7 @@ msgstr ""
 "ドキュメント用のテンプレート、``examples/advanced`` のテンプレート、テストフィクスチャのテンプレートは、代わりに "
 "``/_typsphinx/deps.typ`` からインポートします。カスタムテンプレートにも、現在はこの方法を推奨しています。"
 
-#: ../../../CHANGELOG.md:393
+#: ../../../CHANGELOG.md:508
 msgid ""
 "**Hand compiles of `-b typst` output need the output directory as the "
 "compile root.** Content files and wrappers import `/_typsphinx/deps.typ` "
@@ -1066,11 +1328,11 @@ msgstr ""
 "をインポートします。そのため、出力ディレクトリの直下にないファイルをコンパイルするときは、``--root <outdir>`` "
 "を指定してください。``typstpdf`` ビルダーは、もともとこのルートでコンパイルします。"
 
-#: ../../../CHANGELOG.md:399
+#: ../../../CHANGELOG.md:514
 msgid "[0.9.8] - 2026-11-03"
 msgstr ""
 
-#: ../../../CHANGELOG.md:401
+#: ../../../CHANGELOG.md:516
 msgid ""
 "0.9.8 makes Graphviz diagrams render as real diagrams in Typst and PDF "
 "output. The `.. graphviz::`, `.. digraph::` and `.. graph::` directives "
@@ -1085,7 +1347,7 @@ msgstr ""
 "14.1.4をWASMとして組み込んだTypstのパッケージ ``@preview/diagraph`` で描画されます。``dot`` "
 "のバイナリは呼び出さず、依存関係にも追加していません。typsphinxは引き続き、外部のCLIなしでPDFをコンパイルします。"
 
-#: ../../../CHANGELOG.md:408
+#: ../../../CHANGELOG.md:523
 msgid ""
 "0.9.8 also renders BibTeX bibliographies and citations from "
 "sphinxcontrib-bibtex in Typst and PDF output with no typsphinx "
@@ -1096,7 +1358,7 @@ msgstr ""
 "bibtexによるBibTeXの参考文献と引用が、typsphinxの設定なしでTypstとPDFの出力に描画されるようになりました。その使い方を、ユーザーガイドの新しいページで説明しています。また、効果のなかった設定値"
 " ``typst_debug`` を削除しました。"
 
-#: ../../../CHANGELOG.md:414
+#: ../../../CHANGELOG.md:529
 msgid ""
 "**Inline DOT in `.. graphviz::`, `.. digraph::` and `.. graph::` renders "
 "as an actual vector diagram in the compiled PDF (GVZ-01, GVZ-02).** All "
@@ -1113,7 +1375,7 @@ msgstr ""
 "には、これまでのプレースホルダー ``[graphviz diagram omitted]`` の代わりに ``render(\"...\")``"
 " の呼び出しが入ります。図はラスターではなくベクターです。図のあるページに画像のXObjectは含まれず、どの倍率でも鮮明に表示されます。"
 
-#: ../../../CHANGELOG.md:420
+#: ../../../CHANGELOG.md:535
 msgid ""
 "**No Graphviz installation is required to render diagrams (GVZ-10).** "
 "`@preview/diagraph` carries Graphviz compiled to WebAssembly, so real "
@@ -1126,7 +1388,7 @@ msgstr ""
 "がなくても、本来のGraphvizのレイアウトの規則が保たれます。なお、HTML出力は引き続き ``sphinx.ext.graphviz`` "
 "の担当であり、HTML側では現在も ``dot`` が *必要* です。"
 
-#: ../../../CHANGELOG.md:424
+#: ../../../CHANGELOG.md:539
 msgid ""
 "**`:caption:` and `:name:` on a graphviz directive produce a captioned, "
 "referenceable figure (GVZ-03).** The diagram becomes a Typst `figure` "
@@ -1138,7 +1400,7 @@ msgstr ""
 "になります。``:name:`` によって解決可能なアンカーが作られるため、``:numref:`` と ``:ref:`` "
 "による図への相互参照が機能します。"
 
-#: ../../../CHANGELOG.md:428
+#: ../../../CHANGELOG.md:543
 msgid ""
 "**`:layout:` selects the Graphviz layout engine (GVZ-04).** The option is"
 " passed through to diagraph's `engine:` parameter, so `neato`, `fdp`, "
@@ -1151,7 +1413,7 @@ msgstr ""
 "はどれもコンパイルでき、描画結果が変わることを確認しています。Sphinxの古い書き方である ``:graphviz_dot:`` "
 "も、同じオプションの別名として使えます。"
 
-#: ../../../CHANGELOG.md:432
+#: ../../../CHANGELOG.md:547
 msgid ""
 "**`:alt:` is forwarded as alternative text (GVZ-05).** diagraph passes it"
 " to Typst's `image(..., alt:)`, so the diagram carries alt text in the "
@@ -1164,7 +1426,7 @@ msgstr ""
 "に渡すため、アクセシビリティ情報が完全に失われることはなくなり、PDFの図に代替テキストが付きます。代替テキストはPDFのテキスト抽出では取り出せないため、確認用のテストは、出力された"
 " ``.typ`` を検査します。"
 
-#: ../../../CHANGELOG.md:436
+#: ../../../CHANGELOG.md:551
 msgid ""
 "**Non-ASCII labels render legibly (GVZ-12).** Japanese node and edge "
 "labels resolve through the active template's font configuration and are "
@@ -1175,7 +1437,7 @@ msgstr ""
 "ノードやエッジの日本語のラベルは、使用中のテンプレートのフォント設定に従って解決され、実際のグリフのサブセットとして埋め込まれます（実測ではIPAexGothicで、``.notdef``"
 " や豆腐はなし）。文字が欠けたり、四角になったりはしません。"
 
-#: ../../../CHANGELOG.md:439
+#: ../../../CHANGELOG.md:554
 msgid ""
 "**`@preview/diagraph:0.3.7` joins the version-sync gate (GVZ-09).** The "
 "package version is declared identically in `writer.py`, "
@@ -1188,7 +1450,7 @@ msgstr ""
 "で同じ値を宣言しています。``tests/test_preview_version_sync.py`` "
 "は、4つではなく5つのパッケージについて一致を確認するようになりました。"
 
-#: ../../../CHANGELOG.md:443
+#: ../../../CHANGELOG.md:558
 msgid ""
 "**The user guide documents the supported surface and its limits, and "
 "typsphinx's own docs now contain a real diagram (GVZ-11).** "
@@ -1203,7 +1465,7 @@ msgstr ""
 "ビルダーでビルドされます。そのため ``tox -e docs-pdf`` "
 "は、単なる主張ではなく、自らの機能を実際に使って常に確認するゲートになっています。"
 
-#: ../../../CHANGELOG.md:448
+#: ../../../CHANGELOG.md:563
 msgid ""
 "**BibTeX bibliographies and citations render in Typst and in the compiled"
 " PDF (R001-R010).** Installing and enabling [sphinxcontrib-"
@@ -1237,7 +1499,7 @@ msgstr ""
 " ``#include()`` "
 "の境界や、PDFの改ページをまたいでも解決されます。同じソースからビルドすると、キー、ラベル、文献の本文、並び順は、typst、latex、htmlの各ビルダーで完全に一致します。"
 
-#: ../../../CHANGELOG.md:463
+#: ../../../CHANGELOG.md:578
 msgid ""
 "**A user-guide page documenting bibliography setup and its real "
 "constraints (R013).** `docs/source/user_guide/bibliography.rst` states "
@@ -1266,7 +1528,7 @@ msgstr ""
 "``#bibliography()``/``#cite()`` "
 "は、意図的に使っていません。そのため、TypstのCSLスタイルは利用できず、``.csl`` ファイルはtypsphinxの出力に影響しません。"
 
-#: ../../../CHANGELOG.md:478
+#: ../../../CHANGELOG.md:593
 msgid ""
 "**`.. graphviz::` no longer takes the placeholder-degradation path "
 "(DEG-01 inverted).** Projects that previously saw `[graphviz diagram "
@@ -1279,7 +1541,7 @@ msgstr ""
 "と表示されていたプロジェクトでは、図が描画されるようになります。``_visit_graphical_placeholder`` "
 "自体は変わらず、呼び出し元は2つ残っています。inheritance-diagramと、下に記載した外部の ``.dot`` ファイルの拒否です。"
 
-#: ../../../CHANGELOG.md:482
+#: ../../../CHANGELOG.md:597
 msgid ""
 "**`README.md` no longer lists bibliography and reStructuredText citation "
 "support as known limitations.** Both claims were false as shipped — plain"
@@ -1291,12 +1553,12 @@ msgstr ""
 "どちらの記述も、リリースされた実際の動作とは異なっていました。通常の ``[Ref]_`` "
 "による引用は、0.7.0から描画されています。READMEの機能一覧には実測した動作を記載し、ユーザーガイドの新しいページへの案内を付けました。"
 
-#: ../../../CHANGELOG.md:487 ../../../CHANGELOG.md:555
-#: ../../../CHANGELOG.md:655 ../../../CHANGELOG.md:1892
+#: ../../../CHANGELOG.md:602 ../../../CHANGELOG.md:670
+#: ../../../CHANGELOG.md:770 ../../../CHANGELOG.md:2007
 msgid "Known Limitations"
 msgstr "既知の制限"
 
-#: ../../../CHANGELOG.md:489
+#: ../../../CHANGELOG.md:604
 msgid ""
 "**Malformed DOT fails the whole PDF build rather than degrading to a "
 "visible error block (GVZ-06).** typsphinx's own translation stays clean —"
@@ -1331,7 +1593,7 @@ msgstr ""
 "の中のエスケープされた引用符は受け付けますが、*ノードID* の位置では拒否します。その場合は ``unclosed string`` "
 "とだけ表示されて失敗し、ソース上の位置は示されません。"
 
-#: ../../../CHANGELOG.md:504
+#: ../../../CHANGELOG.md:619
 msgid ""
 "**A graphviz directive that references an external `.dot` file is refused"
 " (GVZ-07).** Only inline DOT is supported. The directive falls back to "
@@ -1343,7 +1605,7 @@ msgstr ""
 "サポートするのはインラインのDOTだけです。このディレクティブは枠線付きのプレースホルダーに置き換わり、ビルドはこの制限を示す警告を1つだけ出します。外部ファイルのDOTのソースが出力に漏れることはありません。**回避策:**"
 " DOTをディレクティブの本文に貼り付けてください。"
 
-#: ../../../CHANGELOG.md:509
+#: ../../../CHANGELOG.md:624
 msgid ""
 "**`.. inheritance-diagram::` still renders the bordered placeholder with "
 "one warning (GVZ-08, DEG-02).** This milestone deliberately did not "
@@ -1354,11 +1616,11 @@ msgstr ""
 "**は、引き続き枠線付きのプレースホルダーとして描画され、警告が1つ出ます（GVZ-08、DEG-02）。** "
 "このマイルストーンでは意図的に変更していません。変わっていないことは、推測ではなく専用の回帰ゲートで確認しています。"
 
-#: ../../../CHANGELOG.md:512
+#: ../../../CHANGELOG.md:627
 msgid "**`:align:` is not supported on graphviz directives.**"
 msgstr "**graphvizディレクティブの** ``:align:`` **はサポートしていません。**"
 
-#: ../../../CHANGELOG.md:516
+#: ../../../CHANGELOG.md:631
 msgid ""
 "**The `typst_debug` configuration value is removed.** It was registered "
 "but never read, so it never changed any build output. A `conf.py` that "
@@ -1373,7 +1635,7 @@ msgstr ""
 "がv0.9.8で削除されたことを示す警告が1つだけ出ます。設定は無視され、ビルドの出力は設定がない場合と同一です。``conf.py`` "
 "からこの行を削除してください。代わりの設定はありません。"
 
-#: ../../../CHANGELOG.md:524
+#: ../../../CHANGELOG.md:639
 msgid ""
 "**The 0.6.0 entry's \"Graceful degradation\" line no longer overstates "
 "what degrades.** That line named `graphviz` alongside "
@@ -1385,11 +1647,11 @@ msgstr ""
 "と並べて ``graphviz`` を挙げていました。このリリースの時点でプレースホルダーになるのは、``inheritance-"
 "diagram`` （と、拒否される外部の ``.dot`` ファイル）だけです。"
 
-#: ../../../CHANGELOG.md:528
+#: ../../../CHANGELOG.md:643
 msgid "[0.9.7] - 2026-09-28"
 msgstr ""
 
-#: ../../../CHANGELOG.md:530
+#: ../../../CHANGELOG.md:645
 msgid ""
 "0.9.7 corrects a DEBUG-log quoting defect and changes how this release is"
 " published: the release workflow now uses PyPI Trusted Publishing, which "
@@ -1400,7 +1662,7 @@ msgstr ""
 " "
 "Publishingを使うようになりました。これにより、アップロードしたファイルの来歴を証明する情報（attestation）が記録されます。どちらの変更も、インストールしたtypsphinxの動作には影響しません。"
 
-#: ../../../CHANGELOG.md:536
+#: ../../../CHANGELOG.md:651
 msgid ""
 "**The release workflow now publishes to PyPI through Trusted Publishing, "
 "and the publish action attaches PEP 740 attestations to the uploaded "
@@ -1423,7 +1685,7 @@ msgstr ""
 " APIで、``pypi.org/integrity/<project>/<version>/<filename>/provenance`` "
 "の形のパスから確認できます。"
 
-#: ../../../CHANGELOG.md:548
+#: ../../../CHANGELOG.md:663
 msgid ""
 "**A path containing a literal single quote no longer closes the quote "
 "early in two DEBUG-only diagnostic messages (MSG-06).** When typsphinx "
@@ -1438,7 +1700,7 @@ msgstr ""
 "``up_path``/``down_path`` "
 "の値を記録するDEBUGログメッセージが2つあります。これらのメッセージでも、他のパスの診断と同じく、パスの中の引用符を考慮した方法でパスを囲むようになりました。影響するのはDEBUGレベルのログのテキストだけです。コンパイルされた出力は変わりません。"
 
-#: ../../../CHANGELOG.md:557 ../../../CHANGELOG.md:657
+#: ../../../CHANGELOG.md:672 ../../../CHANGELOG.md:772
 msgid ""
 "**A multi-master `typst_documents` configuration can produce a diverging "
 "or missing `:numref:` reference number (NUM-01).** A single-master "
@@ -1465,16 +1727,16 @@ msgstr ""
 " マスター文書が1つの ``typst_documents`` の設定を使うか、影響を受ける図で ``:numref:`` を ``:ref:``"
 " に置き換えてください。"
 
-#: ../../../CHANGELOG.md:569 ../../../CHANGELOG.md:669
-#: ../../../CHANGELOG.md:731 ../../../CHANGELOG.md:860
-#: ../../../CHANGELOG.md:933 ../../../CHANGELOG.md:1013
-#: ../../../CHANGELOG.md:1070 ../../../CHANGELOG.md:1093
-#: ../../../CHANGELOG.md:1147 ../../../CHANGELOG.md:1213
-#: ../../../CHANGELOG.md:1283 ../../../CHANGELOG.md:1323
+#: ../../../CHANGELOG.md:684 ../../../CHANGELOG.md:784
+#: ../../../CHANGELOG.md:846 ../../../CHANGELOG.md:975
+#: ../../../CHANGELOG.md:1048 ../../../CHANGELOG.md:1128
+#: ../../../CHANGELOG.md:1185 ../../../CHANGELOG.md:1208
+#: ../../../CHANGELOG.md:1262 ../../../CHANGELOG.md:1328
+#: ../../../CHANGELOG.md:1398 ../../../CHANGELOG.md:1438
 msgid "Verified"
 msgstr "確認済み"
 
-#: ../../../CHANGELOG.md:571
+#: ../../../CHANGELOG.md:686
 msgid ""
 "No new runtime dependency and no new dev dependency were added across "
 "this milestone's diff (`v0.9.6..HEAD`); `pyproject.toml` differs from the"
@@ -1484,7 +1746,7 @@ msgstr ""
 "このマイルストーンの差分（``v0.9.6..HEAD``）全体で、実行時の依存関係も開発用の依存関係も新たに追加していません。``pyproject.toml``"
 " と ``v0.9.6`` タグとの違いはバージョンの行だけで、``uv.lock`` のパッケージ名の集合はタグのものと同一です。"
 
-#: ../../../CHANGELOG.md:574 ../../../CHANGELOG.md:675
+#: ../../../CHANGELOG.md:689 ../../../CHANGELOG.md:790
 msgid ""
 "The four bundled `@preview` package version strings are unchanged across "
 "all three declaration sites (`typsphinx/writer.py`, "
@@ -1493,18 +1755,18 @@ msgstr ""
 "同梱する4つの ``@preview`` "
 "パッケージのバージョン文字列は、3か所の宣言（``typsphinx/writer.py``、``typsphinx/template_engine.py``、``typsphinx/templates/base.typ``）のすべてで変わっていません。"
 
-#: ../../../CHANGELOG.md:577
+#: ../../../CHANGELOG.md:692
 msgid ""
 "MSG-06's fix is bound by a real regression gate "
 "(`tests/test_translator_path_quoting_gate.py`), recorded failing against "
 "the unfixed tree before the fix landed."
 msgstr "MSG-06の修正は、実際に機能する回帰ゲート（``tests/test_translator_path_quoting_gate.py``）で確認しています。修正を入れる前のツリーでこのゲートが失敗することも記録しています。"
 
-#: ../../../CHANGELOG.md:581
+#: ../../../CHANGELOG.md:696
 msgid "[0.9.6] - 2026-09-22"
 msgstr ""
 
-#: ../../../CHANGELOG.md:583
+#: ../../../CHANGELOG.md:698
 msgid ""
 "This release's headline fix is doctest block rendering: a `>>>` example "
 "in your documentation now renders correctly, and — where it previously "
@@ -1520,7 +1782,7 @@ msgstr ""
 "``expected semicolon or line break`` "
 "で中断することもなくなりました。以前の失敗は見た目だけの問題ではなかったため、ソースにdoctestブロックがある0.9.2のユーザーは、このリリースに更新してください。なお、このリリースには、0.9.2以降に積み重ねたコントリビューター向けのツールと、依存関係の更新手順に関する作業も含まれています。実行時の依存関係は新たに追加していません。"
 
-#: ../../../CHANGELOG.md:592
+#: ../../../CHANGELOG.md:707
 msgid ""
 "**A `tox -e linkcheck` environment checks the documentation's external "
 "links, including their `#anchor` targets (QUA-13, DOC-24).** It runs "
@@ -1535,7 +1797,7 @@ msgstr ""
 "の実行には含まれません。コントリビューター向けのツールであり、``docs-html`` や ``docs-pdf`` "
 "と並べて記載しています。typsphinxのインストールや使用には影響しません。"
 
-#: ../../../CHANGELOG.md:600
+#: ../../../CHANGELOG.md:715
 msgid ""
 "**Contributor tooling returns to `tox-uv` from `tox-uv-bare` (TOX-01, "
 "TOX-02, TOX-03, TOX-04).** The `dev` extra and `tox.ini`'s `requires` "
@@ -1549,7 +1811,7 @@ msgstr ""
 "``requires`` 行で、再び ``tox-uv`` を指定しています。``uv.lock`` "
 "も同じ変更の中で再生成しました。typsphinxのインストールや使用には影響しません。この変更を含むブランチで実行したCIは、Linux、Windows、macOSのすべてのテストで成功しました。"
 
-#: ../../../CHANGELOG.md:606
+#: ../../../CHANGELOG.md:721
 msgid ""
 "**Dependabot's Python dependency updates now use the `uv` ecosystem "
 "instead of `pip` (DEP-01, DEP-02, DEP-03, DEP-04, DEP-05).** Each "
@@ -1574,7 +1836,7 @@ msgstr ""
 "の更新が、Sphinx自身が定める ``docutils`` の上限のため、現時点では解決できないからです。切り替えの効果は、``ruff`` "
 "の通常のバージョン更新も含むプルリクエストで確認しました。typsphinxのインストールや使用には影響しません。"
 
-#: ../../../CHANGELOG.md:616
+#: ../../../CHANGELOG.md:731
 msgid ""
 "**`flake.nix` now provides a NixOS development shell (NIX-01, NIX-02, "
 "NIX-03, NIX-04, NIX-05, NIX-06, NIX-07, NIX-08, DOC-19, DOC-20, "
@@ -1597,7 +1859,7 @@ msgstr ""
 " のシステムは、このシェルの評価には成功しますが、動作は未確認です。``CLAUDE.md`` "
 "のコントリビューター向けの説明、``tox.ini`` のコメント、``flake.nix`` のヘッダーに、この仕組みの説明を記載しました。"
 
-#: ../../../CHANGELOG.md:625
+#: ../../../CHANGELOG.md:740
 msgid ""
 "**Type annotations in typsphinx's source now use builtin generics "
 "(QUA-09, QUA-11, QUA-12, DOC-22, DOC-23).** `typsphinx/` and `tests/` "
@@ -1621,7 +1883,7 @@ msgstr ""
 "と表示されます。typsphinxのインストールや使用には影響しません。typsphinxが生成するTypstの出力と、実行時の動作は変わりません。167個のプロジェクトからなるテストフィクスチャ全体で、``.typ``"
 " の出力はバイト単位で同一です。"
 
-#: ../../../CHANGELOG.md:637
+#: ../../../CHANGELOG.md:752
 msgid ""
 "**A `>>>` doctest example now renders as a Typst code block with its line"
 " structure intact (TRN-01, TRN-02).** Previously `doctest_block` nodes "
@@ -1639,7 +1901,7 @@ msgstr ""
 "ノードの処理がまったくありませんでした。そのため、同じコンテナーの中でdoctestブロックの後に別の内容が続くと、出力が不正な形になり、PDFのコンパイル自体が失敗していました。ブロック全体がPythonとしてハイライトされるため、出力結果の行も、通常のコンソール出力ではなくPythonのソースとして色付けされます。これは、把握したうえで受け入れている制約です。この修正の実例は、typsphinx自身が公開しているAPIリファレンスで確認できます。そのdocstringには"
 " ``>>>`` の例がいくつか含まれています。"
 
-#: ../../../CHANGELOG.md:645
+#: ../../../CHANGELOG.md:760
 msgid ""
 "**typsphinx's own docstrings no longer raise docutils `Unexpected "
 "indentation` or `Block quote ends without a blank line` errors when the "
@@ -1652,7 +1914,7 @@ msgstr ""
 "line`` **が出なくなりました（QUA-14）。** "
 "このプロジェクト自身のドキュメントのビルドでこれらのエラーの原因になっていた、docstringの書式の誤りを修正しました。"
 
-#: ../../../CHANGELOG.md:650
+#: ../../../CHANGELOG.md:765
 msgid ""
 "**The HTML documentation's sidebar now lists each User Guide and Examples"
 " page exactly once, nested under its section (DOC-18).** Previously each "
@@ -1664,7 +1926,7 @@ msgstr ""
 " "
 "これまでは、各ページがセクションと同じ階層にも重ねて表示されていました。複数のtoctreeから参照されているというSphinxの報告も出なくなりました。typsphinxのインストールや使用には影響しません。"
 
-#: ../../../CHANGELOG.md:671
+#: ../../../CHANGELOG.md:786
 msgid ""
 "No new runtime dependency and no new dev dependency were added across "
 "this milestone's diff (`v0.9.2..HEAD`); the one change to that surface is"
@@ -1676,7 +1938,7 @@ msgstr ""
 " エクストラを ``tox-uv`` "
 "に戻したことです（TOX-01、TOX-02、TOX-03、TOX-04）。これはコントリビューター向けのツールの変更であり、typsphinxのインストールや使用には影響しません。"
 
-#: ../../../CHANGELOG.md:677
+#: ../../../CHANGELOG.md:792
 msgid ""
 "The new `doctest_block` handler is bound by a real `typst.compile()` gate"
 " (`tests/test_doctest_block_render_gate.py`, GATE-01) covering multiple "
@@ -1686,7 +1948,7 @@ msgstr ""
 "新しい ``doctest_block`` の処理は、実際に ``typst.compile()`` "
 "を実行するゲート（``tests/test_doctest_block_render_gate.py``、GATE-01）で確認しています。このゲートは、修正前にはまったくコンパイルできなかったマスター文書を含め、さまざまな入れ子の形を対象にしています。"
 
-#: ../../../CHANGELOG.md:680
+#: ../../../CHANGELOG.md:795
 msgid ""
 "A clean, C-locale rebuild of `docs/source` reports zero docutils "
 "`Unexpected indentation` / `Block quote ends without a blank line` "
@@ -1698,11 +1960,11 @@ msgstr ""
 "indentation`` / ``Block quote ends without a blank line`` "
 "は0件です（QUA-14）。修正前の実測では、このような警告が5件ありました。"
 
-#: ../../../CHANGELOG.md:684
+#: ../../../CHANGELOG.md:799
 msgid "[0.9.2] - 2026-08-30"
 msgstr ""
 
-#: ../../../CHANGELOG.md:686
+#: ../../../CHANGELOG.md:801
 msgid ""
 "This release curates the Windows-shaped path-handling hardening "
 "accumulated since 0.9.0 — an output-directory escape check, an absolute "
@@ -1716,7 +1978,7 @@ msgstr ""
 "このリリースは、0.9.0以降に積み重ねてきた、Windows形式のパスの扱いを強化する変更をまとめたものです。内容は、出力ディレクトリの外に出るパスの検査、PDFのビルドを中断させていた絶対パスの画像URIの修正、診断メッセージでの引用符の扱いです。これとは別に、画像のvisitorにあった、コンパイルを妨げる不具合も修正しました。公開済みの0.9.0でビルドしたプロジェクトでは、画像がコンテナーの先頭にない場合、どのマスター文書のPDFも作成されませんでした。0.9.0のユーザーは、このリリースに更新してください。実行時の依存関係は新たに追加しておらず、バージョンを一致させる必要がある、同梱の"
 " ``@preview`` パッケージの宣言にも変更はありません。"
 
-#: ../../../CHANGELOG.md:695
+#: ../../../CHANGELOG.md:810
 msgid ""
 "**An image not first in its container no longer aborts the `typstpdf` "
 "compile (IMG-08, IMG-09, IMG-10).** Whenever an image followed other "
@@ -1741,7 +2003,7 @@ msgstr ""
 "``typsphinx/translator.py`` だけの変更です。``typsphinx/`` "
 "の他のファイルは、この修正では変更していません。"
 
-#: ../../../CHANGELOG.md:705
+#: ../../../CHANGELOG.md:820
 msgid ""
 "**A Windows-shaped `typst_documents` target that reaches outside the "
 "output directory is now refused on the normalized path, matching its "
@@ -1759,7 +2021,7 @@ msgstr ""
 "``typst_documents`` "
 "のターゲットが外に出るかどうかの判定では、絶対パスとドライブ指定の検査に、加工前のファイル名ではなく、バックスラッシュを正規化した文字列を使うようになりました。これは、対になる画像URIの判定がすでに使っていたものと同じです。この判定を実際に呼び出している2か所は、どちらも呼び出す前に値を正規化するなどして安全な値を保証しているため、現時点では今回ふさいだ抜けに到達しません。これは将来の呼び出し元のための強化であり、ユーザーに起きていた不具合の修正ではありません。"
 
-#: ../../../CHANGELOG.md:713
+#: ../../../CHANGELOG.md:828
 msgid ""
 "**A Windows-shaped absolute image URI now compiles instead of aborting "
 "the PDF build (IMG-04, IMG-05, IMG-06, IMG-07).** The relocation key "
@@ -1780,7 +2042,7 @@ msgstr ""
 "のパスの値に残りません。さらに、この値は、埋め込む前にTypstの構文上のリテラルとしてエスケープされます。Typstが ``image()`` "
 "のパスのバックスラッシュを拒否するのは、構文ではなく値が理由です。そのため、2つの変更はセットであり、片方だけではコンパイル時の失敗を解消できません。移した画像のファイル名は、UTF-8で255バイト以内に制限されます。衝突を避けるためのダイジェストは切り詰めないため、同じファイル名で衝突するはずの2つの画像も、別々のファイルになります。"
 
-#: ../../../CHANGELOG.md:723
+#: ../../../CHANGELOG.md:838
 msgid ""
 "**A path named in a diagnostic message now reads exactly as it appears on"
 " disk (MSG-02, MSG-03, MSG-04, MSG-05).** Path-valued messages across the"
@@ -1797,7 +2059,7 @@ msgstr ""
 " "
 "という名前のディレクトリ）も、Windows形式のパスと同じ種類の不具合の影響を受けていました。そのため、これはWindowsだけの修正ではありません。識別子（レジストリキー、docname）を示すメッセージに影響はありません。新しい引用方法を使うのは、パスを示すメッセージだけです。"
 
-#: ../../../CHANGELOG.md:733
+#: ../../../CHANGELOG.md:848
 msgid ""
 "Zero new runtime or dev dependencies across this milestone's diff "
 "(`v0.9.0..HEAD`) — the only change to `pyproject.toml` and `uv.lock` is "
@@ -1806,9 +2068,9 @@ msgstr ""
 "このマイルストーンの差分（``v0.9.0..HEAD``）全体で、実行時の依存関係も開発用の依存関係も新たに追加していません。``pyproject.toml``"
 " と ``uv.lock`` の変更は、バージョンの値だけです。"
 
-#: ../../../CHANGELOG.md:735 ../../../CHANGELOG.md:863
-#: ../../../CHANGELOG.md:936 ../../../CHANGELOG.md:1016
-#: ../../../CHANGELOG.md:1073 ../../../CHANGELOG.md:1096
+#: ../../../CHANGELOG.md:850 ../../../CHANGELOG.md:978
+#: ../../../CHANGELOG.md:1051 ../../../CHANGELOG.md:1131
+#: ../../../CHANGELOG.md:1188 ../../../CHANGELOG.md:1211
 msgid ""
 "The four bundled `@preview` package version strings unchanged across all "
 "four sync surfaces (`writer.py` / `template_engine.py` / "
@@ -1818,7 +2080,7 @@ msgstr ""
 "``template_engine.py`` / ``templates/base.typ`` / "
 "``examples/**/*.typ``）のすべてで変わっていません。"
 
-#: ../../../CHANGELOG.md:737
+#: ../../../CHANGELOG.md:852
 msgid ""
 "The `visit_image()` separator fix is bound by a real `typst.compile()` "
 "gate covering the 16 previously-failing and 9 must-keep-passing image "
@@ -1827,11 +2089,11 @@ msgstr ""
 "``visit_image()`` の区切りの修正は、実際に ``typst.compile()`` "
 "を実行するゲートで確認しています。このゲートは、以前は失敗していた16種類と、引き続き成功しなければならない9種類の画像の配置を対象とし（TEST-05）、18個のマスター文書すべてがコンパイルに成功しています。"
 
-#: ../../../CHANGELOG.md:741
+#: ../../../CHANGELOG.md:856
 msgid "[0.9.0] - 2026-08-22"
 msgstr ""
 
-#: ../../../CHANGELOG.md:743
+#: ../../../CHANGELOG.md:858
 msgid ""
 "This release lets every `typst_documents` entry choose its own template, "
 "Typst Universe package, and template-function arguments through the "
@@ -1858,7 +2120,7 @@ msgstr ""
 "が、これまでとまったく同じ全体の設定（``typst_template`` / ``typst_package`` / "
 "``typst_template_function`` / ``typst_template_mapping``）に解決されるためです。"
 
-#: ../../../CHANGELOG.md:756
+#: ../../../CHANGELOG.md:871
 msgid ""
 "**A `conf.py` can now declare per-document templates through the "
 "`typst_document_templates` registry (TPL-01, TPL-02, TPL-03, TPL-04, "
@@ -1887,7 +2149,7 @@ msgstr ""
 "で、どれも設定されていなければ同梱の既定のテンプレートです。そのため、レジストリを宣言していない ``conf.py`` "
 "は、変更なしでこれまでどおり動作します。"
 
-#: ../../../CHANGELOG.md:769
+#: ../../../CHANGELOG.md:884
 msgid ""
 "**Breaking: the `<srcdir>/base.typ` shadow-template route moved to "
 "`<srcdir>/_typst/base.typ` (OUT-04).** The reason, in one clause: the "
@@ -1906,7 +2168,7 @@ msgstr ""
 "に移動してください。何もしないと、そのファイルではなく、同梱の既定のテンプレートで組版されます。この移動について "
 "**ビルド時の警告は出ません**。告知しているのは、この変更履歴のエントリだけです。"
 
-#: ../../../CHANGELOG.md:778
+#: ../../../CHANGELOG.md:893
 msgid ""
 "**Breaking: template layout is now validated before anything is written "
 "(WR-01, CR-01).** The reason, in one clause: the resolved template's "
@@ -1942,7 +2204,7 @@ msgstr ""
 "のディレクトリは、本来の役割のまま残せます。このリポジトリ自身のドキュメントのビルドも、そのようにしています。何もしないとビルドは失敗し、問題のあるレジストリキー、解決されたバンドルディレクトリ、衝突しているエントリを示すメッセージが出ます。エラーで止めるのは意図した設計です。警告を出してそのキーのバンドルのコピーを省く案は採用しませんでした。その方法では、書き出されていないテンプレートファイルをラッパーがインポートすることになり、ビルドは成功と報告されるのに、出力された"
 " ``.typ`` のツリーはコンパイルできないためです。"
 
-#: ../../../CHANGELOG.md:796
+#: ../../../CHANGELOG.md:911
 msgid ""
 "**Breaking: every used template's bundle is now copied to its own "
 "directory under the output tree, and an explicit asset list no longer "
@@ -1965,7 +2227,7 @@ msgstr ""
 "や部分テンプレートの "
 "``#import``）、そのアセットは、テンプレート自身のバンドルディレクトリの中に置く必要があります。それ以外の場所に置くと、出力に含まれません。"
 
-#: ../../../CHANGELOG.md:807
+#: ../../../CHANGELOG.md:922
 msgid ""
 "**A cross-reference to an absent target no longer links to a same-spelled"
 " decoy (XREF-05).** Two docnames that sanitized to the same Typst label "
@@ -1987,7 +2249,7 @@ msgstr ""
 " 1つだけです。それ以外にPDFの見た目は変わりません。変わるのは、出力される ``.typ`` "
 "のラベル名と、対応するPDFのリンク先の名前だけです。破壊的変更ではありません。"
 
-#: ../../../CHANGELOG.md:817
+#: ../../../CHANGELOG.md:932
 msgid ""
 "**A document name containing `#` or `>` can no longer collide two "
 "include-edge keys (BLD-07).** Two structurally different include edges "
@@ -2000,7 +2262,7 @@ msgstr ""
 "``#`` **や** ``>`` **を含む文書名で、2つのインクルード関係のキーが衝突しなくなりました（BLD-07）。** "
 "これまで、docnameにこれらの文字が含まれていると、構造の異なる2つのインクルード関係から同一のキーが作られることがありました。その結果、無効のままであるべき状態の判定が有効になり、コンパイルした出力で、文書の内容が重複したり、別の内容に置き換わったりすることがありました。どちらの文字も含まない文書名では、キーはバイト単位で同一のままです。そのため、通常のプロジェクトでは何も変わりません。"
 
-#: ../../../CHANGELOG.md:823
+#: ../../../CHANGELOG.md:938
 msgid ""
 "**An include chain deeper than this project's own bound now stops the "
 "build with a named error instead of a raw Python traceback (BLD-08).** An"
@@ -2014,7 +2276,7 @@ msgstr ""
 " ``sphinx.errors.ExtensionError`` が発生します。これまでは、処理されないインタープリターの "
 "``RecursionError`` になっていました。"
 
-#: ../../../CHANGELOG.md:829
+#: ../../../CHANGELOG.md:944
 msgid ""
 "**A driveless-absolute Windows image URI is classified like its sibling "
 "(BLD-09).** An absolute image URI written by a third-party extension in "
@@ -2029,7 +2291,7 @@ msgstr ""
 "3.13でも、画像を移して警告を出す処理の対象になりました。これまでは、Python "
 "3.13で何も処理されずに残っていました。ルートから始まるURIがそのまま画像のコピー処理に届くと、そのプラットフォーム標準の方法によるコピー先のパスの結合で、出力ディレクトリの部分が捨てられてしまうという問題がありました。"
 
-#: ../../../CHANGELOG.md:835
+#: ../../../CHANGELOG.md:950
 msgid ""
 "**Two escaping images sharing a basename no longer collapse onto one file"
 " (IMG-03).** Two absolute image URIs in different directories that share "
@@ -2042,7 +2304,7 @@ msgstr ""
 "**doctreeディレクトリの外にある、同じファイル名の2つの画像が、1つのファイルにまとまらなくなりました（IMG-03）。** "
 "これまで、異なるディレクトリにあり、ファイル名が同じで、どちらもdoctreeディレクトリの外にある2つの絶対パスの画像URIは、移した先で1つのファイルに衝突していました。そのため、一方の画像が、通知なしにもう一方に置き換わっていました。現在は、移したファイルの名前で、元のファイル名の前に短いダイジェストが付くため、2つの画像は別々のファイルになります。"
 
-#: ../../../CHANGELOG.md:841
+#: ../../../CHANGELOG.md:956
 msgid ""
 "**On Windows, the template-path refusal messages introduced above no "
 "longer double every backslash in a reported path.** The "
@@ -2062,7 +2324,7 @@ msgstr ""
 " ``repr()`` "
 "で引用していたため、バックスラッシュがそれぞれエスケープされていました。その結果、Windowsでは、本来1つの区切り文字の位置に、2つのバックスラッシュが表示されていました。現在はエスケープせずに引用するため、示されるパスはディスク上の実際の表記と一致します。"
 
-#: ../../../CHANGELOG.md:852
+#: ../../../CHANGELOG.md:967
 msgid ""
 "**Breaking:** the `typst_template_assets` config value is removed "
 "(CONF-19) — every used template's bundle directory is now copied "
@@ -2081,14 +2343,14 @@ msgstr ""
 "inited`` の時点で、この設定値の名前を示し、丸ごとコピーされることを説明する警告が出ます。v0.7.1の "
 "``typst_authors`` の削除とは異なり、今回は警告を出す処理を用意しています。"
 
-#: ../../../CHANGELOG.md:862 ../../../CHANGELOG.md:935
-#: ../../../CHANGELOG.md:1015
+#: ../../../CHANGELOG.md:977 ../../../CHANGELOG.md:1050
+#: ../../../CHANGELOG.md:1130
 msgid "No new **runtime** dependencies across the full milestone diff."
 msgstr "マイルストーン全体の差分で、**実行時の** 依存関係は新たに追加していません。"
 
-#: ../../../CHANGELOG.md:865 ../../../CHANGELOG.md:938
-#: ../../../CHANGELOG.md:1018 ../../../CHANGELOG.md:1075
-#: ../../../CHANGELOG.md:1098
+#: ../../../CHANGELOG.md:980 ../../../CHANGELOG.md:1053
+#: ../../../CHANGELOG.md:1133 ../../../CHANGELOG.md:1190
+#: ../../../CHANGELOG.md:1213
 msgid ""
 "The full-corpus (Sphinx v9.1.0 `doc/`) `-b typstpdf` re-run remains "
 "fatal-free."
@@ -2096,11 +2358,11 @@ msgstr ""
 "コーパス全体（Sphinx v9.1.0の ``doc/``）に対する ``-b typstpdf`` "
 "の再実行でも、引き続き致命的なエラーは発生していません。"
 
-#: ../../../CHANGELOG.md:867
+#: ../../../CHANGELOG.md:982
 msgid "[0.8.0] - 2026-08-15"
 msgstr ""
 
-#: ../../../CHANGELOG.md:869
+#: ../../../CHANGELOG.md:984
 msgid ""
 "This release makes multi-master composition work: a `typst_documents` "
 "configuration declaring more than one master now produces a complete PDF "
@@ -2118,7 +2380,7 @@ msgstr ""
 " 下の「変更」（``### "
 "Changed``）のセクションを読んでください。3つの破壊的変更のそれぞれに必要な書き換えは、公開ドキュメントのガイド「0.7.xから0.8.0への移行」を参照してください。"
 
-#: ../../../CHANGELOG.md:879
+#: ../../../CHANGELOG.md:994
 msgid ""
 "**Multi-master composition — every master now gets its own complete PDF "
 "(COMP-05, COMP-06, COMP-07, COMP-09, COMP-10, COMP-12)** — the builder "
@@ -2133,7 +2395,7 @@ msgstr ""
 " ビルダーは、各マスター文書のインクルードのグラフを、文書の順序に沿った深さ優先の走査で計算し、Typstの ``state`` "
 "として公開します。そのため、複数のマスター文書から到達する文書は、それぞれのPDFに1回ずつ、そのマスター文書での出現位置に描画され、見出しレベルもマスター文書ごとに変わります。2つのマスター文書が、同じコンテンツファイルから互いに異なるインクルードの組み合わせを必要とする場合も、一方が通知なしに優先されることなく、正しく解決されるようになりました。"
 
-#: ../../../CHANGELOG.md:886
+#: ../../../CHANGELOG.md:1001
 msgid ""
 "**Compile-time cross-reference degradation (XREF-03, XREF-04)** — a "
 "reference whose target label is absent from the compiling master now "
@@ -2144,7 +2406,7 @@ msgstr ""
 "**コンパイル時の、相互参照から通常のテキストへの切り替え（XREF-03、XREF-04）。** "
 "参照先のラベルが、コンパイル中のマスター文書に存在しない場合、コンパイルが中断せず、参照が通常のテキストになるようになりました。ラベルへの参照を出力するすべての箇所が1つの共通の判定を通るため、参照する側とラベルを定義する側が食い違うことはありません。"
 
-#: ../../../CHANGELOG.md:890
+#: ../../../CHANGELOG.md:1005
 msgid ""
 "**The published documentation now describes the two-layer output "
 "(DOC-14)** — which file to compile, what a standalone content-file "
@@ -2154,7 +2416,7 @@ msgstr ""
 "**公開ドキュメントで、2層の出力を説明するようになりました（DOC-14）。** "
 "コンパイルすべきファイル、コンテンツファイルを単独でコンパイルした場合の結果、ターゲットをパスとして扱う規則を、出力の構成に関する新しいページで説明しています。"
 
-#: ../../../CHANGELOG.md:896
+#: ../../../CHANGELOG.md:1011
 msgid ""
 "**Breaking:** the output shape — one `typst_documents` entry now writes "
 "TWO files instead of one (COMP-01, COMP-02, COMP-11, OUT-03). With "
@@ -2180,7 +2442,7 @@ msgstr ""
 "で、今回変わるのはターゲットのファイルの *内容* "
 "です。コンテンツファイルを単独でコンパイルすると、そのファイル自身の本文だけが出力されます。状態の判定で制御される子の文書は含まれず、エラーも警告も出ません。"
 
-#: ../../../CHANGELOG.md:906
+#: ../../../CHANGELOG.md:1021
 msgid ""
 "**Breaking:** the target-as-path reversal (OUT-01, OUT-02) — a target "
 "containing a path separator was rejected in v0.7.x and written under its "
@@ -2194,7 +2456,7 @@ msgstr ""
 "ターゲットをパスとして扱うように変更しました（OUT-01、OUT-02）。v0.7.xでは、パス区切り文字を含むターゲットは拒否され、ファイル名の部分だけを使って書き出されていました。現在は、出力ディレクトリからの相対パスとして、そのまま使われます。これは、v0.7.1のフェーズ44のD-05/D-06/D-07を意図的に覆すものです。安全性に関する部分は残しています。出力ディレクトリの外に出るターゲット（``..``"
 " を含むパス、絶対パス、ドライブを指定したパス）は、引き続き拒否されて警告が出ます。その場合は、フォールバックとして安全なファイル名が使われます。"
 
-#: ../../../CHANGELOG.md:912
+#: ../../../CHANGELOG.md:1027
 msgid ""
 "**Breaking:** the collision hard error (BLD-02, BLD-03, BLD-04) — a "
 "configuration whose wrapper target resolves onto a content file's own "
@@ -2211,7 +2473,7 @@ msgstr ""
 "\"index.typ\", "
 "...)``）で、これまで成功していたビルドが止まるようになります。衝突の検出は、大文字と小文字を区別しないファイルシステムでも同じように動作します。"
 
-#: ../../../CHANGELOG.md:920
+#: ../../../CHANGELOG.md:1035
 msgid ""
 "**A master that is also another master's toctree child now builds, and an"
 " included master no longer re-expands its template (COMP-03, COMP-04)** —"
@@ -2224,7 +2486,7 @@ msgstr ""
 " ``typst_documents`` "
 "に指定した文書が別のマスター文書のtoctreeの子でもある場合、これまではビルドに失敗するか、正しく描画されませんでした。インクルードされたマスター文書のテンプレートのタイトルページと目次が、親の本文の途中に展開されることもなくなりました。"
 
-#: ../../../CHANGELOG.md:925
+#: ../../../CHANGELOG.md:1040
 msgid ""
 "**Prose around a toctree keeps its position (COMP-08)** — prose written "
 "before and after a `.. toctree::` now keeps its position relative to the "
@@ -2233,7 +2495,7 @@ msgstr ""
 "**toctreeの前後の文章の位置が保たれるようになりました（COMP-08）。** ``.. toctree::`` "
 "の前後に書いた文章は、順序が入れ替わることなく、インクルードされた内容に対する位置を保ちます。"
 
-#: ../../../CHANGELOG.md:928
+#: ../../../CHANGELOG.md:1043
 msgid ""
 "**Two image-path defects fixed (IMG-01, IMG-02)** — a converted image "
 "rehomed to `images/<basename>` no longer collides with a real source "
@@ -2244,11 +2506,11 @@ msgstr ""
 "**画像のパスに関する2つの不具合を修正しました（IMG-01、IMG-02）。** 変換されて ``images/<basename>`` "
 "に置かれた画像が、同じファイル名の実際のソース画像と衝突しなくなりました。また、doctreeディレクトリの外を指す絶対パスの画像URIで、コピー処理が出力ディレクトリの外に書き込むことがなくなりました。"
 
-#: ../../../CHANGELOG.md:940
+#: ../../../CHANGELOG.md:1055
 msgid "[0.7.1] - 2026-08-11"
 msgstr ""
 
-#: ../../../CHANGELOG.md:942
+#: ../../../CHANGELOG.md:1057
 msgid ""
 "This release closes the gap between what typsphinx's documentation "
 "promises and what a `conf.py` actually gets: `typst_documents` now "
@@ -2269,7 +2531,7 @@ msgstr ""
 " 下の「変更」（``### Changed``）と「削除」（``### "
 "Removed``）のセクションを読んでください。各破壊的変更に必要な書き換えは、公開ドキュメントのガイド「0.7.0から0.7.1への移行」を参照してください。"
 
-#: ../../../CHANGELOG.md:954
+#: ../../../CHANGELOG.md:1069
 msgid ""
 "**`typst_documents` now has a default, so following the Quick Start "
 "produces a PDF (CONF-08, DOC-11)** — with `typst_documents` unset, "
@@ -2294,7 +2556,7 @@ msgstr ""
 "のインポートだけが付いたテンプレートなしの断片から、テンプレートを完全に適用した文書に変わります。独自のTypstソースから古いファイルを "
 "``#include()`` している場合は、インクルードのパスを更新してください。"
 
-#: ../../../CHANGELOG.md:965
+#: ../../../CHANGELOG.md:1080
 msgid ""
 "**An explicit `typst_documents` entry's title and author now reach the "
 "rendered PDF (CONF-09)** — the `[2]` title and `[3]` author elements of "
@@ -2310,7 +2572,7 @@ msgstr ""
 "より優先されます。これまでは、通知なしに無視されていました。エントリのタイトルや著者が ``project``/``author`` "
 "と異なるプロジェクトでは、表示されるタイトルと著者が変わります。"
 
-#: ../../../CHANGELOG.md:970
+#: ../../../CHANGELOG.md:1085
 msgid ""
 "**Breaking:** a declared `typst_template_function` `params` dict is now "
 "the complete parameter set (CONF-11) — when `typst_template_function` is "
@@ -2328,7 +2590,7 @@ msgstr ""
 "の統合は、どれも行われません。``params`` "
 "に一部だけを宣言し、残りを自動設定に任せていたプロジェクトでは、これまでの統合された結果ではなく、テンプレート自身の既定値（空のタイトル、著者なし）で描画されます。"
 
-#: ../../../CHANGELOG.md:976
+#: ../../../CHANGELOG.md:1091
 msgid ""
 "**Breaking:** the auto-derived `lang` now reaches every non-package "
 "template route, and the published parameter contract matches what "
@@ -2347,7 +2609,7 @@ msgstr ""
 "パラメーターを宣言していないカスタムテンプレートでは、コンパイルが ``unexpected argument: lang`` "
 "で失敗するようになります。ドキュメントに記載しているカスタムテンプレートのパラメーターの取り決めは、typsphinxが実際に渡す9つのパラメーターに訂正しました。"
 
-#: ../../../CHANGELOG.md:986
+#: ../../../CHANGELOG.md:1101
 msgid ""
 "**Nested tables and figures no longer corrupt the enclosing structure, "
 "and an empty-titled caption still anchors its ids (TBL-04, TBL-05, "
@@ -2367,7 +2629,7 @@ msgstr ""
 " による参照が解決されます。``toctree`` "
 "から到達する文書の見出しは、親より1レベル深く描画されるようになりました。そのため、PDFのアウトラインは平坦にならず階層になり、入れ子のtoctreeではレベルが順に深くなります。"
 
-#: ../../../CHANGELOG.md:994
+#: ../../../CHANGELOG.md:1109
 msgid ""
 "**Absolute image URIs from Sphinx's image converter or downloader no "
 "longer abort the Typst compile (Issue #130, PR #131, @christianwehe)** — "
@@ -2382,7 +2644,7 @@ msgstr ""
 "これまで、画像を変換する拡張機能（``sphinxcontrib.rsvgconverter``、``sphinxcontrib.inkscapeconverter``、``sphinx.ext.imgconverter``）や、ダウンロードしたリモートの画像を使ってビルドすると、画像はまったくコピーされず、Typstのコンパイルが「file"
 " not found」で中断していました。現在は、どちらの場合も画像が正しくコピーされ、解決されます。"
 
-#: ../../../CHANGELOG.md:999
+#: ../../../CHANGELOG.md:1114
 msgid ""
 "**A malformed docname fails with an actionable typsphinx error, and the "
 "published changelog page is current (BLD-01, DOC-12)** — a non-`str` "
@@ -2396,7 +2658,7 @@ msgstr ""
 "``TypeError`` "
 "がそのまま表示されるのではなく、typsphinxとして対処方法のわかるエラーが発生します。また、公開ドキュメントの変更履歴のページは、2年間0.4.0のまま更新されていませんでしたが、このリリースまでのすべてのリリースを掲載するようになりました。"
 
-#: ../../../CHANGELOG.md:1007
+#: ../../../CHANGELOG.md:1122
 msgid ""
 "**Breaking:** the `typst_authors` config value is removed (CONF-10) — "
 "0.7.0's documentation announced its removal in a future major release; "
@@ -2412,11 +2674,11 @@ msgstr ""
 "の変数になり、Sphinxは警告なしに無視します。そのため、設定を残しているプロジェクトでは、著者の情報が通知なしに失われます。``typst_template_function``"
 " の ``params[\"authors\"]`` への書き換え方法は、移行ガイドを参照してください。非推奨期間のための互換処理はありません。"
 
-#: ../../../CHANGELOG.md:1020
+#: ../../../CHANGELOG.md:1135
 msgid "[0.7.0] - 2026-08-04"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1022
+#: ../../../CHANGELOG.md:1137
 msgid ""
 "API reference pages become readable in this release: autodoc/API output "
 "moves from a flat wall of proportional bold text to something that reads "
@@ -2431,7 +2693,7 @@ msgstr ""
 " ``.typ`` "
 "ファイルと、コンパイルしたPDFの見た目が変わります。あわせて、引用を出力まで一貫してサポートするようになりました。引用を含む文書で、Typstのコンパイルが失敗することはなくなりました。"
 
-#: ../../../CHANGELOG.md:1031
+#: ../../../CHANGELOG.md:1146
 msgid ""
 "**Citations — full round trip (CIT-01, CIT-02, CIT-03, CIT-04, CIT-05, "
 "CIT-06)** — `.. [Label]` definitions render as labelled hanging-indent "
@@ -2446,7 +2708,7 @@ msgstr ""
 "は定義へのリンクになり、各定義には引用元すべてに戻るリンクが付きます。以前は引用を処理するハンドラーが1つもなく、引用を含む文書ではTypstのコンパイルが失敗していました。フェーズ22.2で"
 " ``examples/charged-ieee/`` から取り除いた引用の構文も元に戻しました。"
 
-#: ../../../CHANGELOG.md:1040
+#: ../../../CHANGELOG.md:1155
 msgid ""
 "**Signatures render as real typography (SIG-01, SIG-02, SIG-03, SIG-04, "
 "SIG-05, SIG-06, SIG-07, SIG-08, SIG-09)** — object names, module/class "
@@ -2459,7 +2721,7 @@ msgid ""
 "break."
 msgstr "**シグネチャを本格的な組版で描画（SIG-01、SIG-02、SIG-03、SIG-04、SIG-05、SIG-06、SIG-07、SIG-08、SIG-09）**。オブジェクト名、モジュールやクラスの修飾子、キーワード、パラメーター、区切り記号を、太字と標準の太さの等幅フォントで描画するようになりました。パラメーターは斜体のプロポーショナルフォントになり、戻り値の注釈には本物の矢印の字形を使います。以前は、すべてが一様に太字のプロポーショナルフォントで出力されていました。長いシグネチャはページの余白にはみ出さずに折り返され、並んだシグネチャの間はちょうど1つの改行で区切られます。シグネチャと本体の最初の行がページをまたいで分かれることもありません。"
 
-#: ../../../CHANGELOG.md:1046
+#: ../../../CHANGELOG.md:1161
 msgid ""
 "**Description bodies and field lists indent by nesting depth (IND-01, "
 "IND-02, IND-03, IND-04, IND-05, FLD-01, FLD-02, FLD-03)** — a description"
@@ -2475,7 +2737,7 @@ msgstr ""
 " / Returns / Return type / Raises / "
 "Variables）は、周囲の本体よりさらに1段字下げされます。フィールド本体のパラメーター名と型は等幅フォントになり、単なる太字のフィールドラベルと区別できます。"
 
-#: ../../../CHANGELOG.md:1053
+#: ../../../CHANGELOG.md:1168
 msgid ""
 "**Admonition taxonomy re-bucketed and rubric now indents with its body "
 "(ADM-01, ADM-02, ADM-03, ADM-04, ADM-05, ADM-06)** — `seealso` joins the "
@@ -2491,7 +2753,7 @@ msgstr ""
 "は、自身のタイトルを持つ装飾付きの枠として描画されます。説明の本体の中にある ``rubric`` "
 "（autodocの「Options」見出しを含む）は、ページの余白に張り付かず、その本体に合わせて字下げされます。"
 
-#: ../../../CHANGELOG.md:1062
+#: ../../../CHANGELOG.md:1177
 msgid ""
 "**Block math inside a list item no longer emits a redundant blank line "
 "(MATH-02)** — the extra blank line between the math expression and the "
@@ -2499,7 +2761,7 @@ msgid ""
 "is gone."
 msgstr "**リスト項目内のブロック数式で余分な空行を出力しないように修正（MATH-02）**。数式とそれに続く段落の区切りとの間にあった余分な空行がなくなりました。これはv0.6.5のフェーズ34のレビューから持ち越していた問題です。"
 
-#: ../../../CHANGELOG.md:1065
+#: ../../../CHANGELOG.md:1180
 msgid ""
 "**A captioned table immediately preceded by a standalone target no longer"
 " drops the target's label (TBL-03)** — both the table's own name-derived "
@@ -2507,15 +2769,15 @@ msgid ""
 "to either resolves instead of aborting the compile on a dangling label."
 msgstr "**独立したターゲットの直後にあるキャプション付きの表で、ターゲットのラベルが失われる問題を修正（TBL-03）**。表の名前から作られるラベルと、引き継がれたターゲットのラベルの両方を出力するようになりました。どちらへの参照も解決され、存在しないラベルが原因でコンパイルが中断することはなくなりました。"
 
-#: ../../../CHANGELOG.md:1072 ../../../CHANGELOG.md:1095
+#: ../../../CHANGELOG.md:1187 ../../../CHANGELOG.md:1210
 msgid "Zero new runtime dependencies across the full milestone diff."
 msgstr "マイルストーンの差分全体で、実行時の依存関係の追加はありません。"
 
-#: ../../../CHANGELOG.md:1077
+#: ../../../CHANGELOG.md:1192
 msgid "[0.6.5] - 2026-07-29"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1079
+#: ../../../CHANGELOG.md:1194
 msgid ""
 "Fixes a compile-blocking defect where a document mixing prose and math "
 "could abort the Typst compile: inline and display math no longer emit "
@@ -2531,7 +2793,7 @@ msgstr ""
 "以下の他のファイルには変更がありません。実行時の依存関係の追加はなく、同梱の ``@preview`` "
 "パッケージのバージョンをそろえる箇所にも変更はありません。"
 
-#: ../../../CHANGELOG.md:1087
+#: ../../../CHANGELOG.md:1202
 msgid ""
 "**Inline math immediately after text no longer aborts the `typstpdf` "
 "compile (MATH-01)** — in bullet-list items, definition-list terms, and "
@@ -2546,11 +2808,11 @@ msgstr ""
 "``mi(...)`` / ``$...$`` "
 "の呼び出しとの間に区切りがなく、コンパイルできないTypstが生成されていました。リスト項目内のディスプレイ数式も、ユーザーから見れば同じ変更に含まれます。既定のmitexとネイティブ数式の、両方の出力経路で修正しました。"
 
-#: ../../../CHANGELOG.md:1100
+#: ../../../CHANGELOG.md:1215
 msgid "[0.6.4] - 2026-07-28"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1102
+#: ../../../CHANGELOG.md:1217
 msgid ""
 "Moves documentation hosting from GitHub Pages to Read the Docs: every "
 "published URL now resolves against a Read the Docs project, a Japanese "
@@ -2569,7 +2831,7 @@ msgstr ""
 " ``@preview`` パッケージのバージョンをそろえる箇所（現在は宣言箇所が4つ）に変更はなく、このマイルストーンでは "
 "``typsphinx/`` 以下を1行も変更していません。"
 
-#: ../../../CHANGELOG.md:1112
+#: ../../../CHANGELOG.md:1227
 msgid ""
 "**Japanese documentation site at `/ja/latest/` (I18N-01, I18N-03)** — "
 "built from a separate `typsphinx-doc-translations` repository (a git "
@@ -2583,7 +2845,7 @@ msgstr ""
 "のgettextカタログからなります）からビルドします。専用のRead the "
 "Docsプロジェクトを持ち、親である英語版のTranslations設定にリンクされています。日本語サイトはPDFでもダウンロードでき、CJKの文字も正しく表示されます。"
 
-#: ../../../CHANGELOG.md:1117
+#: ../../../CHANGELOG.md:1232
 msgid ""
 "**Repository-wide link-check CI (CI-05)** — an advisory `links.yml` "
 "workflow now checks every published link across the whole repository (not"
@@ -2595,7 +2857,7 @@ msgstr ""
 "だけではありません。Sphinx自身の ``linkcheck`` では、導入のきっかけとなったREADMEや "
 "``pyproject.toml`` のリンクを確認できないためです。"
 
-#: ../../../CHANGELOG.md:1123
+#: ../../../CHANGELOG.md:1238
 msgid ""
 "**Documentation hosting moved from GitHub Pages to Read the Docs "
 "(RTD-01..RTD-04)** — built from a `.readthedocs.yaml` in the repository, "
@@ -2610,7 +2872,7 @@ msgstr ""
 " the DocsのLaTeXの処理系ではなく、``build.jobs.build.pdf`` を通じてこのプロジェクト自身の "
 "``typstpdf`` ビルダーで生成します。"
 
-#: ../../../CHANGELOG.md:1130
+#: ../../../CHANGELOG.md:1245
 msgid ""
 "**Hand-rolled multi-language publishing machinery and orphan "
 "documentation (I18N-02, DOC-08)** — `docs/build_multilang.py`, the custom"
@@ -2623,7 +2885,7 @@ msgstr ""
 "``docs/installation.rst`` を削除しました。言語の切り替えは、Read the "
 "Docs自身のフライアウトメニューで行うようになりました。"
 
-#: ../../../CHANGELOG.md:1134
+#: ../../../CHANGELOG.md:1249
 msgid ""
 "**GitHub Pages hosting and the `gh-pages` branch (CI-04)** — the "
 "`peaceiris/actions-gh-pages` deploy step is removed from CI; the tag-time"
@@ -2642,7 +2904,7 @@ msgstr ""
 " the Docsは *バージョン* へはリダイレクトしますが、閲覧者の *言語* "
 "を検出してリダイレクトすることはありません。以前の動作に戻すには、この移行で削除したカスタムテンプレートのコードを再び追加する必要があります。"
 
-#: ../../../CHANGELOG.md:1143
+#: ../../../CHANGELOG.md:1258
 msgid ""
 "**Seven dead documentation links in README/PyPI metadata resolved "
 "(DOC-09, DOC-10, Issue #119)** — every published documentation URL "
@@ -2655,7 +2917,7 @@ msgstr ""
 "``Documentation`` メタデータ）が ``https://typsphinx.readthedocs.io/`` "
 "を指すようになりました。実際にHTTPで接続し、公開されていることも確認しました。"
 
-#: ../../../CHANGELOG.md:1149
+#: ../../../CHANGELOG.md:1264
 msgid ""
 "Milestone invariant held: zero new runtime dependencies, no `@preview` "
 "package version bump, the four-surface version-sync guard (`writer.py` / "
@@ -2668,11 +2930,11 @@ msgstr ""
 "``template_engine.py`` / ``templates/base.typ`` / "
 "``examples/**/*.typ``）のバージョンの一致を守る仕組みにも変更はありません。"
 
-#: ../../../CHANGELOG.md:1153
+#: ../../../CHANGELOG.md:1268
 msgid "[0.6.3] - 2026-07-25"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1155
+#: ../../../CHANGELOG.md:1270
 msgid ""
 "Closes out the config & docs fidelity milestone: configuration values "
 "documented in `typst_elements` now reliably reach the compiled Typst "
@@ -2694,7 +2956,7 @@ msgstr ""
 "設定に従うようになりました。ユーザー向けの設定のドキュメントも、実際に登録されている設定に合わせて訂正しました。実行時の依存関係の追加はなく、同梱の"
 " ``@preview`` パッケージのバージョンをそろえる箇所にも変更はありません。"
 
-#: ../../../CHANGELOG.md:1166
+#: ../../../CHANGELOG.md:1281
 #, python-brace-format
 msgid ""
 "**Captioned tables render as numbered, cross-referenceable figures "
@@ -2713,7 +2975,7 @@ msgstr ""
 " ``:numref:``/``:ref:`` は、コンパイルしたPDFで機能する相互参照になります。キャプションのない表は、これまでどおり単なる"
 " ``table()`` として描画されます（推測で図に包むことはありません）。"
 
-#: ../../../CHANGELOG.md:1175
+#: ../../../CHANGELOG.md:1290
 msgid ""
 "**BREAKING: An unrecognized `typst_elements` key now fails the build "
 "(CONF-04)** — previously, any `typst_elements` key outside "
@@ -2734,7 +2996,7 @@ msgstr ""
 "``papersize`` と ``fontsize`` が、コンパイル後の "
 "``.typ``/PDFにも届くようになりました（以前は、許可リストに関係なく黙って捨てられていました）。"
 
-#: ../../../CHANGELOG.md:1185
+#: ../../../CHANGELOG.md:1300
 msgid ""
 "**BREAKING: `typst_toctree_defaults` config value removed (CONF-05)** — "
 "it was registered but never consumed by any code path. A `conf.py` still "
@@ -2746,7 +3008,7 @@ msgstr ""
 "**設定値を削除（CONF-05）**。登録されていただけで、どのコードからも使われていませんでした。``conf.py`` "
 "に残っていても、Sphinxは黙って無視します（登録されていない設定値には警告が出ません）。この値が出力に影響したことはないため、削除によってビルドの出力が変わることはありません。非推奨の期間は設けていません。"
 
-#: ../../../CHANGELOG.md:1192
+#: ../../../CHANGELOG.md:1307
 #, python-brace-format
 msgid ""
 "**Typst's typesetting language now follows Sphinx's `language` config "
@@ -2769,7 +3031,7 @@ msgstr ""
 "を明示した場合は、これまでどおりすべての経路でそちらが優先されます。この変更は既定のテンプレートを使う場合だけに適用されます。カスタムテンプレート、``typst_package``、ソースディレクトリの"
 " ``base.typ`` による差し替えには影響せず、引き続きそれぞれで ``lang`` を宣言する必要があります。"
 
-#: ../../../CHANGELOG.md:1199
+#: ../../../CHANGELOG.md:1314
 msgid ""
 "**The bundled `examples/advanced` sample builds again** — it was "
 "unbuildable on two independent axes: its `typst_elements` carried five "
@@ -2792,7 +3054,7 @@ msgstr ""
 "を宣言するようになりました。これにより、許可リストを避けるのではなく、その使い方そのものを示すサンプルになりました。また、``test_preview_version_sync.py``"
 " に ``examples/**/*.typ`` の確認を加えたため、同梱のサンプルのバージョンが気付かないうちにずれることはなくなりました。"
 
-#: ../../../CHANGELOG.md:1206
+#: ../../../CHANGELOG.md:1321
 msgid ""
 "**User-facing configuration docs corrected to match the registered config"
 " surface (DOC-07)** — `docs/source/user_guide/configuration.rst`'s "
@@ -2811,7 +3073,7 @@ msgstr ""
 "では、重複して内容もずれていた「Available Configuration Values」の表を削除し、正式なページへの ``:doc:`` "
 "リンク1つに置き換えました。"
 
-#: ../../../CHANGELOG.md:1215 ../../../CHANGELOG.md:1285
+#: ../../../CHANGELOG.md:1330 ../../../CHANGELOG.md:1400
 msgid ""
 "Closing full-corpus regression gate: the Sphinx `doc/` v9.1.0 corpus, re-"
 "run through `-b typstpdf`, remains fatal-free, produces a valid `%PDF"
@@ -2821,7 +3083,7 @@ msgstr ""
 "``-b typstpdf`` で再度ビルドし、引き続き致命的なエラーがないこと、先頭に ``%PDF`` "
 "のマジックバイトを持つ有効な出力が得られること、``unknown_visit`` の一覧が空のままであることを確認しました。"
 
-#: ../../../CHANGELOG.md:1218
+#: ../../../CHANGELOG.md:1333
 msgid ""
 "Milestone invariant held (as amended 2026-07-25): zero new runtime "
 "dependencies, no `@preview` package version bump, the 3-way version-sync "
@@ -2834,11 +3096,11 @@ msgstr ""
 "/ ``templates/base.typ``）のバージョン文字列にも変更はありません。``templates/base.typ`` の "
 "``main`` との差分は、フェーズ27.1で追加した2行の ``lang`` パラメーターだけです。"
 
-#: ../../../CHANGELOG.md:1223
+#: ../../../CHANGELOG.md:1338
 msgid "[0.6.2] - 2026-07-23"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1225
+#: ../../../CHANGELOG.md:1340
 msgid ""
 "Rendering-fidelity round 2: closes out the remaining 13 medium/low "
 "findings from the v0.6.1 audit across six root-cause clusters, fixes the "
@@ -2854,7 +3116,7 @@ msgstr ""
 "Universeのテンプレート（``typst_package``）を使う経路を最初から最後まで修復し、一部だけの成功が見過ごされないようにビルダーを強化しました。長く機能していなかった設定値2つを削除し、README/CLAUDE.mdの古い記述もいくつか訂正しました。実行時の依存関係の追加はなく、同梱の"
 " ``@preview`` パッケージのバージョンをそろえる箇所にも変更はありません。"
 
-#: ../../../CHANGELOG.md:1234
+#: ../../../CHANGELOG.md:1349
 msgid ""
 "**BREAKING: `typst_output_dir` and `typst_author_params` config values "
 "removed (CONF-01)** — both were registered but never read: `outdir` is "
@@ -2872,7 +3134,7 @@ msgstr ""
 " "
 "にどちらかが残っていても、Sphinxは黙って無視し（登録されていない設定値には警告が出ません）、エラーにはなりません。非推奨の期間は設けていません。"
 
-#: ../../../CHANGELOG.md:1243
+#: ../../../CHANGELOG.md:1358
 msgid ""
 "**Lost block separation across five constructs (FID-02–FID-06)** — "
 "paragraphs inside list items, sibling signatures, rubric/option headings,"
@@ -2881,7 +3143,7 @@ msgid ""
 "separation."
 msgstr "**5種類の構文でブロックの区切りが失われる問題を修正（FID-02〜FID-06）**。リスト項目内の段落、並んだシグネチャ、rubricやオプションの見出し、定義リストの用語、本体のないconfvalの連続が、区切りの見えないままつながって描画されていました。いずれも、それぞれの区切りを伴って描画されるようになりました。"
 
-#: ../../../CHANGELOG.md:1246
+#: ../../../CHANGELOG.md:1361
 msgid ""
 "**Lost intra-signature token spacing (FID-07–FID-09)** — the `class "
 "`/`exception ` keyword prefix, C/C++ signature/expression tokens (around "
@@ -2894,7 +3156,7 @@ msgstr ""
 "の前後、型と識別子の間）、オブジェクトの説明の ``:type:``/``:default:`` "
 "フィールドで、空白や境界が失われていました。すべて正しい間隔で描画されるようになりました。"
 
-#: ../../../CHANGELOG.md:1249
+#: ../../../CHANGELOG.md:1364
 msgid ""
 "**Long inline-literal runs no longer clip at the right margin (FID-10)** "
 "— a long run of inline `:role:` literals now wraps within the text block "
@@ -2903,7 +3165,7 @@ msgstr ""
 "**長く続くインラインリテラルが右余白で切れる問題を修正（FID-10）**。インラインの ``:role:`` "
 "リテラルが長く続く場合、はみ出してトークンの途中で切れることなく、本文の幅の中で折り返されるようになりました。"
 
-#: ../../../CHANGELOG.md:1251
+#: ../../../CHANGELOG.md:1366
 msgid ""
 "**Soft/semantic paragraph line breaks now reflow (FID-11)** — a paragraph"
 " written with one clause per source line previously forced a hard break "
@@ -2911,7 +3173,7 @@ msgid ""
 " builder produces."
 msgstr "**段落内の意味上の改行を詰めて流し込むように修正（FID-11）**。以前は、ソースの1行に1つの節を書いた段落で、行ごとに強制的な改行が入っていました。他のビルダーの出力と同じように、両端ぞろえの1つの段落に流し込まれるようになりました。"
 
-#: ../../../CHANGELOG.md:1254
+#: ../../../CHANGELOG.md:1369
 #, python-brace-format
 msgid ""
 "**Codly config wrapper no longer leaks as visible text (FID-12)** — a "
@@ -2921,7 +3183,7 @@ msgstr ""
 "**codlyの設定用のラッパーが本文として表示される問題を修正（FID-12）**。リスト項目内のキャプション付きコードブロックで、内部で使う設定用のラッパー"
 " ``{ codly(...) }`` が文章としてそのまま表示されることはなくなりました。"
 
-#: ../../../CHANGELOG.md:1256
+#: ../../../CHANGELOG.md:1371
 msgid ""
 "**Meaning-bearing inline styling restored (FID-13–FID-14)** — external "
 "hyperlinks render with distinguishing link styling again, and Python "
@@ -2931,7 +3193,7 @@ msgstr ""
 "**意味を持つインラインの装飾を復元（FID-13〜FID-14）**。外部へのハイパーリンクは、再びリンクと分かる装飾で描画されます。Pythonのシグネチャの区切り"
 " ``*``/``/`` （PEP 3102/570）で、内部のツールチップ用の文字列が本文に混ざることもなくなりました。"
 
-#: ../../../CHANGELOG.md:1259
+#: ../../../CHANGELOG.md:1374
 msgid ""
 "**`sphinx-build -b typstpdf` names the output PDF after your configured "
 "target, not the source docname (PDF-01, Issue #117)** — e.g. with "
@@ -2945,7 +3207,7 @@ msgstr ""
 " の場合、コンパイルしたPDFは ``mydoc.pdf`` になります（以前は "
 "``index.pdf``）。CIやリリースの処理でdocnameに基づく以前のファイル名を参照している場合は、更新してください。"
 
-#: ../../../CHANGELOG.md:1263
+#: ../../../CHANGELOG.md:1378
 msgid ""
 "**Nested master documents compile with their includes and images intact "
 "(PDF-02)** — a master at a nested docname (e.g. `api/index`) now resolves"
@@ -2958,7 +3220,7 @@ msgstr ""
 "のパスが、トランスレーターが出力するときと同じ基準で解決されるようになりました。これは、``-b typst`` の後に手動で ``typst "
 "compile`` を実行した場合の結果と一致します。"
 
-#: ../../../CHANGELOG.md:1266
+#: ../../../CHANGELOG.md:1381
 msgid ""
 "**`typst_package` (Typst Universe template) configured alone now builds "
 "and compiles with zero Typst errors (CONF-02, CONF-03)** — fixes a "
@@ -2974,7 +3236,7 @@ msgstr ""
 "を受け付けないテンプレートにも無条件に渡していた問題、``typst_authors``/``typst_author_params`` "
 "が黙って無視される問題を修正しました。設定から出力までを確認する新しい回帰テストのフィクスチャでは、設定値が登録されていることだけでなく、コンパイル後の出力を実際に変えることを検証します。"
 
-#: ../../../CHANGELOG.md:1272
+#: ../../../CHANGELOG.md:1387
 msgid ""
 "**`sphinx-build -b typstpdf` no longer reports success while silently "
 "skipping a configured master (WR-01, WR-02)** — a missing `.typ` file or "
@@ -2991,7 +3253,7 @@ msgstr ""
 "、``typst-py`` "
 "内部のエラーメッセージの文面に依存しないようにしました。無関係な上流の文面の変更でCIが失敗することはなくなりました。）"
 
-#: ../../../CHANGELOG.md:1277
+#: ../../../CHANGELOG.md:1392
 msgid ""
 "**README.md and CLAUDE.md corrected to match measured behavior "
 "(DOC-01–DOC-05)** — removed unverifiable test-count and coverage numbers "
@@ -3007,7 +3269,7 @@ msgstr ""
 " "
 "Limitations」に引用を追加しました。用語集に関する古い制限の記述も削除しました。CLAUDE.mdのPythonの最低バージョンは、全体で3.10+から3.12+に訂正しました。"
 
-#: ../../../CHANGELOG.md:1288
+#: ../../../CHANGELOG.md:1403
 msgid ""
 "Milestone invariant held: zero new runtime dependencies, no `@preview` "
 "package version bump, the 3-way version-sync surface (`writer.py` / "
@@ -3017,11 +3279,11 @@ msgstr ""
 "パッケージのバージョン更新はありません。バージョンをそろえる3か所（``writer.py`` / ``template_engine.py`` "
 "/ ``templates/base.typ``）にも変更はありません。"
 
-#: ../../../CHANGELOG.md:1291
+#: ../../../CHANGELOG.md:1406
 msgid "[0.6.1] - 2026-07-20"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1293
+#: ../../../CHANGELOG.md:1408
 msgid ""
 "Rendering fidelity: move `typstpdf` output from \"compiles fatal-free\" "
 "(achieved in v0.6.0) to \"renders faithfully to the source\". Implements "
@@ -3037,7 +3299,7 @@ msgstr ""
 "のコーパス全体を人の目も使って確認し、見つかった唯一の重要度が高い描画の誤りを修正しました。実行時の依存関係の追加はなく、同梱の "
 "``@preview`` パッケージのバージョンをそろえる箇所にも変更はありません。"
 
-#: ../../../CHANGELOG.md:1302
+#: ../../../CHANGELOG.md:1417
 msgid ""
 "`todo_node` now renders as a gentle-clues `task()` box, gated on Sphinx's"
 " `todo_include_todos` config so draft work-notes never leak into "
@@ -3046,13 +3308,13 @@ msgstr ""
 "``todo_node`` がgentle-cluesの ``task()`` の枠として描画されるようになりました。Sphinxの "
 "``todo_include_todos`` 設定に従うため、下書きの作業メモが公開するPDFに漏れることはありません（TODO-01）"
 
-#: ../../../CHANGELOG.md:1305
+#: ../../../CHANGELOG.md:1420
 msgid ""
 "`manpage` roles now render as italic literal page text via delegation to "
 "the emphasis handler (MAN-01)"
 msgstr "``manpage`` ロールを、強調のハンドラーに処理を任せて、マニュアルページ名をそのまま斜体で描画するようになりました（MAN-01）"
 
-#: ../../../CHANGELOG.md:1310
+#: ../../../CHANGELOG.md:1425
 msgid ""
 "Generalized v0.6.0's `visit_image`-local px→pt conversion into one shared"
 " `_convert_length_to_typst` helper, reused at every length-bearing figure"
@@ -3061,7 +3323,7 @@ msgstr ""
 "v0.6.0の ``visit_image`` だけにあったpxからptへの変換を、共通のヘルパー "
 "``_convert_length_to_typst`` に一般化し、図と表で長さを扱うすべての箇所で使うようにしました（LEN-01）"
 
-#: ../../../CHANGELOG.md:1316
+#: ../../../CHANGELOG.md:1431
 msgid ""
 "**Wide-table glyph collision + right-margin clip (FID-01a)** — multi-"
 "column tables whose cell content exceeded the text block previously "
@@ -3077,7 +3339,7 @@ msgstr ""
 "``.``/``_`` の後に改行できる位置としてU+200Bを挿入するように修正しました。実際にコンパイルする回帰テストのフィクスチャ "
 "``wide_table_render_gate`` で確認しています"
 
-#: ../../../CHANGELOG.md:1325
+#: ../../../CHANGELOG.md:1440
 msgid ""
 "Full 151/151-docname human-assisted rendering-fidelity audit of the "
 "Sphinx v9.1.0 `doc/` corpus PDF against its `-b html` baseline (AUD-01); "
@@ -3087,7 +3349,7 @@ msgstr ""
 "Sphinx v9.1.0の ``doc/`` のコーパスのPDFを、``-b html`` "
 "の出力を基準として人の目も使って比べ、151件のdocnameすべてで描画の忠実さを監査しました（AUD-01）。系統的な問題15件を一覧にまとめ、人が確認しました。重要度が中・低の13件は、今後のマイルストーンの課題として記録しています"
 
-#: ../../../CHANGELOG.md:1329
+#: ../../../CHANGELOG.md:1444
 msgid ""
 "Closing corpus regression gate (GATE-03): the full ~684-page corpus re-"
 "run through `-b typstpdf` remains fatal-free with the `unknown_visit` "
@@ -3097,11 +3359,11 @@ msgstr ""
 "で再度ビルドし、引き続き致命的なエラーがなく、``unknown_visit`` の一覧に ``todo_node``/``manpage`` "
 "が含まれないことを確認しました"
 
-#: ../../../CHANGELOG.md:1333
+#: ../../../CHANGELOG.md:1448
 msgid "[0.6.0] - 2026-07-13"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1335
+#: ../../../CHANGELOG.md:1450
 msgid ""
 "Real-world robustness: compile a large real-world documentation set "
 "(Sphinx's own `doc/` tree) through the `typstpdf` builder with no fatal "
@@ -3116,11 +3378,11 @@ msgstr ""
 " #114です。実行時の依存関係の追加はありません。作業はすべて ``typsphinx/translator.py`` で行い、同梱の "
 "``@preview`` パッケージのバージョンをそろえる箇所に変更はありません。"
 
-#: ../../../CHANGELOG.md:1344
+#: ../../../CHANGELOG.md:1459
 msgid "**Issue #114 — fatal figure/image bugs**"
 msgstr "**Issue #114：図と画像の致命的な不具合**"
 
-#: ../../../CHANGELOG.md:1345
+#: ../../../CHANGELOG.md:1460
 msgid ""
 "`.. figure::`/image `:width:`/`:height:` in `px` (or other CSS length "
 "units) now converts to valid Typst — `px`→`pt` numeric conversion (1px = "
@@ -3132,7 +3394,7 @@ msgstr ""
 "に変換し（1px = 0.75pt）、``%``/``em``/``pt``/``cm``/``mm``/``in`` "
 "はそのまま渡します。認識できない単位はそのまま出力せず、警告を出して取り除きます（FIG-01）"
 
-#: ../../../CHANGELOG.md:1349
+#: ../../../CHANGELOG.md:1464
 msgid ""
 "`.. figure::`/standalone image with a `:target:` link now emits valid "
 "`#figure(link(...)[#image(...)], caption: [...])` — the caption reaches "
@@ -3144,7 +3406,7 @@ msgstr ""
 "を出力するようになりました。キャプションはバッファーの入れ替えによって ``caption:`` 引数に渡され、余分な ``text(...)``"
 " の呼び出しとして横に漏れ出すことはなくなりました（FIG-02）"
 
-#: ../../../CHANGELOG.md:1353
+#: ../../../CHANGELOG.md:1468
 msgid ""
 "Fixed additional latent fatals surfaced by the real-compile gate: labels "
 "attached to code-mode statements, a dangling `:term:` glossary anchor, "
@@ -3153,13 +3415,13 @@ msgstr ""
 "実際にコンパイルするゲートで見つかった、潜在的な致命的エラーも修正しました。コードモードの文に付いたラベル、用語集の ``:term:`` "
 "の参照先がないアンカー、脚注のバッファーの入れ替えで段落の状態が壊れる問題です"
 
-#: ../../../CHANGELOG.md:1359
+#: ../../../CHANGELOG.md:1474
 msgid ""
 "**High-frequency previously-dropped node handlers** (all with real-"
 "compile acceptance fixtures)"
 msgstr "**これまで捨てられていた、使用頻度の高いノードのハンドラー** （すべて、実際にコンパイルする受け入れテストのフィクスチャ付き）"
 
-#: ../../../CHANGELOG.md:1361
+#: ../../../CHANGELOG.md:1476
 msgid ""
 "`refid` same-document cross-references (`:ref:` section anchors, `:term:`"
 " glossary links) render as working links instead of degrading to plain "
@@ -3168,7 +3430,7 @@ msgstr ""
 "``refid`` による同じ文書内の相互参照（``:ref:`` のセクションのアンカー、``:term:`` "
 "の用語集のリンク）が、通常のテキストにならず、機能するリンクとして描画されるようになりました（XREF-01）"
 
-#: ../../../CHANGELOG.md:1364
+#: ../../../CHANGELOG.md:1479
 msgid ""
 "`versionadded`/`versionchanged`/`deprecated`/`versionremoved` render as "
 "an unboxed italic Sphinx-worded label, not a callout box (VER-01)"
@@ -3176,7 +3438,7 @@ msgstr ""
 "``versionadded``/``versionchanged``/``deprecated``/``versionremoved`` "
 "が、枠付きの注意書きではなく、Sphinxと同じ文言の枠なしの斜体のラベルとして描画されるようになりました（VER-01）"
 
-#: ../../../CHANGELOG.md:1366
+#: ../../../CHANGELOG.md:1481
 msgid ""
 "Autodoc signature sub-parts: `desc_returns`, `desc_signature_line`, "
 "`desc_optional`, `desc_inline` (DESC-01…04)"
@@ -3184,7 +3446,7 @@ msgstr ""
 "autodocのシグネチャを構成する要素：``desc_returns``、``desc_signature_line``、``desc_optional``、``desc_inline``"
 " （DESC-01〜04）"
 
-#: ../../../CHANGELOG.md:1368
+#: ../../../CHANGELOG.md:1483
 msgid ""
 "`footnote`/`footnote_reference` via Typst-native `footnote[...]` using a "
 "document-order doctree pre-pass — first cite defines, repeat cites reuse "
@@ -3193,7 +3455,7 @@ msgstr ""
 "``footnote``/``footnote_reference`` に、Typstネイティブの ``footnote[...]`` "
 "で対応しました。事前にdoctreeを文書内の順に走査し、最初の参照で脚注を定義して、2回目以降の参照ではラベルで再利用します（FN-01）"
 
-#: ../../../CHANGELOG.md:1371
+#: ../../../CHANGELOG.md:1486
 msgid ""
 "`transition` → horizontal rule, `.. topic::` → titled aside, `line`/ "
 "`line_block` → verbatim `linebreak()`, `.. glossary::` → definition list,"
@@ -3204,7 +3466,7 @@ msgstr ""
 "は行をそのまま保つ ``linebreak()``、``.. glossary::`` は定義リスト、``:abbr:`` "
 "は「用語（展開形）」として描画されます。``.. tabularcolumns::`` は安全に読み飛ばされます（BLK-01〜06）"
 
-#: ../../../CHANGELOG.md:1375
+#: ../../../CHANGELOG.md:1490
 msgid ""
 "**Graceful degradation** — `graphviz` and `inheritance_diagram` render a "
 "visible placeholder block + exactly one warning, with no raw source "
@@ -3217,11 +3479,11 @@ msgstr ""
 " ``graphviz`` は実際の図として描画されるようになり（DEG-01とは逆の動作）、プレースホルダーになるのは "
 "``inheritance-diagram`` だけです。"
 
-#: ../../../CHANGELOG.md:1379
+#: ../../../CHANGELOG.md:1494
 msgid "**Validation gates**"
 msgstr "**検証用のゲート**"
 
-#: ../../../CHANGELOG.md:1380
+#: ../../../CHANGELOG.md:1495
 msgid ""
 "Standing real-compile acceptance-fixture pattern (`sphinx-build → "
 "typst.compile() → pypdf`) extended by every node-handler group (GATE-01)"
@@ -3229,7 +3491,7 @@ msgstr ""
 "実際にコンパイルする受け入れテストのフィクスチャの型（``sphinx-build → typst.compile() → "
 "pypdf``）を継続的に使い、ノードのハンドラーのグループごとに拡張しました（GATE-01）"
 
-#: ../../../CHANGELOG.md:1383
+#: ../../../CHANGELOG.md:1498
 msgid ""
 "Full-corpus gate: Sphinx's own `doc/` tree compiles end-to-end through "
 "`-b typstpdf` with no fatal `TypstCompilationError` (~14.4 MiB PDF, 0 "
@@ -3240,15 +3502,15 @@ msgstr ""
 "``-b typstpdf`` により最後までコンパイルできます（PDFは約14.4 MiB、エラーは0件）。残っている "
 "``unknown_visit`` の警告を一覧にまとめ、空のURLの減少を前後で測定しました（GATE-02）"
 
-#: ../../../CHANGELOG.md:1388
+#: ../../../CHANGELOG.md:1503
 msgid "[0.5.0] - 2026-07-11"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1392
+#: ../../../CHANGELOG.md:1507
 msgid "**Forward-Ecosystem Port**"
 msgstr "**新しいエコシステムへの移行**"
 
-#: ../../../CHANGELOG.md:1393
+#: ../../../CHANGELOG.md:1508
 msgid ""
 "Sphinx re-pinned to the `>=9.1,<10` line, `docutils` to `>=0.21,<0.23`, "
 "and `typst` to the `>=0.15.0,<0.16` line"
@@ -3256,13 +3518,13 @@ msgstr ""
 "Sphinxのバージョン指定を ``>=9.1,<10`` 系に、``docutils`` を ``>=0.21,<0.23`` "
 "に、``typst`` を ``>=0.15.0,<0.16`` 系に変更しました"
 
-#: ../../../CHANGELOG.md:1395
+#: ../../../CHANGELOG.md:1510
 msgid ""
 "Python floor raised to 3.12-3.13 (3.10 and 3.11 dropped from the support "
 "matrix)"
 msgstr "Pythonの対応バージョンを3.12〜3.13に引き上げました（3.10と3.11は対象外になりました）"
 
-#: ../../../CHANGELOG.md:1396
+#: ../../../CHANGELOG.md:1511
 msgid ""
 "Bundled `@preview` packages bumped in lockstep: `mitex` (`0.2.4`→`0.2.7`,"
 " the fix for `unknown variable: kai` under typst 0.15), `gentle-clues` "
@@ -3274,11 +3536,11 @@ msgstr ""
 "``1.3.1``）、``codly-languages`` （``0.1.1`` → ``0.1.10``）。``codly`` は "
 "``1.3.0`` のままで問題なくコンパイルできることを確認しました"
 
-#: ../../../CHANGELOG.md:1402
+#: ../../../CHANGELOG.md:1517
 msgid "**Admonition Rendering** (Phase 8.1)"
 msgstr "**注意書きの描画** （フェーズ8.1）"
 
-#: ../../../CHANGELOG.md:1403
+#: ../../../CHANGELOG.md:1518
 msgid ""
 "Fixed a translator markup/code-mode mismatch that caused `.. "
 "note::`-style admonitions to render literal, unevaluated Typst source "
@@ -3287,7 +3549,7 @@ msgstr ""
 "トランスレーターのマークアップモードとコードモードの不一致により、``.. note::`` "
 "などの注意書きが組版された文章にならず、評価前のTypstのソースがそのまま表示される問題を修正しました"
 
-#: ../../../CHANGELOG.md:1405
+#: ../../../CHANGELOG.md:1520
 msgid ""
 "Added coverage for previously-missing admonition types (`hint`, `error`, "
 "`danger`, `attention`, generic `.. admonition::`)"
@@ -3295,11 +3557,11 @@ msgstr ""
 "これまで対応していなかった種類の注意書き（``hint``、``error``、``danger``、``attention``、汎用の ``.."
 " admonition::``）に対応しました"
 
-#: ../../../CHANGELOG.md:1410
+#: ../../../CHANGELOG.md:1525
 msgid "**CI Durability Guardrails**"
 msgstr "**CIを長期間安定させるための仕組み**"
 
-#: ../../../CHANGELOG.md:1411
+#: ../../../CHANGELOG.md:1526
 msgid ""
 "Added a `typst compile` smoke test that exercises all bundled `@preview` "
 "packages via real function calls, catching `kai`-class breaks before "
@@ -3308,39 +3570,39 @@ msgstr ""
 "同梱のすべての ``@preview`` パッケージを、実際の関数呼び出しで使う ``typst compile`` "
 "のスモークテストを追加しました。``kai`` のような不具合をリリース前に見つけられます"
 
-#: ../../../CHANGELOG.md:1413
+#: ../../../CHANGELOG.md:1528
 msgid ""
 "Updated `drift.yml` and the Dependabot dependency group to the new major-"
 "version ceilings"
 msgstr "``drift.yml`` とDependabotの依存関係のグループを、新しいメジャーバージョンの上限に合わせて更新しました"
 
-#: ../../../CHANGELOG.md:1415
+#: ../../../CHANGELOG.md:1530
 msgid "[0.4.4] - 2026-07-05"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1419
+#: ../../../CHANGELOG.md:1534
 msgid "**CI/Release Durability**"
 msgstr "**CIとリリースの安定性**"
 
-#: ../../../CHANGELOG.md:1420
+#: ../../../CHANGELOG.md:1535
 msgid ""
 "Python support floor raised to 3.10-3.13, with the CI and tox test "
 "matrices reconciled to match"
 msgstr "Pythonの対応バージョンを3.10〜3.13に引き上げ、CIとtoxのテストマトリックスをこれに合わせました"
 
-#: ../../../CHANGELOG.md:1421
+#: ../../../CHANGELOG.md:1536
 msgid ""
 "`softprops/action-gh-release` bumped from `v2` to `v3` in the release "
 "workflow"
 msgstr "リリースのワークフローで、``softprops/action-gh-release`` を ``v2`` から ``v3`` に更新しました"
 
-#: ../../../CHANGELOG.md:1422
+#: ../../../CHANGELOG.md:1537
 msgid ""
 "`--locked` appended to every `uv sync` call site across the CI, docs, and"
 " release workflows"
 msgstr "CI、ドキュメント、リリースの各ワークフローで、``uv sync`` を呼び出すすべての箇所に ``--locked`` を追加しました"
 
-#: ../../../CHANGELOG.md:1423
+#: ../../../CHANGELOG.md:1538
 msgid ""
 "GitHub Actions artifact actions (`upload-artifact`/`download-artifact`) "
 "bumped to their Node 24 majors"
@@ -3348,27 +3610,27 @@ msgstr ""
 "GitHub Actionsの成果物用のアクション（``upload-artifact``/``download-"
 "artifact``）を、Node 24に対応したメジャーバージョンに更新しました"
 
-#: ../../../CHANGELOG.md:1427
+#: ../../../CHANGELOG.md:1542
 msgid "**Dependency and Release Guardrails**"
 msgstr "**依存関係とリリースを守る仕組み**"
 
-#: ../../../CHANGELOG.md:1428
+#: ../../../CHANGELOG.md:1543
 msgid "Added a weekly dependency drift-detection workflow"
 msgstr "依存関係のずれを毎週検出するワークフローを追加しました"
 
-#: ../../../CHANGELOG.md:1429
+#: ../../../CHANGELOG.md:1544
 msgid ""
 "Added a `sphinx-typst-stack` Dependabot group and a CI status badge to "
 "the README"
 msgstr "Dependabotの ``sphinx-typst-stack`` グループと、READMEのCIステータスバッジを追加しました"
 
-#: ../../../CHANGELOG.md:1430
+#: ../../../CHANGELOG.md:1545
 msgid ""
 "Added Sphinx i18n infrastructure with Japanese translations and multi-"
 "language GitHub Pages support"
 msgstr "日本語訳を含むSphinxのi18nの基盤と、GitHub Pagesでの多言語対応を追加しました"
 
-#: ../../../CHANGELOG.md:1434
+#: ../../../CHANGELOG.md:1549
 msgid ""
 "Fixed the release workflow's version-verify step to fall back from "
 "`tomllib` to `tomli` on Python versions where `tomllib` is unavailable"
@@ -3376,27 +3638,27 @@ msgstr ""
 "リリースのワークフローのバージョン確認ステップで、``tomllib`` を利用できないPythonのバージョンでは、``tomllib`` "
 "の代わりに ``tomli`` にフォールバックするように修正しました"
 
-#: ../../../CHANGELOG.md:1436
+#: ../../../CHANGELOG.md:1551
 msgid "[0.4.3] - 2025-11-01"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1440
+#: ../../../CHANGELOG.md:1555
 msgid "**Project Status & Authorship**"
 msgstr "**プロジェクトの状態と著者情報**"
 
-#: ../../../CHANGELOG.md:1441
+#: ../../../CHANGELOG.md:1556
 msgid "Updated development status to \"Production/Stable\" in PyPI classifiers"
 msgstr "PyPIのclassifierの開発状況を「Production/Stable」に更新しました"
 
-#: ../../../CHANGELOG.md:1442
+#: ../../../CHANGELOG.md:1557
 msgid "Updated author information across all project files"
 msgstr "プロジェクトのすべてのファイルで著者情報を更新しました"
 
-#: ../../../CHANGELOG.md:1443
+#: ../../../CHANGELOG.md:1558
 msgid "Removed \"Beta Release\" designation from PyPI installation instructions"
 msgstr "PyPIからのインストール手順から「Beta Release」の表記を削除しました"
 
-#: ../../../CHANGELOG.md:1447
+#: ../../../CHANGELOG.md:1562
 msgid ""
 "**Template Asset Support** "
 "([#75](https://github.com/YuSabo90002/typsphinx/issues/75))"
@@ -3404,49 +3666,49 @@ msgstr ""
 "**テンプレートのアセットへの対応** （`#75 "
 "<https://github.com/YuSabo90002/typsphinx/issues/75>`__）"
 
-#: ../../../CHANGELOG.md:1448
+#: ../../../CHANGELOG.md:1563
 msgid ""
 "Automatic copying of template assets (fonts, images, logos) to output "
 "directory"
 msgstr "テンプレートのアセット（フォント、画像、ロゴ）を出力ディレクトリに自動でコピー"
 
-#: ../../../CHANGELOG.md:1449
+#: ../../../CHANGELOG.md:1564
 msgid "Three operation modes:"
 msgstr "3つの動作モード："
 
-#: ../../../CHANGELOG.md:1450
+#: ../../../CHANGELOG.md:1565
 msgid "Default: Automatically copy entire template directory"
 msgstr "既定：テンプレートのディレクトリ全体を自動でコピーします"
 
-#: ../../../CHANGELOG.md:1451
+#: ../../../CHANGELOG.md:1566
 msgid ""
 "Explicit: Specify assets with `typst_template_assets` list (supports glob"
 " patterns)"
 msgstr "明示：``typst_template_assets`` のリストでアセットを指定します（globパターンに対応）"
 
-#: ../../../CHANGELOG.md:1452
+#: ../../../CHANGELOG.md:1567
 msgid "Disabled: Empty list `[]` prevents automatic copying"
 msgstr "無効：空のリスト ``[]`` を指定すると自動でコピーしません"
 
-#: ../../../CHANGELOG.md:1453
+#: ../../../CHANGELOG.md:1568
 msgid "New configuration value: `typst_template_assets`"
 msgstr "新しい設定値：``typst_template_assets``"
 
-#: ../../../CHANGELOG.md:1454
+#: ../../../CHANGELOG.md:1569
 msgid ""
 "Only applies to local templates (`typst_template`), not Typst Universe "
 "packages"
 msgstr "ローカルのテンプレート（``typst_template``）だけに適用され、Typst Universeのパッケージには適用されません"
 
-#: ../../../CHANGELOG.md:1455
+#: ../../../CHANGELOG.md:1570
 msgid "Added 8 comprehensive test cases for all scenarios"
 msgstr "すべての場合を網羅する8件のテストケースを追加しました"
 
-#: ../../../CHANGELOG.md:1456
+#: ../../../CHANGELOG.md:1571
 msgid "Updated documentation with usage examples"
 msgstr "ドキュメントに使用例を追加しました"
 
-#: ../../../CHANGELOG.md:1460
+#: ../../../CHANGELOG.md:1575
 msgid ""
 "**Empty URL Link Handling for Typst 0.14.1+ Compatibility** "
 "([#77](https://github.com/YuSabo90002/typsphinx/issues/77))"
@@ -3454,37 +3716,37 @@ msgstr ""
 "**Typst 0.14.1以降に対応するための空のURLリンクの処理** （`#77 "
 "<https://github.com/YuSabo90002/typsphinx/issues/77>`__）"
 
-#: ../../../CHANGELOG.md:1461
+#: ../../../CHANGELOG.md:1576
 msgid "Fixed empty URL references causing Typst 0.14.1 compilation errors"
 msgstr "空のURLへの参照が原因でTypst 0.14.1のコンパイルエラーになる問題を修正しました"
 
-#: ../../../CHANGELOG.md:1462
+#: ../../../CHANGELOG.md:1577
 msgid ""
 "References with empty `refuri` attributes now rendered as plain text "
 "instead of invalid `link(\"\", ...)`"
 msgstr "``refuri`` 属性が空の参照を、無効な ``link(\"\", ...)`` ではなく、通常のテキストとして描画するようになりました"
 
-#: ../../../CHANGELOG.md:1463
+#: ../../../CHANGELOG.md:1578
 msgid "Added warning messages for broken references to aid debugging"
 msgstr "デバッグしやすいように、壊れた参照に対する警告メッセージを追加しました"
 
-#: ../../../CHANGELOG.md:1464
+#: ../../../CHANGELOG.md:1579
 msgid "Updated Typst dependency to `>=0.14.1` for stricter URL validation support"
 msgstr "より厳密なURLの検証に対応するため、Typstの依存関係を ``>=0.14.1`` に更新しました"
 
-#: ../../../CHANGELOG.md:1465
+#: ../../../CHANGELOG.md:1580
 msgid "Added comprehensive test coverage for empty URL handling scenarios"
 msgstr "空のURLを扱うさまざまな場合のテストを追加しました"
 
-#: ../../../CHANGELOG.md:1466
+#: ../../../CHANGELOG.md:1581
 msgid "Prevents \"URL must not be empty\" errors in CI/CD pipelines"
 msgstr "CI/CDパイプラインでの「URL must not be empty」エラーを防ぎます"
 
-#: ../../../CHANGELOG.md:1468
+#: ../../../CHANGELOG.md:1583
 msgid "[0.4.2] - 2025-10-29"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1472
+#: ../../../CHANGELOG.md:1587
 msgid ""
 "**Empty Table Cells Rendering** "
 "([#68](https://github.com/YuSabo90002/typsphinx/issues/68), "
@@ -3494,29 +3756,29 @@ msgstr ""
 "<https://github.com/YuSabo90002/typsphinx/issues/68>`__、`#70 "
 "<https://github.com/YuSabo90002/typsphinx/pull/70>`__）"
 
-#: ../../../CHANGELOG.md:1473
+#: ../../../CHANGELOG.md:1588
 msgid "Fixed empty table cells causing Typst compilation errors"
 msgstr "空の表セルが原因でTypstのコンパイルエラーになる問題を修正しました"
 
-#: ../../../CHANGELOG.md:1474
+#: ../../../CHANGELOG.md:1589
 #, python-brace-format
 msgid "All table cells (normal and spanning) now wrapped in content blocks `{}`"
 msgstr "すべての表セル（通常のセルと結合したセル）をコンテンツブロック ``{}`` で包むようになりました"
 
-#: ../../../CHANGELOG.md:1475
+#: ../../../CHANGELOG.md:1590
 #, python-brace-format
 msgid "Empty cells output as `{}` instead of bare commas"
 msgstr "空のセルを、カンマだけではなく ``{}`` として出力します"
 
-#: ../../../CHANGELOG.md:1476
+#: ../../../CHANGELOG.md:1591
 msgid "Prevents \"unexpected comma\" syntax errors in Typst"
 msgstr "Typstの「unexpected comma」構文エラーを防ぎます"
 
-#: ../../../CHANGELOG.md:1477
+#: ../../../CHANGELOG.md:1592
 msgid "Added 5 comprehensive test cases for empty cell scenarios"
 msgstr "空のセルのさまざまな場合を網羅する5件のテストケースを追加しました"
 
-#: ../../../CHANGELOG.md:1479
+#: ../../../CHANGELOG.md:1594
 msgid ""
 "**Image Relative Paths in Nested Documents** "
 "([#69](https://github.com/YuSabo90002/typsphinx/issues/69), "
@@ -3526,13 +3788,13 @@ msgstr ""
 "<https://github.com/YuSabo90002/typsphinx/issues/69>`__、`#72 "
 "<https://github.com/YuSabo90002/typsphinx/pull/72>`__）"
 
-#: ../../../CHANGELOG.md:1480
+#: ../../../CHANGELOG.md:1595
 msgid ""
 "Fixed image paths in nested documents failing to resolve during Typst "
 "compilation"
 msgstr "Typstのコンパイル時に、入れ子の文書の画像のパスを解決できない問題を修正しました"
 
-#: ../../../CHANGELOG.md:1481
+#: ../../../CHANGELOG.md:1596
 msgid ""
 "Implemented `_compute_relative_image_path()` method (mirrors Issue #5 "
 "toctree fix)"
@@ -3540,29 +3802,29 @@ msgstr ""
 "``_compute_relative_image_path()`` メソッドを実装しました（Issue "
 "#5のtoctreeの修正と同じ考え方です）"
 
-#: ../../../CHANGELOG.md:1482
+#: ../../../CHANGELOG.md:1597
 msgid "Image URIs now adjusted based on output file location"
 msgstr "画像のURIを、出力ファイルの場所に応じて調整するようになりました"
 
-#: ../../../CHANGELOG.md:1483
+#: ../../../CHANGELOG.md:1598
 msgid ""
 "Supports all path patterns: root, nested, deep nested, same directory, "
 "subdirectory, cross-directory"
 msgstr "すべてのパスのパターンに対応します：ルート、入れ子、深い入れ子、同じディレクトリ、サブディレクトリ、別のディレクトリ"
 
-#: ../../../CHANGELOG.md:1484
+#: ../../../CHANGELOG.md:1599
 msgid "Added 6 comprehensive test cases for image path adjustment"
 msgstr "画像のパスの調整を確認する6件のテストケースを追加しました"
 
-#: ../../../CHANGELOG.md:1485
+#: ../../../CHANGELOG.md:1600
 msgid "Backward compatible: root document images unchanged"
 msgstr "後方互換：ルートの文書の画像には変更がありません"
 
-#: ../../../CHANGELOG.md:1487
+#: ../../../CHANGELOG.md:1602
 msgid "[0.4.1] - 2025-10-26"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1491
+#: ../../../CHANGELOG.md:1606
 msgid ""
 "**Table Cell Unified Code Mode Compliance** "
 "([#65](https://github.com/YuSabo90002/typsphinx/pull/65))"
@@ -3570,33 +3832,33 @@ msgstr ""
 "**表セルの統一コードモードへの準拠** （`#65 "
 "<https://github.com/YuSabo90002/typsphinx/pull/65>`__）"
 
-#: ../../../CHANGELOG.md:1492
+#: ../../../CHANGELOG.md:1607
 msgid ""
 "Fixed `table.cell()` argument order to match Typst signature (content as "
 "first positional argument)"
 msgstr "``table.cell()`` の引数の順序を、Typstのシグネチャに合わせて修正しました（内容を最初の位置引数にします）"
 
-#: ../../../CHANGELOG.md:1493
+#: ../../../CHANGELOG.md:1608
 msgid "Removed unnecessary markup mode `[...]` wrapping from table cells"
 msgstr "表セルを包んでいた不要なマークアップモードの ``[...]`` を削除しました"
 
-#: ../../../CHANGELOG.md:1494
+#: ../../../CHANGELOG.md:1609
 msgid ""
 "Table cells now pass content type directly: `table.cell(content, colspan:"
 " 2)`"
 msgstr "表セルにcontent型を直接渡すようになりました：``table.cell(content, colspan: 2)``"
 
-#: ../../../CHANGELOG.md:1495
+#: ../../../CHANGELOG.md:1610
 msgid ""
 "Improved consistency with Unified Code Mode guideline across all table "
 "elements"
 msgstr "表のすべての要素で、統一コードモードの指針との一貫性を高めました"
 
-#: ../../../CHANGELOG.md:1497
+#: ../../../CHANGELOG.md:1612
 msgid "[0.4.0] - 2025-10-26"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1501
+#: ../../../CHANGELOG.md:1616
 msgid ""
 "**Document Wrapper Preservation** "
 "([#61](https://github.com/YuSabo90002/typsphinx/issues/61))"
@@ -3604,20 +3866,20 @@ msgstr ""
 "**文書のラッパーの保持** （`#61 "
 "<https://github.com/YuSabo90002/typsphinx/issues/61>`__）"
 
-#: ../../../CHANGELOG.md:1502
+#: ../../../CHANGELOG.md:1617
 #, python-brace-format
 msgid "Fixed `#{...}` wrapper being lost in nested toctree structures"
 msgstr "入れ子のtoctree構造で ``#{...}`` のラッパーが失われる問題を修正しました"
 
-#: ../../../CHANGELOG.md:1503
+#: ../../../CHANGELOG.md:1618
 msgid "Implemented stream-based rendering to replace body swapping anti-pattern"
 msgstr "本体を入れ替えるアンチパターンに代えて、ストリーム方式の描画を実装しました"
 
-#: ../../../CHANGELOG.md:1504
+#: ../../../CHANGELOG.md:1619
 msgid "Document wrapper now preserved throughout nested structures"
 msgstr "入れ子の構造全体で、文書のラッパーが保たれるようになりました"
 
-#: ../../../CHANGELOG.md:1506
+#: ../../../CHANGELOG.md:1621
 msgid ""
 "**Nested Lists Syntax** "
 "([#62](https://github.com/YuSabo90002/typsphinx/issues/62))"
@@ -3625,41 +3887,41 @@ msgstr ""
 "**入れ子のリストの構文** （`#62 "
 "<https://github.com/YuSabo90002/typsphinx/issues/62>`__）"
 
-#: ../../../CHANGELOG.md:1507
+#: ../../../CHANGELOG.md:1622
 msgid ""
 "Fixed nested lists generating invalid Typst syntax "
 "(`strong(...)list(...)`)"
 msgstr "入れ子のリストが無効なTypstの構文（``strong(...)list(...)``）を生成する問題を修正しました"
 
-#: ../../../CHANGELOG.md:1508
+#: ../../../CHANGELOG.md:1623
 msgid "List items now use content blocks with newline separators"
 msgstr "リスト項目は、改行で区切ったコンテンツブロックを使うようになりました"
 
-#: ../../../CHANGELOG.md:1509
+#: ../../../CHANGELOG.md:1624
 msgid "Proper separation between elements in list items"
 msgstr "リスト項目内の要素が正しく区切られます"
 
-#: ../../../CHANGELOG.md:1513
+#: ../../../CHANGELOG.md:1628
 msgid "**Stream-Based Rendering Architecture**"
 msgstr "**ストリーム方式の描画アーキテクチャ**"
 
-#: ../../../CHANGELOG.md:1514
+#: ../../../CHANGELOG.md:1629
 msgid "Replaced body swapping with direct appending to `self.body`"
 msgstr "本体の入れ替えをやめ、``self.body`` に直接追加するようにしました"
 
-#: ../../../CHANGELOG.md:1515
+#: ../../../CHANGELOG.md:1630
 msgid "State management using flags instead of buffer manipulation"
 msgstr "バッファーの操作ではなく、フラグで状態を管理します"
 
-#: ../../../CHANGELOG.md:1516
+#: ../../../CHANGELOG.md:1631
 msgid "Improved maintainability and predictability"
 msgstr "保守しやすくなり、動作を予測しやすくなりました"
 
-#: ../../../CHANGELOG.md:1518
+#: ../../../CHANGELOG.md:1633
 msgid "**Content Block Architecture**"
 msgstr "**コンテンツブロックのアーキテクチャ**"
 
-#: ../../../CHANGELOG.md:1519
+#: ../../../CHANGELOG.md:1634
 #, python-brace-format
 msgid ""
 "Changed `strong()` and `emph()` to use content blocks: `strong({...})`, "
@@ -3668,43 +3930,43 @@ msgstr ""
 "``strong()`` と ``emph()`` "
 "がコンテンツブロックを使うように変更しました：``strong({...})``、``emph({...})``"
 
-#: ../../../CHANGELOG.md:1520
+#: ../../../CHANGELOG.md:1635
 #, python-brace-format
 msgid "List items wrapped in `{...}` blocks with newline separators"
 msgstr "リスト項目を、改行で区切った ``{...}`` ブロックで包みます"
 
-#: ../../../CHANGELOG.md:1521
+#: ../../../CHANGELOG.md:1636
 #, python-brace-format
 msgid "Enables proper nesting: `strong({text(\"bold\")})\\nlist({...})`"
 msgstr "正しい入れ子が可能になります：``strong({text(\"bold\")})\\nlist({...})``"
 
-#: ../../../CHANGELOG.md:1523
+#: ../../../CHANGELOG.md:1638
 msgid "**Unified Code Mode Compliance**"
 msgstr "**統一コードモードへの準拠**"
 
-#: ../../../CHANGELOG.md:1524
+#: ../../../CHANGELOG.md:1639
 msgid "Updated `link()` format from `link(url)[content]` to `link(url, content)`"
 msgstr "``link()`` の形式を ``link(url)[content]`` から ``link(url, content)`` に更新しました"
 
-#: ../../../CHANGELOG.md:1525
+#: ../../../CHANGELOG.md:1640
 msgid "Removed `#` prefixes from functions in code mode (table, admonitions)"
 msgstr "コードモード内の関数から接頭辞 ``#`` を削除しました（表、注意書き）"
 
-#: ../../../CHANGELOG.md:1526
+#: ../../../CHANGELOG.md:1641
 msgid "Added `#` prefixes inside markup mode blocks `[...]` for label attachment"
 msgstr "マークアップモードのブロック ``[...]`` の中では、ラベルを付けるために接頭辞 ``#`` を追加しました"
 
-#: ../../../CHANGELOG.md:1527
+#: ../../../CHANGELOG.md:1642
 msgid ""
 "API signatures properly formatted: `text(\"(\") + text(\"param\") + "
 "text(\")\")`"
 msgstr "APIのシグネチャを正しい形式にしました：``text(\"(\") + text(\"param\") + text(\")\")``"
 
-#: ../../../CHANGELOG.md:1529
+#: ../../../CHANGELOG.md:1644
 msgid "Changed (from v0.3.0)"
 msgstr "変更（v0.3.0から）"
 
-#: ../../../CHANGELOG.md:1531
+#: ../../../CHANGELOG.md:1646
 msgid ""
 "**BREAKING: Unified Code Mode Architecture** "
 "([#4](https://github.com/YuSabo90002/typsphinx/issues/4))"
@@ -3712,91 +3974,91 @@ msgstr ""
 "**破壊的変更: 統一コードモードのアーキテクチャ** （`#4 "
 "<https://github.com/YuSabo90002/typsphinx/issues/4>`__）"
 
-#: ../../../CHANGELOG.md:1532
+#: ../../../CHANGELOG.md:1647
 #, python-brace-format
 msgid ""
 "Entire document now wrapped in `#{...}` code block for consistent "
 "function syntax"
 msgstr "関数の構文を統一するため、文書全体を ``#{...}`` コードブロックで包むようになりました"
 
-#: ../../../CHANGELOG.md:1533
+#: ../../../CHANGELOG.md:1648
 msgid ""
 "All Typst elements use bare function names without `#` prefix inside code"
 " block"
 msgstr "コードブロック内では、Typstのすべての要素で、接頭辞 ``#`` のない関数名を使います"
 
-#: ../../../CHANGELOG.md:1534
+#: ../../../CHANGELOG.md:1649
 msgid "All text wrapped in `text()` function with proper string escaping"
 msgstr "すべてのテキストを、文字列を正しくエスケープして ``text()`` 関数で包みます"
 
-#: ../../../CHANGELOG.md:1535
+#: ../../../CHANGELOG.md:1650
 msgid "All paragraphs wrapped in `par()` function to mark boundaries"
 msgstr "すべての段落を、境界を示すために ``par()`` 関数で包みます"
 
-#: ../../../CHANGELOG.md:1536
+#: ../../../CHANGELOG.md:1651
 msgid "Lists use function calls: `list(...)`, `enum(...)`, `terms(...)`"
 msgstr "リストには関数呼び出しを使います：``list(...)``、``enum(...)``、``terms(...)``"
 
-#: ../../../CHANGELOG.md:1537
+#: ../../../CHANGELOG.md:1652
 msgid ""
 "Inline code uses `raw()` with string escaping for `+` operator "
 "compatibility"
 msgstr "インラインコードには、``+`` 演算子と組み合わせられるように、文字列をエスケープした ``raw()`` を使います"
 
-#: ../../../CHANGELOG.md:1538
+#: ../../../CHANGELOG.md:1653
 msgid "Math functions use backtick raw strings: ``mi(`...`)``, ``mitex(`...`)``"
 msgstr "数式の関数には、バッククォートのraw文字列を使います：``mi(`...`)``、``mitex(`...`)``"
 
-#: ../../../CHANGELOG.md:1539
+#: ../../../CHANGELOG.md:1654
 #, python-brace-format
 msgid "Toctree uses `{...}` scope block for `set` rule isolation"
 msgstr "toctreeでは、``set`` ルールの影響範囲を限るために ``{...}`` のスコープブロックを使います"
 
-#: ../../../CHANGELOG.md:1540
+#: ../../../CHANGELOG.md:1655
 msgid "Fixes underscores in text being interpreted as subscript markup"
 msgstr "テキスト中のアンダースコアが下付き文字のマークアップとして解釈される問題を修正します"
 
-#: ../../../CHANGELOG.md:1541
+#: ../../../CHANGELOG.md:1656
 msgid "Fixes special characters requiring escaping in content mode"
 msgstr "コンテンツモードで特殊文字のエスケープが必要になる問題を修正します"
 
-#: ../../../CHANGELOG.md:1542
+#: ../../../CHANGELOG.md:1657
 msgid "Generated `.typ` files compile cleanly without syntax errors"
 msgstr "生成した ``.typ`` ファイルは、構文エラーなしでコンパイルできます"
 
-#: ../../../CHANGELOG.md:1543
+#: ../../../CHANGELOG.md:1658
 msgid "PDF output remains identical to previous versions"
 msgstr "PDFの出力は以前のバージョンと同一です"
 
-#: ../../../CHANGELOG.md:1544
+#: ../../../CHANGELOG.md:1659
 msgid "**Migration**: Existing projects will need to regenerate `.typ` files"
 msgstr "**移行**: 既存のプロジェクトでは、``.typ`` ファイルを再生成する必要があります"
 
-#: ../../../CHANGELOG.md:1546
+#: ../../../CHANGELOG.md:1661
 msgid "**Migrate CI to Tox**"
 msgstr "**CIをtoxに移行**"
 
-#: ../../../CHANGELOG.md:1547
+#: ../../../CHANGELOG.md:1662
 msgid "GitHub Actions workflows now use tox commands for consistency"
 msgstr "一貫性のため、GitHub Actionsのワークフローがtoxのコマンドを使うようになりました"
 
-#: ../../../CHANGELOG.md:1548
+#: ../../../CHANGELOG.md:1663
 msgid "Added `docs-html`, `docs-pdf`, and `docs` tox environments"
 msgstr "toxの ``docs-html``、``docs-pdf``、``docs`` 環境を追加しました"
 
-#: ../../../CHANGELOG.md:1549
+#: ../../../CHANGELOG.md:1664
 msgid "Simplified CI configuration with single source of truth in `tox.ini`"
 msgstr "``tox.ini`` を唯一の情報源として、CIの設定を簡潔にしました"
 
-#: ../../../CHANGELOG.md:1550
+#: ../../../CHANGELOG.md:1665
 msgid "Improved local/CI consistency - same commands work in both environments"
 msgstr "ローカルとCIの一貫性を高めました。どちらの環境でも同じコマンドを使えます"
 
-#: ../../../CHANGELOG.md:1551
+#: ../../../CHANGELOG.md:1666
 msgid "Updated test, lint, type-check, and coverage jobs to use tox"
 msgstr "テスト、lint、型チェック、カバレッジの各ジョブがtoxを使うように更新しました"
 
-#: ../../../CHANGELOG.md:1552
+#: ../../../CHANGELOG.md:1667
 msgid ""
 "Documentation builds now reproducible locally with `tox -e docs-html` or "
 "`tox -e docs-pdf`"
@@ -3804,11 +4066,11 @@ msgstr ""
 "``tox -e docs-html`` または ``tox -e docs-pdf`` "
 "で、ドキュメントのビルドをローカルで再現できるようになりました"
 
-#: ../../../CHANGELOG.md:1553
+#: ../../../CHANGELOG.md:1668
 msgid "Fixed paths in existing tox environments (sphinxcontrib/ → typsphinx/)"
 msgstr "既存のtox環境のパスを修正しました（sphinxcontrib/ → typsphinx/）"
 
-#: ../../../CHANGELOG.md:1557
+#: ../../../CHANGELOG.md:1672
 msgid ""
 "**Documentation Site with GitHub Pages** "
 "([#36](https://github.com/YuSabo90002/typsphinx/issues/36))"
@@ -3816,55 +4078,55 @@ msgstr ""
 "**GitHub Pagesのドキュメントサイト** （`#36 "
 "<https://github.com/YuSabo90002/typsphinx/issues/36>`__）"
 
-#: ../../../CHANGELOG.md:1558
+#: ../../../CHANGELOG.md:1673
 msgid ""
 "Comprehensive documentation site hosted on GitHub Pages at "
 "https://yusabo90002.github.io/typsphinx/"
 msgstr "総合的なドキュメントサイトをGitHub Pagesで公開：https\\://yusabo90002.github.io/typsphinx/"
 
-#: ../../../CHANGELOG.md:1559
+#: ../../../CHANGELOG.md:1674
 msgid ""
 "Complete user guide covering installation, quickstart, configuration, "
 "builders, and templates"
 msgstr "インストール、クイックスタート、設定、ビルダー、テンプレートを扱う、ひととおりそろったユーザーガイド"
 
-#: ../../../CHANGELOG.md:1560
+#: ../../../CHANGELOG.md:1675
 msgid "Extensive examples section with basic and advanced use cases"
 msgstr "基本的な使い方から高度な使い方までを示す、豊富な例のセクション"
 
-#: ../../../CHANGELOG.md:1561
+#: ../../../CHANGELOG.md:1676
 msgid "API reference with autodoc integration"
 msgstr "autodocを組み込んだAPIリファレンス"
 
-#: ../../../CHANGELOG.md:1562
+#: ../../../CHANGELOG.md:1677
 msgid "Contributing guide with development workflow"
 msgstr "開発の流れを説明するコントリビューションガイド"
 
-#: ../../../CHANGELOG.md:1563
+#: ../../../CHANGELOG.md:1678
 msgid "Automated documentation deployment via GitHub Actions"
 msgstr "GitHub Actionsによるドキュメントの自動デプロイ"
 
-#: ../../../CHANGELOG.md:1564
+#: ../../../CHANGELOG.md:1679
 msgid "HTML documentation built with Sphinx and Furo theme"
 msgstr "SphinxとFuroテーマでビルドしたHTMLドキュメント"
 
-#: ../../../CHANGELOG.md:1565
+#: ../../../CHANGELOG.md:1680
 msgid "PDF documentation generated using typsphinx itself (dogfooding)"
 msgstr "typsphinx自身で生成したPDFドキュメント（自分たちの製品を自分たちで使う取り組み）"
 
-#: ../../../CHANGELOG.md:1566
+#: ../../../CHANGELOG.md:1681
 msgid "PDF artifacts uploaded to GitHub Releases for tagged versions"
 msgstr "タグを付けたバージョンのPDFをGitHub Releasesにアップロード"
 
-#: ../../../CHANGELOG.md:1567
+#: ../../../CHANGELOG.md:1682
 msgid "Documentation badge added to README"
 msgstr "READMEにドキュメントのバッジを追加"
 
-#: ../../../CHANGELOG.md:1568
+#: ../../../CHANGELOG.md:1683
 msgid "13 comprehensive documentation pages created"
 msgstr "13ページの総合的なドキュメントを作成"
 
-#: ../../../CHANGELOG.md:1570
+#: ../../../CHANGELOG.md:1685
 msgid ""
 "**Typst Universe Template Support** "
 "([#13](https://github.com/YuSabo90002/typsphinx/issues/13))"
@@ -3872,11 +4134,11 @@ msgstr ""
 "**Typst Universeのテンプレートへの対応** （`#13 "
 "<https://github.com/YuSabo90002/typsphinx/issues/13>`__）"
 
-#: ../../../CHANGELOG.md:1571
+#: ../../../CHANGELOG.md:1686
 msgid "Full support for Typst Universe templates (charged-ieee, modern-cv, etc.)"
 msgstr "Typst Universeのテンプレート（charged-ieee、modern-cvなど）に全面的に対応しました"
 
-#: ../../../CHANGELOG.md:1572
+#: ../../../CHANGELOG.md:1687
 #, python-brace-format
 msgid ""
 "`typst_template_function` now accepts dictionary format: `{\"name\": "
@@ -3885,47 +4147,47 @@ msgstr ""
 "``typst_template_function`` に辞書形式を指定できるようになりました：``{\"name\": \"ieee\", "
 "\"params\": {...}}``"
 
-#: ../../../CHANGELOG.md:1573
+#: ../../../CHANGELOG.md:1688
 msgid ""
 "New `typst_authors` configuration for detailed author information "
 "(department, organization, email)"
 msgstr "著者の詳しい情報（部署、組織、メールアドレス）を指定する、新しい ``typst_authors`` 設定を追加しました"
 
-#: ../../../CHANGELOG.md:1574
+#: ../../../CHANGELOG.md:1689
 msgid "Template-specific parameters can be configured directly in `conf.py`"
 msgstr "テンプレート固有のパラメーターを ``conf.py`` で直接設定できます"
 
-#: ../../../CHANGELOG.md:1575
+#: ../../../CHANGELOG.md:1690
 msgid ""
 "Python variable references work naturally in configuration (no special "
 "syntax needed)"
 msgstr "設定の中で、Pythonの変数をそのまま参照できます（特別な構文は不要です）"
 
-#: ../../../CHANGELOG.md:1576
+#: ../../../CHANGELOG.md:1691
 msgid "Backward compatibility maintained for all existing configurations"
 msgstr "既存のすべての設定に対する後方互換を保っています"
 
-#: ../../../CHANGELOG.md:1577
+#: ../../../CHANGELOG.md:1692
 msgid "Added comprehensive charged-ieee examples demonstrating two approaches:"
 msgstr "次の2つの方法を示す、charged-ieeeの総合的な例を追加しました："
 
-#: ../../../CHANGELOG.md:1578
+#: ../../../CHANGELOG.md:1693
 msgid "Approach 1: Configuration-based (recommended, simple)"
 msgstr "方法1：設定による方法（推奨、簡単）"
 
-#: ../../../CHANGELOG.md:1579
+#: ../../../CHANGELOG.md:1694
 msgid "Approach 2: Custom template with Typst code (flexible)"
 msgstr "方法2：Typstのコードによるカスタムテンプレート（柔軟）"
 
-#: ../../../CHANGELOG.md:1580
+#: ../../../CHANGELOG.md:1695
 msgid "Added 8 new test cases (4 for dict format, 4 for author details)"
 msgstr "8件の新しいテストケースを追加しました（辞書形式が4件、著者の詳細情報が4件）"
 
-#: ../../../CHANGELOG.md:1581
+#: ../../../CHANGELOG.md:1696
 msgid "All 365 tests passing with full backward compatibility"
 msgstr "365件のテストすべてに合格し、後方互換も完全に保たれています"
 
-#: ../../../CHANGELOG.md:1583
+#: ../../../CHANGELOG.md:1698
 msgid ""
 "**Image File Copying Support** "
 "([#38](https://github.com/YuSabo90002/typsphinx/issues/38))"
@@ -3933,21 +4195,21 @@ msgstr ""
 "**画像ファイルのコピーへの対応** （`#38 "
 "<https://github.com/YuSabo90002/typsphinx/issues/38>`__）"
 
-#: ../../../CHANGELOG.md:1584
+#: ../../../CHANGELOG.md:1699
 msgid ""
 "Image files referenced in documents are now automatically copied to the "
 "output directory"
 msgstr "文書から参照している画像ファイルを、出力ディレクトリに自動でコピーするようになりました"
 
-#: ../../../CHANGELOG.md:1585
+#: ../../../CHANGELOG.md:1700
 msgid "Preserves directory structure when copying images"
 msgstr "画像をコピーするとき、ディレクトリ構造を保ちます"
 
-#: ../../../CHANGELOG.md:1586
+#: ../../../CHANGELOG.md:1701
 msgid "Enables successful PDF builds for documents containing images"
 msgstr "画像を含む文書でもPDFをビルドできるようになります"
 
-#: ../../../CHANGELOG.md:1587
+#: ../../../CHANGELOG.md:1702
 msgid ""
 "Implemented `post_process_images()` and `copy_image_files()` methods in "
 "TypstBuilder"
@@ -3955,19 +4217,19 @@ msgstr ""
 "TypstBuilderに ``post_process_images()`` と ``copy_image_files()`` "
 "メソッドを実装しました"
 
-#: ../../../CHANGELOG.md:1588
+#: ../../../CHANGELOG.md:1703
 msgid "Images are copied before PDF compilation in TypstPDFBuilder"
 msgstr "TypstPDFBuilderでは、PDFのコンパイル前に画像をコピーします"
 
-#: ../../../CHANGELOG.md:1589
+#: ../../../CHANGELOG.md:1704
 msgid "Added 9 comprehensive test cases covering various scenarios"
 msgstr "さまざまな場合を網羅する9件のテストケースを追加しました"
 
-#: ../../../CHANGELOG.md:1590
+#: ../../../CHANGELOG.md:1705
 msgid "No configuration required - images are copied automatically"
 msgstr "設定は不要です。画像は自動でコピーされます"
 
-#: ../../../CHANGELOG.md:1592
+#: ../../../CHANGELOG.md:1707
 msgid ""
 "**Table Header Wrapping Support** "
 "([#40](https://github.com/YuSabo90002/typsphinx/issues/40))"
@@ -3975,51 +4237,51 @@ msgstr ""
 "**表のヘッダーを包む処理への対応** （`#40 "
 "<https://github.com/YuSabo90002/typsphinx/issues/40>`__）"
 
-#: ../../../CHANGELOG.md:1593
+#: ../../../CHANGELOG.md:1708
 msgid "Table headers now wrapped in `table.header()` for proper Typst rendering"
 msgstr "Typstで正しく描画されるように、表のヘッダーを ``table.header()`` で包むようになりました"
 
-#: ../../../CHANGELOG.md:1594
+#: ../../../CHANGELOG.md:1709
 msgid "Enables automatic header repetition on multi-page tables"
 msgstr "複数ページにわたる表で、ヘッダーが自動的に繰り返されます"
 
-#: ../../../CHANGELOG.md:1595
+#: ../../../CHANGELOG.md:1710
 msgid ""
 "Provides accessibility metadata for screen readers and assistive "
 "technologies"
 msgstr "スクリーンリーダーや支援技術のためのアクセシビリティのメタデータを提供します"
 
-#: ../../../CHANGELOG.md:1596
+#: ../../../CHANGELOG.md:1711
 msgid "Supports multi-row headers (`:header-rows: N` with N > 1)"
 msgstr "複数行のヘッダーに対応します（``:header-rows: N`` でNが1より大きい場合）"
 
-#: ../../../CHANGELOG.md:1597
+#: ../../../CHANGELOG.md:1712
 msgid "Maintains backward compatibility for tables without headers"
 msgstr "ヘッダーのない表に対する後方互換を保っています"
 
-#: ../../../CHANGELOG.md:1598
+#: ../../../CHANGELOG.md:1713
 msgid "Added `in_thead` state flag to track header section in translator"
 msgstr "トランスレーターがヘッダー部分を判別するための状態フラグ ``in_thead`` を追加しました"
 
-#: ../../../CHANGELOG.md:1599
+#: ../../../CHANGELOG.md:1714
 msgid "Modified cell storage to include `is_header` flag"
 msgstr "セルの保存形式に ``is_header`` フラグを含めるように変更しました"
 
-#: ../../../CHANGELOG.md:1600
+#: ../../../CHANGELOG.md:1715
 msgid ""
 "Updated `depart_table()` to generate `table.header()` wrapper for header "
 "cells"
 msgstr "ヘッダーのセルを包む ``table.header()`` を生成するように ``depart_table()`` を更新しました"
 
-#: ../../../CHANGELOG.md:1601
+#: ../../../CHANGELOG.md:1716
 msgid "Complies with Typst documentation recommendations for table accessibility"
 msgstr "表のアクセシビリティに関するTypstのドキュメントの推奨事項に準拠しています"
 
-#: ../../../CHANGELOG.md:1602
+#: ../../../CHANGELOG.md:1717
 msgid "Added 4 comprehensive test cases covering various header scenarios"
 msgstr "ヘッダーのさまざまな場合を網羅する4件のテストケースを追加しました"
 
-#: ../../../CHANGELOG.md:1604
+#: ../../../CHANGELOG.md:1719
 msgid ""
 "**Table Cell Spanning Support** "
 "([#39](https://github.com/YuSabo90002/typsphinx/issues/39))"
@@ -4027,103 +4289,103 @@ msgstr ""
 "**表セルの結合への対応** （`#39 "
 "<https://github.com/YuSabo90002/typsphinx/issues/39>`__）"
 
-#: ../../../CHANGELOG.md:1605
+#: ../../../CHANGELOG.md:1720
 msgid ""
 "Added support for horizontal cell spanning (colspan) via `morecols` "
 "attribute"
 msgstr "``morecols`` 属性による横方向のセルの結合（colspan）に対応しました"
 
-#: ../../../CHANGELOG.md:1606
+#: ../../../CHANGELOG.md:1721
 msgid ""
 "Added support for vertical cell spanning (rowspan) via `morerows` "
 "attribute"
 msgstr "``morerows`` 属性による縦方向のセルの結合（rowspan）に対応しました"
 
-#: ../../../CHANGELOG.md:1607
+#: ../../../CHANGELOG.md:1722
 msgid ""
 "Cells with spanning now generate `table.cell(colspan: N, rowspan: M)` "
 "syntax"
 msgstr "結合したセルは、``table.cell(colspan: N, rowspan: M)`` の構文を生成するようになりました"
 
-#: ../../../CHANGELOG.md:1608
+#: ../../../CHANGELOG.md:1723
 msgid "Supports combined horizontal and vertical spanning in same cell"
 msgstr "同じセルで横方向と縦方向の結合を組み合わせられます"
 
-#: ../../../CHANGELOG.md:1609
+#: ../../../CHANGELOG.md:1724
 msgid "Works correctly with header cells inside `table.header()`"
 msgstr "``table.header()`` 内のヘッダーのセルでも正しく動作します"
 
-#: ../../../CHANGELOG.md:1610
+#: ../../../CHANGELOG.md:1725
 msgid "Maintains backward compatibility for tables without cell spanning"
 msgstr "セルの結合がない表に対する後方互換を保っています"
 
-#: ../../../CHANGELOG.md:1611
+#: ../../../CHANGELOG.md:1726
 msgid ""
 "Created `_format_table_cell()` helper method for consistent cell "
 "formatting"
 msgstr "セルの形式をそろえるため、``_format_table_cell()`` ヘルパーメソッドを作成しました"
 
-#: ../../../CHANGELOG.md:1612
+#: ../../../CHANGELOG.md:1727
 msgid "Reads `morecols`/`morerows` attributes in `visit_entry()`"
 msgstr "``visit_entry()`` で ``morecols``/``morerows`` 属性を読み取ります"
 
-#: ../../../CHANGELOG.md:1613
+#: ../../../CHANGELOG.md:1728
 msgid "Extended cell storage to include `colspan` and `rowspan` fields"
 msgstr "セルの保存形式を拡張し、``colspan`` と ``rowspan`` のフィールドを加えました"
 
-#: ../../../CHANGELOG.md:1614
+#: ../../../CHANGELOG.md:1729
 msgid "Added 5 comprehensive test cases covering various spanning scenarios"
 msgstr "結合のさまざまな場合を網羅する5件のテストケースを追加しました"
 
-#: ../../../CHANGELOG.md:1616
+#: ../../../CHANGELOG.md:1731
 msgid "[0.3.0] - 2025-10-23"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1618
+#: ../../../CHANGELOG.md:1733
 msgid "Changed (Breaking)"
 msgstr "変更（破壊的変更）"
 
-#: ../../../CHANGELOG.md:1619
+#: ../../../CHANGELOG.md:1734
 msgid "**Package Rename**: `sphinxcontrib-typst` → `typsphinx`"
 msgstr "**パッケージの改名**: ``sphinxcontrib-typst`` → ``typsphinx``"
 
-#: ../../../CHANGELOG.md:1620
+#: ../../../CHANGELOG.md:1735
 msgid "Changed to a simpler and more unique name"
 msgstr "より簡潔で独自性のある名前に変更しました"
 
-#: ../../../CHANGELOG.md:1621
+#: ../../../CHANGELOG.md:1736
 msgid "Reflects the nature of this package as a builder"
 msgstr "ビルダーであるというこのパッケージの性質を反映しています"
 
-#: ../../../CHANGELOG.md:1622
+#: ../../../CHANGELOG.md:1737
 msgid "PyPI package name: `typsphinx`"
 msgstr "PyPIのパッケージ名：``typsphinx``"
 
-#: ../../../CHANGELOG.md:1623
+#: ../../../CHANGELOG.md:1738
 msgid "Python import: `import typsphinx`"
 msgstr "Pythonでのインポート：``import typsphinx``"
 
-#: ../../../CHANGELOG.md:1624
+#: ../../../CHANGELOG.md:1739
 msgid "Sphinx extension name: `extensions = ['typsphinx']`"
 msgstr "Sphinx拡張の名前：``extensions = ['typsphinx']``"
 
-#: ../../../CHANGELOG.md:1625
+#: ../../../CHANGELOG.md:1740
 msgid "Package structure: `sphinxcontrib/typst/` → `typsphinx/`"
 msgstr "パッケージの構造：``sphinxcontrib/typst/`` → ``typsphinx/``"
 
-#: ../../../CHANGELOG.md:1626
+#: ../../../CHANGELOG.md:1741
 msgid "**Migration steps**:"
 msgstr "**移行の手順**:"
 
-#: ../../../CHANGELOG.md:1627
+#: ../../../CHANGELOG.md:1742
 msgid "`pip uninstall sphinxcontrib-typst`"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1628
+#: ../../../CHANGELOG.md:1743
 msgid "`pip install typsphinx`"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1629
+#: ../../../CHANGELOG.md:1744
 msgid ""
 "Update `conf.py`: `extensions = ['sphinxcontrib.typst']` → `extensions = "
 "['typsphinx']`"
@@ -4131,37 +4393,37 @@ msgstr ""
 "``conf.py`` を更新します：``extensions = ['sphinxcontrib.typst']`` → "
 "``extensions = ['typsphinx']``"
 
-#: ../../../CHANGELOG.md:1631
+#: ../../../CHANGELOG.md:1746
 msgid "Rationale"
 msgstr "理由"
 
-#: ../../../CHANGELOG.md:1632
+#: ../../../CHANGELOG.md:1747
 msgid ""
 "`sphinxcontrib-*` namespace is traditionally for extensions that add "
 "directives or roles"
 msgstr "``sphinxcontrib-*`` という名前空間は、慣例的に、ディレクティブやロールを追加する拡張のためのものです"
 
-#: ../../../CHANGELOG.md:1633
+#: ../../../CHANGELOG.md:1748
 msgid ""
 "This package is primarily a builder (Sphinx→Typst conversion) and needs a"
 " more appropriate name"
 msgstr "このパッケージは主にビルダー（Sphinx→Typstの変換）であり、より適切な名前が必要です"
 
-#: ../../../CHANGELOG.md:1634
+#: ../../../CHANGELOG.md:1749
 msgid "Current low user base makes this the optimal timing for the change"
 msgstr "現在はユーザーが少ないため、変更するのに最適な時期です"
 
-#: ../../../CHANGELOG.md:1635
+#: ../../../CHANGELOG.md:1750
 msgid ""
 "Unique and memorable name that represents the integration of Typst and "
 "Sphinx"
 msgstr "TypstとSphinxの統合を表す、独自で覚えやすい名前です"
 
-#: ../../../CHANGELOG.md:1637
+#: ../../../CHANGELOG.md:1752
 msgid "[0.2.2] - 2025-10-23"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1640
+#: ../../../CHANGELOG.md:1755
 msgid ""
 "**Additional Code Block Options Support** "
 "([#31](https://github.com/YuSabo90002/typsphinx/issues/31))"
@@ -4169,41 +4431,41 @@ msgstr ""
 "**コードブロックのオプションへの追加対応** （`#31 "
 "<https://github.com/YuSabo90002/typsphinx/issues/31>`__）"
 
-#: ../../../CHANGELOG.md:1641
+#: ../../../CHANGELOG.md:1756
 msgid ""
 "Added support for `:lineno-start:` option to specify starting line number"
 " for code blocks"
 msgstr "コードブロックの開始行番号を指定する ``:lineno-start:`` オプションに対応しました"
 
-#: ../../../CHANGELOG.md:1642
+#: ../../../CHANGELOG.md:1757
 msgid ""
 "Added support for `:dedent:` option (handled automatically by Sphinx "
 "during parsing)"
 msgstr "``:dedent:`` オプションに対応しました（解析時にSphinxが自動的に処理します）"
 
-#: ../../../CHANGELOG.md:1643
+#: ../../../CHANGELOG.md:1758
 msgid ""
 "`:lineno-start:` works with codly's `start` parameter to display custom "
 "line numbers"
 msgstr "``:lineno-start:`` は、codlyの ``start`` パラメーターを使って独自の行番号を表示します"
 
-#: ../../../CHANGELOG.md:1644
+#: ../../../CHANGELOG.md:1759
 msgid ""
 "Both options work correctly in combination with existing options "
 "(`:linenos:`, `:emphasize-lines:`, etc.)"
 msgstr "どちらのオプションも、既存のオプション（``:linenos:``、``:emphasize-lines:`` など）と組み合わせて正しく動作します"
 
-#: ../../../CHANGELOG.md:1645
+#: ../../../CHANGELOG.md:1760
 msgid ""
 "typsphinx now supports 6 out of 8 standard code-block directive options "
 "(75%)"
 msgstr "typsphinxが、code-blockディレクティブの標準オプション8個のうち、6個（75%）に対応しました"
 
-#: ../../../CHANGELOG.md:1646
+#: ../../../CHANGELOG.md:1761
 msgid "Added 7 comprehensive test cases covering various scenarios"
 msgstr "さまざまな場合を網羅する7件のテストケースを追加しました"
 
-#: ../../../CHANGELOG.md:1648
+#: ../../../CHANGELOG.md:1763
 msgid ""
 "**Raw Directive Support** "
 "([#25](https://github.com/YuSabo90002/typsphinx/issues/25))"
@@ -4211,31 +4473,31 @@ msgstr ""
 "**rawディレクティブへの対応** （`#25 "
 "<https://github.com/YuSabo90002/typsphinx/issues/25>`__）"
 
-#: ../../../CHANGELOG.md:1649
+#: ../../../CHANGELOG.md:1764
 msgid "Added support for docutils `raw` directive (`.. raw:: typst`)"
 msgstr "docutilsの ``raw`` ディレクティブ（``.. raw:: typst``）に対応しました"
 
-#: ../../../CHANGELOG.md:1650
+#: ../../../CHANGELOG.md:1765
 msgid "Typst-specific content (`format='typst'`) is passed through to output"
 msgstr "Typst専用の内容（``format='typst'``）は、そのまま出力に渡されます"
 
-#: ../../../CHANGELOG.md:1651
+#: ../../../CHANGELOG.md:1766
 msgid "Other formats (html, latex, etc.) are skipped and logged"
 msgstr "他の形式（html、latexなど）は読み飛ばし、ログに記録します"
 
-#: ../../../CHANGELOG.md:1652
+#: ../../../CHANGELOG.md:1767
 msgid "Format name matching is case-insensitive"
 msgstr "形式名の大文字と小文字は区別しません"
 
-#: ../../../CHANGELOG.md:1653
+#: ../../../CHANGELOG.md:1768
 msgid "Implemented `visit_raw()` and `depart_raw()` methods in TypstTranslator"
 msgstr "TypstTranslatorに ``visit_raw()`` と ``depart_raw()`` メソッドを実装しました"
 
-#: ../../../CHANGELOG.md:1654
+#: ../../../CHANGELOG.md:1769
 msgid "Added 6 comprehensive test cases covering various scenarios"
 msgstr "さまざまな場合を網羅する6件のテストケースを追加しました"
 
-#: ../../../CHANGELOG.md:1657
+#: ../../../CHANGELOG.md:1772
 msgid ""
 "**Code Block Directive Options Support** "
 "([#20](https://github.com/YuSabo90002/typsphinx/issues/20))"
@@ -4243,13 +4505,13 @@ msgstr ""
 "**コードブロックのディレクティブオプションへの対応** （`#20 "
 "<https://github.com/YuSabo90002/typsphinx/issues/20>`__）"
 
-#: ../../../CHANGELOG.md:1658
+#: ../../../CHANGELOG.md:1773
 msgid ""
 "Fixed `:linenos:` option being ignored - now properly controls line "
 "number display in code blocks"
 msgstr "``:linenos:`` オプションが無視される問題を修正しました。コードブロックの行番号の表示を正しく制御できるようになりました"
 
-#: ../../../CHANGELOG.md:1659
+#: ../../../CHANGELOG.md:1774
 msgid ""
 "Fixed `:caption:` and `:name:` options causing \"unknown node type: "
 "container\" warnings"
@@ -4257,17 +4519,17 @@ msgstr ""
 "``:caption:`` と ``:name:`` オプションで「unknown node type: "
 "container」警告が出る問題を修正しました"
 
-#: ../../../CHANGELOG.md:1660
+#: ../../../CHANGELOG.md:1775
 msgid ""
 "Code blocks with `:caption:` now wrapped in `#figure()` with proper "
 "caption"
 msgstr "``:caption:`` 付きのコードブロックを、適切なキャプションとともに ``#figure()`` で包むようになりました"
 
-#: ../../../CHANGELOG.md:1661
+#: ../../../CHANGELOG.md:1776
 msgid "Code blocks with `:name:` now generate Typst labels for cross-referencing"
 msgstr "``:name:`` 付きのコードブロックで、相互参照用のTypstのラベルを生成するようになりました"
 
-#: ../../../CHANGELOG.md:1662
+#: ../../../CHANGELOG.md:1777
 msgid ""
 "Added `visit_container()` and `depart_container()` methods to handle "
 "Sphinx literal-block-wrapper containers"
@@ -4275,7 +4537,7 @@ msgstr ""
 "Sphinxのliteral-block-wrapperコンテナーを処理する ``visit_container()`` と "
 "``depart_container()`` メソッドを追加しました"
 
-#: ../../../CHANGELOG.md:1663
+#: ../../../CHANGELOG.md:1778
 msgid ""
 "Extended `visit_literal_block()` and `depart_literal_block()` to support "
 "caption and label generation"
@@ -4283,7 +4545,7 @@ msgstr ""
 "``visit_literal_block()`` と ``depart_literal_block()`` "
 "を拡張し、キャプションとラベルの生成に対応しました"
 
-#: ../../../CHANGELOG.md:1664
+#: ../../../CHANGELOG.md:1779
 msgid ""
 "Modified `visit_caption()` to skip caption text output for captioned code"
 " blocks (prevents duplication)"
@@ -4291,7 +4553,7 @@ msgstr ""
 "キャプション付きのコードブロックでは、キャプションのテキストを出力しないように ``visit_caption()`` "
 "を変更しました（重複を防ぐため）"
 
-#: ../../../CHANGELOG.md:1665
+#: ../../../CHANGELOG.md:1780
 msgid ""
 "Line numbers now disabled by default when `:linenos:` is not specified "
 "(via `#codly(number-format: none)`)"
@@ -4299,7 +4561,7 @@ msgstr ""
 "``:linenos:`` を指定しない場合、既定で行番号を表示しないようになりました（``#codly(number-format: "
 "none)`` による）"
 
-#: ../../../CHANGELOG.md:1666
+#: ../../../CHANGELOG.md:1781
 msgid ""
 "All four options (`:linenos:`, `:caption:`, `:name:`, `:emphasize-"
 "lines:`) now work correctly together"
@@ -4307,11 +4569,11 @@ msgstr ""
 "4つのオプション（``:linenos:``、``:caption:``、``:name:``、``:emphasize-"
 "lines:``）を組み合わせても、すべて正しく動作するようになりました"
 
-#: ../../../CHANGELOG.md:1667
+#: ../../../CHANGELOG.md:1782
 msgid "Added comprehensive test coverage for all code block option combinations"
 msgstr "コードブロックのオプションのすべての組み合わせを確認するテストを追加しました"
 
-#: ../../../CHANGELOG.md:1669
+#: ../../../CHANGELOG.md:1784
 msgid ""
 "**PDF Builder codly Import Missing** "
 "([#28](https://github.com/YuSabo90002/typsphinx/issues/28))"
@@ -4319,17 +4581,17 @@ msgstr ""
 "**PDFビルダーでのcodlyのインポートの欠落** （`#28 "
 "<https://github.com/YuSabo90002/typsphinx/issues/28>`__）"
 
-#: ../../../CHANGELOG.md:1670
+#: ../../../CHANGELOG.md:1785
 msgid "Fixed `typstpdf` builder failing with \"unknown variable: codly\" error"
 msgstr "``typstpdf`` ビルダーが「unknown variable: codly」エラーで失敗する問題を修正しました"
 
-#: ../../../CHANGELOG.md:1671
+#: ../../../CHANGELOG.md:1786
 msgid ""
 "Added codly package imports to document-level essential imports in "
 "`template_engine.py`"
 msgstr "``template_engine.py`` で、文書単位の必須インポートにcodlyのパッケージのインポートを追加しました"
 
-#: ../../../CHANGELOG.md:1672
+#: ../../../CHANGELOG.md:1787
 msgid ""
 "Document files now include `#import \"@preview/codly:1.3.0\": *` and "
 "`#import \"@preview/codly-languages:0.1.1\": *`"
@@ -4337,19 +4599,19 @@ msgstr ""
 "文書のファイルに ``#import \"@preview/codly:1.3.0\": *`` と ``#import \"@preview"
 "/codly-languages:0.1.1\": *`` が含まれるようになりました"
 
-#: ../../../CHANGELOG.md:1673
+#: ../../../CHANGELOG.md:1788
 msgid ""
 "Enables PDF generation for documents with code blocks (prerequisite for "
 "Issue #20)"
 msgstr "コードブロックを含む文書でPDFを生成できるようになります（Issue #20の前提条件）"
 
-#: ../../../CHANGELOG.md:1674
+#: ../../../CHANGELOG.md:1789
 msgid ""
 "No breaking changes - only adds imports alongside existing mitex/gentle-"
 "clues imports"
 msgstr "破壊的変更はありません。既存のmitexとgentle-cluesのインポートに、インポートを追加するだけです"
 
-#: ../../../CHANGELOG.md:1677
+#: ../../../CHANGELOG.md:1792
 msgid ""
 "**README Math Example Fix** "
 "([#33](https://github.com/YuSabo90002/typsphinx/pull/33))"
@@ -4357,57 +4619,57 @@ msgstr ""
 "**READMEの数式の例の修正** （`#33 "
 "<https://github.com/YuSabo90002/typsphinx/pull/33>`__）"
 
-#: ../../../CHANGELOG.md:1678
+#: ../../../CHANGELOG.md:1793
 msgid "Fixed incorrect double-escaped backslashes in math directive example"
 msgstr "mathディレクティブの例で、バックスラッシュが誤って二重にエスケープされていた問題を修正しました"
 
-#: ../../../CHANGELOG.md:1679
+#: ../../../CHANGELOG.md:1794
 msgid "Changed `\\\\int` to `\\int` for correct reStructuredText syntax"
 msgstr "正しいreStructuredTextの構文になるように、``\\\\int`` を ``\\int`` に変更しました"
 
-#: ../../../CHANGELOG.md:1680
+#: ../../../CHANGELOG.md:1795
 msgid "Helps users write proper reStructuredText files"
 msgstr "ユーザーが正しいreStructuredTextファイルを書くのに役立ちます"
 
-#: ../../../CHANGELOG.md:1682
+#: ../../../CHANGELOG.md:1797
 msgid "[0.2.1] - 2025-10-18"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1685
+#: ../../../CHANGELOG.md:1800
 msgid ""
 "**Table Content Duplication** "
 "([#19](https://github.com/YuSabo90002/typsphinx/issues/19))"
 msgstr "**表の内容の重複** （`#19 <https://github.com/YuSabo90002/typsphinx/issues/19>`__）"
 
-#: ../../../CHANGELOG.md:1686
+#: ../../../CHANGELOG.md:1801
 msgid ""
 "Fixed duplicate table content in Typst output where cell content appeared"
 " both as plain text and inside `#table()` structure"
 msgstr "Typstの出力で、セルの内容が通常のテキストと ``#table()`` 構造の両方に現れ、表の内容が重複する問題を修正しました"
 
-#: ../../../CHANGELOG.md:1687
+#: ../../../CHANGELOG.md:1802
 msgid ""
 "Affects all reStructuredText table formats: list-table, grid table, "
 "simple table, csv-table"
 msgstr "reStructuredTextの表のすべての形式に影響します：list-table、グリッドテーブル、シンプルテーブル、csv-table"
 
-#: ../../../CHANGELOG.md:1688
+#: ../../../CHANGELOG.md:1803
 msgid ""
 "Modified `add_text()` method to route text to `table_cell_content` when "
 "inside table cells"
 msgstr "表セルの中では、テキストを ``table_cell_content`` に送るように ``add_text()`` メソッドを変更しました"
 
-#: ../../../CHANGELOG.md:1689
+#: ../../../CHANGELOG.md:1804
 msgid ""
 "Modified `depart_table()` to use `self.body.append()` directly for table "
 "structure output"
 msgstr "表の構造の出力に ``self.body.append()`` を直接使うように ``depart_table()`` を変更しました"
 
-#: ../../../CHANGELOG.md:1690
+#: ../../../CHANGELOG.md:1805
 msgid "Added comprehensive test coverage for all table formats"
 msgstr "表のすべての形式を確認するテストを追加しました"
 
-#: ../../../CHANGELOG.md:1692
+#: ../../../CHANGELOG.md:1807
 msgid ""
 "**RST Comments Rendered as Plain Text** "
 "([#21](https://github.com/YuSabo90002/typsphinx/issues/21))"
@@ -4415,35 +4677,35 @@ msgstr ""
 "**RSTのコメントが通常のテキストとして描画される問題** （`#21 "
 "<https://github.com/YuSabo90002/typsphinx/issues/21>`__）"
 
-#: ../../../CHANGELOG.md:1693
+#: ../../../CHANGELOG.md:1808
 msgid "Fixed reStructuredText comments appearing as plain text in Typst output"
 msgstr "reStructuredTextのコメントが、Typstの出力に通常のテキストとして現れる問題を修正しました"
 
-#: ../../../CHANGELOG.md:1694
+#: ../../../CHANGELOG.md:1809
 msgid ""
 "Comments (lines starting with `..`) are now properly skipped during "
 "conversion"
 msgstr "変換時に、コメント（``..`` で始まる行）を正しく読み飛ばすようになりました"
 
-#: ../../../CHANGELOG.md:1695
+#: ../../../CHANGELOG.md:1810
 msgid "Resolved \"unknown node type: comment\" warning messages"
 msgstr "「unknown node type: comment」という警告メッセージを解消しました"
 
-#: ../../../CHANGELOG.md:1696
+#: ../../../CHANGELOG.md:1811
 msgid "Added `visit_comment()` and `depart_comment()` methods to TypstTranslator"
 msgstr "TypstTranslatorに ``visit_comment()`` と ``depart_comment()`` メソッドを追加しました"
 
-#: ../../../CHANGELOG.md:1697
+#: ../../../CHANGELOG.md:1812
 msgid ""
 "Comments are completely omitted from output as intended for source-level "
 "documentation"
 msgstr "コメントは、ソース内の説明という本来の役割どおり、出力から完全に除かれます"
 
-#: ../../../CHANGELOG.md:1699
+#: ../../../CHANGELOG.md:1814
 msgid "[0.2.0] - 2025-10-16"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1703
+#: ../../../CHANGELOG.md:1818
 msgid ""
 "**Issue #5**: Fixed nested toctree relative path issues in `#include()` "
 "directives (PR #14)"
@@ -4451,374 +4713,374 @@ msgstr ""
 "**Issue #5**: ``#include()`` ディレクティブで、入れ子のtoctreeの相対パスが正しくない問題を修正しました（PR "
 "#14）"
 
-#: ../../../CHANGELOG.md:1704
+#: ../../../CHANGELOG.md:1819
 msgid "Corrected relative path calculation for nested toctree structures"
 msgstr "入れ子のtoctree構造での相対パスの計算を訂正しました"
 
-#: ../../../CHANGELOG.md:1705
+#: ../../../CHANGELOG.md:1820
 msgid "Added comprehensive debug logging for path resolution"
 msgstr "パスの解決について、詳しいデバッグログを追加しました"
 
-#: ../../../CHANGELOG.md:1706
+#: ../../../CHANGELOG.md:1821
 msgid "Added E2E Typst compilation tests and integration tests"
 msgstr "Typstのコンパイルまで行うE2Eテストと、統合テストを追加しました"
 
-#: ../../../CHANGELOG.md:1707
+#: ../../../CHANGELOG.md:1822
 msgid "Improved code coverage to 94%"
 msgstr "コードカバレッジを94%に高めました"
 
-#: ../../../CHANGELOG.md:1709
+#: ../../../CHANGELOG.md:1824
 msgid "**Issue #10**: Fixed typstpdf builder auto-discovery (PR #12)"
 msgstr "**Issue #10**: typstpdfビルダーの自動検出を修正しました（PR #12）"
 
-#: ../../../CHANGELOG.md:1710
+#: ../../../CHANGELOG.md:1825
 msgid ""
 "Registered `typstpdf` builder in `entry_points` for automatic Sphinx "
 "discovery"
 msgstr "Sphinxが自動で検出できるように、``typstpdf`` ビルダーを ``entry_points`` に登録しました"
 
-#: ../../../CHANGELOG.md:1711
+#: ../../../CHANGELOG.md:1826
 msgid "Updated documentation to reflect optional extension registration"
 msgstr "拡張の登録が任意であることを反映して、ドキュメントを更新しました"
 
-#: ../../../CHANGELOG.md:1712
+#: ../../../CHANGELOG.md:1827
 msgid "Added test coverage for typstpdf entry point"
 msgstr "typstpdfのエントリポイントのテストを追加しました"
 
-#: ../../../CHANGELOG.md:1714
+#: ../../../CHANGELOG.md:1829
 msgid "Improved"
 msgstr "改善"
 
-#: ../../../CHANGELOG.md:1716
+#: ../../../CHANGELOG.md:1831
 msgid "**Issue #7**: Simplified toctree output format (PR #15)"
 msgstr "**Issue #7**: toctreeの出力形式を簡潔にしました（PR #15）"
 
-#: ../../../CHANGELOG.md:1717
+#: ../../../CHANGELOG.md:1832
 msgid "Changed from multiple `#block(breakable: true)[]` to single content block"
 msgstr "複数の ``#block(breakable: true)[]`` から、1つのコンテンツブロックに変更しました"
 
-#: ../../../CHANGELOG.md:1718
+#: ../../../CHANGELOG.md:1833
 msgid "Improved readability and maintainability of generated Typst code"
 msgstr "生成されるTypstのコードが、読みやすく保守しやすくなりました"
 
-#: ../../../CHANGELOG.md:1719
+#: ../../../CHANGELOG.md:1834
 msgid "Resolved lint and format errors in test files"
 msgstr "テストファイルのlintと整形のエラーを解消しました"
 
-#: ../../../CHANGELOG.md:1723
+#: ../../../CHANGELOG.md:1838
 msgid ""
 "**Issue #6**: Documented custom node support using Sphinx standard API "
 "(PR #16)"
 msgstr "**Issue #6**: Sphinxの標準APIを使った独自ノードへの対応をドキュメントに記載しました（PR #16）"
 
-#: ../../../CHANGELOG.md:1724
+#: ../../../CHANGELOG.md:1839
 msgid "Added \"Working with Third-Party Extensions\" section to README.md"
 msgstr "README.mdに「Working with Third-Party Extensions」セクションを追加しました"
 
-#: ../../../CHANGELOG.md:1725
+#: ../../../CHANGELOG.md:1840
 msgid "Documented usage of Sphinx's standard `app.add_node()` API"
 msgstr "Sphinxの標準API ``app.add_node()`` の使い方をドキュメントに記載しました"
 
-#: ../../../CHANGELOG.md:1726
+#: ../../../CHANGELOG.md:1841
 msgid "Provided practical example with sphinxcontrib-mermaid integration"
 msgstr "sphinxcontrib-mermaidと連携する実用的な例を示しました"
 
-#: ../../../CHANGELOG.md:1727
+#: ../../../CHANGELOG.md:1842
 msgid ""
 "Clarified that NodeHandlerRegistry is unnecessary - Sphinx already "
 "provides this functionality"
 msgstr "NodeHandlerRegistryが不要であることを明記しました。Sphinxがすでにこの機能を提供しています"
 
-#: ../../../CHANGELOG.md:1728
+#: ../../../CHANGELOG.md:1843
 msgid ""
 "**Requirement 11 is now complete**: Custom node support via Sphinx's "
 "standard extension mechanism"
 msgstr "**要件11が完了しました**: Sphinxの標準の拡張の仕組みによる独自ノードへの対応"
 
-#: ../../../CHANGELOG.md:1730
+#: ../../../CHANGELOG.md:1845
 msgid "**Issue #8**: Added acknowledgment for AI-assisted development (PR #9)"
 msgstr "**Issue #8**: AIを利用した開発についての謝辞を追加しました（PR #9）"
 
-#: ../../../CHANGELOG.md:1731
+#: ../../../CHANGELOG.md:1846
 msgid ""
 "Added Claude Code and Kiro-style Spec-Driven Development to "
 "acknowledgments"
 msgstr "謝辞に、Claude CodeとKiro形式の仕様駆動開発（Spec-Driven Development）を追加しました"
 
-#: ../../../CHANGELOG.md:1733
+#: ../../../CHANGELOG.md:1848
 msgid "**PR #11**: Improved CLAUDE.md with repository information and guidelines"
 msgstr "**PR #11**: CLAUDE.mdにリポジトリの情報と指針を加えて改善しました"
 
-#: ../../../CHANGELOG.md:1734
+#: ../../../CHANGELOG.md:1849
 msgid "Added repository owner and URL information"
 msgstr "リポジトリの所有者とURLの情報を追加しました"
 
-#: ../../../CHANGELOG.md:1735
+#: ../../../CHANGELOG.md:1850
 msgid "Added language guidelines for GitHub interactions"
 msgstr "GitHubでのやり取りに使う言語の指針を追加しました"
 
-#: ../../../CHANGELOG.md:1736
+#: ../../../CHANGELOG.md:1851
 msgid "Added issue template references"
 msgstr "issueテンプレートへの参照を追加しました"
 
-#: ../../../CHANGELOG.md:1738 ../../../CHANGELOG.md:1920
+#: ../../../CHANGELOG.md:1853 ../../../CHANGELOG.md:2035
 msgid "Dependencies"
 msgstr "依存関係"
 
-#: ../../../CHANGELOG.md:1740
+#: ../../../CHANGELOG.md:1855
 msgid "**Dependabot updates**:"
 msgstr "**Dependabotによる更新**:"
 
-#: ../../../CHANGELOG.md:1741
+#: ../../../CHANGELOG.md:1856
 msgid "Bump astral-sh/setup-uv from 4 to 7 (PR #1)"
 msgstr "astral-sh/setup-uvを4から7に更新（PR #1）"
 
-#: ../../../CHANGELOG.md:1742
+#: ../../../CHANGELOG.md:1857
 msgid "Bump actions/checkout from 4 to 5 (PR #2)"
 msgstr "actions/checkoutを4から5に更新（PR #2）"
 
-#: ../../../CHANGELOG.md:1743
+#: ../../../CHANGELOG.md:1858
 msgid "Bump codecov/codecov-action from 4 to 5 (PR #3)"
 msgstr "codecov/codecov-actionを4から5に更新（PR #3）"
 
-#: ../../../CHANGELOG.md:1745
+#: ../../../CHANGELOG.md:1860
 msgid "Requirements Status"
 msgstr "要件の状況"
 
-#: ../../../CHANGELOG.md:1747
+#: ../../../CHANGELOG.md:1862
 msgid "**All 13 requirements now fully implemented**:"
 msgstr "**13件の要件すべての実装が完了しました**:"
 
-#: ../../../CHANGELOG.md:1748 ../../../CHANGELOG.md:1904
+#: ../../../CHANGELOG.md:1863 ../../../CHANGELOG.md:2019
 msgid "Requirement 1: Sphinx Builder Integration (100%)"
 msgstr "要件1：Sphinxビルダーの統合（100%）"
 
-#: ../../../CHANGELOG.md:1749 ../../../CHANGELOG.md:1905
+#: ../../../CHANGELOG.md:1864 ../../../CHANGELOG.md:2020
 msgid "Requirement 2: Doctree to Typst Conversion (100%)"
 msgstr "要件2：doctreeからTypstへの変換（100%）"
 
-#: ../../../CHANGELOG.md:1750 ../../../CHANGELOG.md:1906
+#: ../../../CHANGELOG.md:1865 ../../../CHANGELOG.md:2021
 msgid "Requirement 3: Cross-References and Links (100%)"
 msgstr "要件3：相互参照とリンク（100%）"
 
-#: ../../../CHANGELOG.md:1751 ../../../CHANGELOG.md:1907
+#: ../../../CHANGELOG.md:1866 ../../../CHANGELOG.md:2022
 msgid "Requirement 4: Math Support (mitex) (100%)"
 msgstr "要件4：数式への対応（mitex）（100%）"
 
-#: ../../../CHANGELOG.md:1752 ../../../CHANGELOG.md:1908
+#: ../../../CHANGELOG.md:1867 ../../../CHANGELOG.md:2023
 msgid "Requirement 5: Typst Native Math (100%)"
 msgstr "要件5：Typstネイティブの数式（100%）"
 
-#: ../../../CHANGELOG.md:1753 ../../../CHANGELOG.md:1909
+#: ../../../CHANGELOG.md:1868 ../../../CHANGELOG.md:2024
 msgid "Requirement 6: Figures and Tables (100%)"
 msgstr "要件6：図と表（100%）"
 
-#: ../../../CHANGELOG.md:1754 ../../../CHANGELOG.md:1910
+#: ../../../CHANGELOG.md:1869 ../../../CHANGELOG.md:2025
 msgid "Requirement 7: Code Highlighting (100%)"
 msgstr "要件7：コードのハイライト（100%）"
 
-#: ../../../CHANGELOG.md:1755 ../../../CHANGELOG.md:1911
+#: ../../../CHANGELOG.md:1870 ../../../CHANGELOG.md:2026
 msgid "Requirement 8: Templates and Customization (100%)"
 msgstr "要件8：テンプレートとカスタマイズ（100%）"
 
-#: ../../../CHANGELOG.md:1756 ../../../CHANGELOG.md:1912
+#: ../../../CHANGELOG.md:1871 ../../../CHANGELOG.md:2027
 msgid "Requirement 9: Self-Contained PDF Generation (100%)"
 msgstr "要件9：外部ツールに依存しないPDF生成（100%）"
 
-#: ../../../CHANGELOG.md:1757 ../../../CHANGELOG.md:1913
+#: ../../../CHANGELOG.md:1872 ../../../CHANGELOG.md:2028
 msgid "Requirement 10: Error Handling and Logging (100%)"
 msgstr "要件10：エラー処理とログ出力（100%）"
 
-#: ../../../CHANGELOG.md:1758
+#: ../../../CHANGELOG.md:1873
 msgid "Requirement 11: Extensibility and Plugin Support (100%) - **Now complete**"
 msgstr "要件11：拡張性とプラグインへの対応（100%）。**今回完了**"
 
-#: ../../../CHANGELOG.md:1759 ../../../CHANGELOG.md:1915
+#: ../../../CHANGELOG.md:1874 ../../../CHANGELOG.md:2030
 msgid "Requirement 12: Testing and Documentation (100%)"
 msgstr "要件12：テストとドキュメント（100%）"
 
-#: ../../../CHANGELOG.md:1760 ../../../CHANGELOG.md:1916
+#: ../../../CHANGELOG.md:1875 ../../../CHANGELOG.md:2031
 msgid "Requirement 13: Multi-Document Integration (100%)"
 msgstr "要件13：複数の文書の統合（100%）"
 
-#: ../../../CHANGELOG.md:1762
+#: ../../../CHANGELOG.md:1877
 msgid "Testing"
 msgstr "テスト"
 
-#: ../../../CHANGELOG.md:1764
+#: ../../../CHANGELOG.md:1879
 #, python-format
 msgid "**317 tests** with **94% code coverage**"
 msgstr "**317件のテスト**、**コードカバレッジ94%**"
 
-#: ../../../CHANGELOG.md:1765
+#: ../../../CHANGELOG.md:1880
 msgid "All tests passing across Python 3.9, 3.10, 3.11, 3.12"
 msgstr "Python 3.9、3.10、3.11、3.12のすべてでテストに合格"
 
-#: ../../../CHANGELOG.md:1766
+#: ../../../CHANGELOG.md:1881
 msgid "CI/CD pipeline validated on Linux, macOS, Windows"
 msgstr "CI/CDパイプラインをLinux、macOS、Windowsで検証済み"
 
-#: ../../../CHANGELOG.md:1770
+#: ../../../CHANGELOG.md:1885
 msgid "[0.1.0b1] - 2025-10-13"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1774
+#: ../../../CHANGELOG.md:1889
 msgid "Core Features"
 msgstr "主な機能"
 
-#: ../../../CHANGELOG.md:1775
+#: ../../../CHANGELOG.md:1890
 msgid "**Sphinx Builder Integration** (Requirement 1)"
 msgstr "**Sphinxビルダーの統合** （要件1）"
 
-#: ../../../CHANGELOG.md:1776
+#: ../../../CHANGELOG.md:1891
 msgid "TypstBuilder registered as standard Sphinx builder"
 msgstr "TypstBuilderを標準のSphinxビルダーとして登録"
 
-#: ../../../CHANGELOG.md:1777
+#: ../../../CHANGELOG.md:1892
 msgid ""
 "Entry point automatic discovery: `sphinx.builders` → `typst = "
 "\"sphinxcontrib.typst\"`"
 msgstr "エントリポイントによる自動検出：``sphinx.builders`` → ``typst = \"sphinxcontrib.typst\"``"
 
-#: ../../../CHANGELOG.md:1778
+#: ../../../CHANGELOG.md:1893
 msgid "Command: `sphinx-build -b typst` and `sphinx-build -b typstpdf`"
 msgstr "コマンド：``sphinx-build -b typst`` と ``sphinx-build -b typstpdf``"
 
-#: ../../../CHANGELOG.md:1780
+#: ../../../CHANGELOG.md:1895
 msgid "**Doctree to Typst Conversion** (Requirement 2)"
 msgstr "**doctreeからTypstへの変換** （要件2）"
 
-#: ../../../CHANGELOG.md:1781
+#: ../../../CHANGELOG.md:1896
 msgid "TypstWriter and TypstTranslator for node conversion"
 msgstr "ノードを変換するTypstWriterとTypstTranslator"
 
-#: ../../../CHANGELOG.md:1782
+#: ../../../CHANGELOG.md:1897
 msgid "Support for 70+ standard docutils nodes + 14+ Sphinx addnodes"
 msgstr "docutilsの標準ノード70種類以上と、Sphinxのaddnodes 14種類以上に対応"
 
-#: ../../../CHANGELOG.md:1783
+#: ../../../CHANGELOG.md:1898
 msgid "Document structure: sections, paragraphs, lists, tables"
 msgstr "文書の構造：セクション、段落、リスト、表"
 
-#: ../../../CHANGELOG.md:1784
+#: ../../../CHANGELOG.md:1899
 msgid "Inline elements: emphasis, strong, literal, subscript, superscript"
 msgstr "インライン要素：強調、太字、リテラル、下付き文字、上付き文字"
 
-#: ../../../CHANGELOG.md:1785
+#: ../../../CHANGELOG.md:1900
 msgid "Admonitions via gentle-clues (`@preview/gentle-clues:1.2.0`):"
 msgstr "gentle-cluesによる注意書き（``@preview/gentle-clues:1.2.0``）："
 
-#: ../../../CHANGELOG.md:1786
+#: ../../../CHANGELOG.md:1901
 msgid "`note` → `#info[]`"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1787
+#: ../../../CHANGELOG.md:1902
 msgid "`warning`/`caution` → `#warning[]`"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1788
+#: ../../../CHANGELOG.md:1903
 msgid "`tip` → `#tip[]`"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1789
+#: ../../../CHANGELOG.md:1904
 msgid "`important` → `#warning(title: \"Important\")[]`"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1790
+#: ../../../CHANGELOG.md:1905
 msgid "`seealso` → `#info(title: \"See Also\")[]`"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1792
+#: ../../../CHANGELOG.md:1907
 msgid "**Cross-References and Links** (Requirement 3)"
 msgstr "**相互参照とリンク** （要件3）"
 
-#: ../../../CHANGELOG.md:1793
+#: ../../../CHANGELOG.md:1908
 msgid "`nodes.reference` → `#link(url)[text]`"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1794
+#: ../../../CHANGELOG.md:1909
 msgid "`nodes.target` → `<label>`"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1795
+#: ../../../CHANGELOG.md:1910
 msgid "`addnodes.pending_xref` → `#link(<label>)[text]` or `#ref(<label>)`"
 msgstr "``addnodes.pending_xref`` → ``#link(<label>)[text]`` または ``#ref(<label>)``"
 
-#: ../../../CHANGELOG.md:1796
+#: ../../../CHANGELOG.md:1911
 msgid "Document and figure cross-references with `numref`"
 msgstr "文書への相互参照と、``numref`` による図への相互参照"
 
-#: ../../../CHANGELOG.md:1797
+#: ../../../CHANGELOG.md:1912
 msgid "Inline references (`nodes.inline` with `xref` class)"
 msgstr "インラインの参照（``xref`` クラスを持つ ``nodes.inline``）"
 
-#: ../../../CHANGELOG.md:1799
+#: ../../../CHANGELOG.md:1914
 msgid "**Mathematical Expressions** (Requirements 4 & 5)"
 msgstr "**数式** （要件4と5）"
 
-#: ../../../CHANGELOG.md:1800
+#: ../../../CHANGELOG.md:1915
 msgid "**LaTeX math via mitex** (`@preview/mitex:0.2.4`):"
 msgstr "**mitexによるLaTeX数式** （``@preview/mitex:0.2.4``）："
 
-#: ../../../CHANGELOG.md:1801
+#: ../../../CHANGELOG.md:1916
 msgid "Block math: ``#mitex(`...`)``"
 msgstr "ブロック数式：``#mitex(`...`)``"
 
-#: ../../../CHANGELOG.md:1802
+#: ../../../CHANGELOG.md:1917
 msgid "Inline math: ``#mi(`...`)``"
 msgstr "インライン数式：``#mi(`...`)``"
 
-#: ../../../CHANGELOG.md:1803
+#: ../../../CHANGELOG.md:1918
 msgid "Supports LaTeX commands, environments, user-defined macros"
 msgstr "LaTeXのコマンド、環境、ユーザー定義マクロに対応"
 
-#: ../../../CHANGELOG.md:1804
+#: ../../../CHANGELOG.md:1919
 msgid "**Native Typst math**:"
 msgstr "**Typstネイティブの数式**:"
 
-#: ../../../CHANGELOG.md:1805
+#: ../../../CHANGELOG.md:1920
 msgid "Block: `$ ... $` with labeled equations"
 msgstr "ブロック：``$ ... $`` （ラベル付きの数式に対応）"
 
-#: ../../../CHANGELOG.md:1806
+#: ../../../CHANGELOG.md:1921
 msgid "Inline: `$...$`"
 msgstr "インライン：``$...$``"
 
-#: ../../../CHANGELOG.md:1807
+#: ../../../CHANGELOG.md:1922
 msgid "Typst-specific functions: `cal()`, `bb()`, `subset.eq`, etc."
 msgstr "Typst固有の関数：``cal()``、``bb()``、``subset.eq`` など"
 
-#: ../../../CHANGELOG.md:1808
+#: ../../../CHANGELOG.md:1923
 msgid ""
 "**Fallback mode**: Basic LaTeX→Typst conversion when `typst_use_mitex = "
 "False`"
 msgstr "**フォールバックモード**: ``typst_use_mitex = False`` の場合の、LaTeXからTypstへの基本的な変換"
 
-#: ../../../CHANGELOG.md:1810
+#: ../../../CHANGELOG.md:1925
 msgid "**Images and Figures** (Requirement 6)"
 msgstr "**画像と図** （要件6）"
 
-#: ../../../CHANGELOG.md:1811
+#: ../../../CHANGELOG.md:1926
 msgid "`nodes.image` → `#image(\"path\")`"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1812
+#: ../../../CHANGELOG.md:1927
 msgid "`nodes.figure` → `#figure()` with captions"
 msgstr "``nodes.figure`` → キャプション付きの ``#figure()``"
 
-#: ../../../CHANGELOG.md:1813
+#: ../../../CHANGELOG.md:1928
 msgid "`nodes.table` → `#table()` with headers and rows"
 msgstr "``nodes.table`` → ヘッダーと行を持つ ``#table()``"
 
-#: ../../../CHANGELOG.md:1814
+#: ../../../CHANGELOG.md:1929
 msgid "Figure/table labels and cross-references"
 msgstr "図と表のラベルと相互参照"
 
-#: ../../../CHANGELOG.md:1816
+#: ../../../CHANGELOG.md:1931
 msgid "**Code Highlighting** (Requirement 7)"
 msgstr "**コードのハイライト** （要件7）"
 
-#: ../../../CHANGELOG.md:1817
+#: ../../../CHANGELOG.md:1932
 msgid ""
 "**Codly integration** (`@preview/codly:1.3.0` + `@preview/codly-"
 "languages:0.1.1`):"
@@ -4826,380 +5088,380 @@ msgstr ""
 "**codlyの統合** （``@preview/codly:1.3.0`` + ``@preview/codly-"
 "languages:0.1.1``）："
 
-#: ../../../CHANGELOG.md:1818
+#: ../../../CHANGELOG.md:1933
 msgid "Automatic line numbering for all code blocks"
 msgstr "すべてのコードブロックへの自動的な行番号付け"
 
-#: ../../../CHANGELOG.md:1819
+#: ../../../CHANGELOG.md:1934
 msgid "Syntax highlighting for 50+ languages"
 msgstr "50以上の言語のシンタックスハイライト"
 
-#: ../../../CHANGELOG.md:1820
+#: ../../../CHANGELOG.md:1935
 msgid "Highlight specific lines via `#codly-range(highlight: (...))`"
 msgstr "``#codly-range(highlight: (...))`` による特定の行の強調"
 
-#: ../../../CHANGELOG.md:1821
+#: ../../../CHANGELOG.md:1936
 msgid "Language-specific icons and colors"
 msgstr "言語ごとのアイコンと色"
 
-#: ../../../CHANGELOG.md:1823
+#: ../../../CHANGELOG.md:1938
 msgid "**Template System** (Requirement 8)"
 msgstr "**テンプレートの仕組み** （要件8）"
 
-#: ../../../CHANGELOG.md:1824
+#: ../../../CHANGELOG.md:1939
 msgid "TemplateEngine for Typst template management"
 msgstr "Typstのテンプレートを管理するTemplateEngine"
 
-#: ../../../CHANGELOG.md:1825
+#: ../../../CHANGELOG.md:1940
 msgid "Default template with project metadata integration"
 msgstr "プロジェクトのメタデータを組み込んだ既定のテンプレート"
 
-#: ../../../CHANGELOG.md:1826
+#: ../../../CHANGELOG.md:1941
 msgid "Custom template support via `typst_template` config"
 msgstr "``typst_template`` 設定によるカスタムテンプレートへの対応"
 
-#: ../../../CHANGELOG.md:1827
+#: ../../../CHANGELOG.md:1942
 msgid "Template parameter mapping: `typst_template_mapping`"
 msgstr "テンプレートのパラメーターの対応付け：``typst_template_mapping``"
 
-#: ../../../CHANGELOG.md:1828
+#: ../../../CHANGELOG.md:1943
 msgid "Sphinx metadata → template parameters (title, authors, date, etc.)"
 msgstr "Sphinxのメタデータ → テンプレートのパラメーター（タイトル、著者、日付など）"
 
-#: ../../../CHANGELOG.md:1829
+#: ../../../CHANGELOG.md:1944
 msgid "Support for Typst Universe packages"
 msgstr "Typst Universeのパッケージへの対応"
 
-#: ../../../CHANGELOG.md:1831
+#: ../../../CHANGELOG.md:1946
 msgid "**Self-Contained PDF Generation** (Requirement 9)"
 msgstr "**外部ツールに依存しないPDF生成** （要件9）"
 
-#: ../../../CHANGELOG.md:1832
+#: ../../../CHANGELOG.md:1947
 msgid "TypstPDFBuilder using typst-py (PyPI: `typst>=0.11.1`)"
 msgstr "typst-py（PyPI：``typst>=0.11.1``）を使うTypstPDFBuilder"
 
-#: ../../../CHANGELOG.md:1833
+#: ../../../CHANGELOG.md:1948
 msgid "No external Typst CLI required"
 msgstr "外部のTypst CLIは不要"
 
-#: ../../../CHANGELOG.md:1834
+#: ../../../CHANGELOG.md:1949
 msgid "Command: `sphinx-build -b typstpdf`"
 msgstr "コマンド：``sphinx-build -b typstpdf``"
 
-#: ../../../CHANGELOG.md:1835
+#: ../../../CHANGELOG.md:1950
 msgid "Automatic .typ → .pdf conversion"
 msgstr ".typから.pdfへの自動変換"
 
-#: ../../../CHANGELOG.md:1836
+#: ../../../CHANGELOG.md:1951
 msgid "Platform support: Linux, macOS, Windows"
 msgstr "対応プラットフォーム：Linux、macOS、Windows"
 
-#: ../../../CHANGELOG.md:1838
+#: ../../../CHANGELOG.md:1953
 msgid "**Error Handling and Logging** (Requirement 10)"
 msgstr "**エラー処理とログ出力** （要件10）"
 
-#: ../../../CHANGELOG.md:1839
+#: ../../../CHANGELOG.md:1954
 msgid "Sphinx logger integration with warning/error levels"
 msgstr "警告とエラーのレベルに対応した、Sphinxのロガーとの統合"
 
-#: ../../../CHANGELOG.md:1840
+#: ../../../CHANGELOG.md:1955
 msgid "Unknown node fallback with warnings"
 msgstr "未知のノードに対する、警告付きのフォールバック"
 
-#: ../../../CHANGELOG.md:1841
+#: ../../../CHANGELOG.md:1956
 msgid "Template/resource error handling"
 msgstr "テンプレートとリソースのエラー処理"
 
-#: ../../../CHANGELOG.md:1842
+#: ../../../CHANGELOG.md:1957
 msgid "PDF compilation error reporting (`TypstCompilationError`)"
 msgstr "PDFのコンパイルエラーの報告（``TypstCompilationError``）"
 
-#: ../../../CHANGELOG.md:1844
+#: ../../../CHANGELOG.md:1959
 msgid "**Multi-Document Integration** (Requirement 13)"
 msgstr "**複数の文書の統合** （要件13）"
 
-#: ../../../CHANGELOG.md:1845
+#: ../../../CHANGELOG.md:1960
 msgid "Each .rst → independent .typ file"
 msgstr "各.rst → 独立した.typファイル"
 
-#: ../../../CHANGELOG.md:1846
+#: ../../../CHANGELOG.md:1961
 msgid "`toctree` → `#include()` directives"
 msgstr "``toctree`` → ``#include()`` ディレクティブ"
 
-#: ../../../CHANGELOG.md:1847
+#: ../../../CHANGELOG.md:1962
 msgid "Heading level adjustment: `#set heading(offset: 1)`"
 msgstr "見出しレベルの調整：``#set heading(offset: 1)``"
 
-#: ../../../CHANGELOG.md:1848
+#: ../../../CHANGELOG.md:1963
 msgid "`#outline()` managed in templates (not in document body)"
 msgstr "``#outline()`` はテンプレートで管理（文書の本体には含めない）"
 
-#: ../../../CHANGELOG.md:1849
+#: ../../../CHANGELOG.md:1964
 msgid "Toctree options → template parameters:"
 msgstr "toctreeのオプション → テンプレートのパラメーター："
 
-#: ../../../CHANGELOG.md:1850
+#: ../../../CHANGELOG.md:1965
 msgid "`:maxdepth:` → `toctree_maxdepth`"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1851
+#: ../../../CHANGELOG.md:1966
 msgid "`:numbered:` → `toctree_numbered`"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1852
+#: ../../../CHANGELOG.md:1967
 msgid "`:caption:` → `toctree_caption`"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1854
+#: ../../../CHANGELOG.md:1969
 msgid "Configuration Options"
 msgstr "設定オプション"
 
-#: ../../../CHANGELOG.md:1855
+#: ../../../CHANGELOG.md:1970
 msgid "`typst_use_mitex`: Enable/disable mitex for LaTeX math (default: `True`)"
 msgstr "``typst_use_mitex``：LaTeX数式でmitexを使うかどうか（既定値：``True``）"
 
-#: ../../../CHANGELOG.md:1856
+#: ../../../CHANGELOG.md:1971
 msgid "`typst_template`: Custom template path"
 msgstr "``typst_template``：カスタムテンプレートのパス"
 
-#: ../../../CHANGELOG.md:1857
+#: ../../../CHANGELOG.md:1972
 msgid "`typst_elements`: Template parameters (paper size, fonts, etc.)"
 msgstr "``typst_elements``：テンプレートのパラメーター（用紙サイズ、フォントなど）"
 
-#: ../../../CHANGELOG.md:1858
+#: ../../../CHANGELOG.md:1973
 msgid "`typst_template_mapping`: Sphinx metadata to template parameter mapping"
 msgstr "``typst_template_mapping``：Sphinxのメタデータとテンプレートのパラメーターの対応付け"
 
-#: ../../../CHANGELOG.md:1859
+#: ../../../CHANGELOG.md:1974
 msgid "`typst_toctree_defaults`: Default toctree options"
 msgstr "``typst_toctree_defaults``：toctreeのオプションの既定値"
 
-#: ../../../CHANGELOG.md:1860
+#: ../../../CHANGELOG.md:1975
 msgid "`typst_package`: External Typst Universe package"
 msgstr "``typst_package``：外部のTypst Universeのパッケージ"
 
-#: ../../../CHANGELOG.md:1861
+#: ../../../CHANGELOG.md:1976
 msgid "`typst_package_imports`: Package imports"
 msgstr "``typst_package_imports``：パッケージのインポート"
 
-#: ../../../CHANGELOG.md:1862
+#: ../../../CHANGELOG.md:1977
 msgid "`typst_template_function`: Template function name"
 msgstr "``typst_template_function``：テンプレートの関数名"
 
-#: ../../../CHANGELOG.md:1863
+#: ../../../CHANGELOG.md:1978
 msgid "`typst_output_dir`: Output directory structure"
 msgstr "``typst_output_dir``：出力ディレクトリの構造"
 
-#: ../../../CHANGELOG.md:1864
+#: ../../../CHANGELOG.md:1979
 msgid "`typst_debug`: Debug mode"
 msgstr "``typst_debug``：デバッグモード"
 
-#: ../../../CHANGELOG.md:1866
+#: ../../../CHANGELOG.md:1981
 msgid "Documentation and Examples"
 msgstr "ドキュメントと例"
 
-#: ../../../CHANGELOG.md:1867
+#: ../../../CHANGELOG.md:1982
 msgid "Installation guide: `docs/installation.rst`"
 msgstr "インストールガイド：``docs/installation.rst``"
 
-#: ../../../CHANGELOG.md:1868
+#: ../../../CHANGELOG.md:1983
 msgid "Usage guide: `docs/usage.rst` (600+ lines)"
 msgstr "使い方ガイド：``docs/usage.rst`` （600行以上）"
 
-#: ../../../CHANGELOG.md:1869
+#: ../../../CHANGELOG.md:1984
 msgid ""
 "Configuration reference: `docs/configuration.rst` (400+ lines, 11 config "
 "values)"
 msgstr "設定リファレンス：``docs/configuration.rst`` （400行以上、設定値11個）"
 
-#: ../../../CHANGELOG.md:1870
+#: ../../../CHANGELOG.md:1985
 msgid "Basic example: `examples/basic/`"
 msgstr "基本的な例：``examples/basic/``"
 
-#: ../../../CHANGELOG.md:1871
+#: ../../../CHANGELOG.md:1986
 msgid "Advanced example: `examples/advanced/` (toctree, LaTeX math, code, tables)"
 msgstr "高度な例：``examples/advanced/`` （toctree、LaTeX数式、コード、表）"
 
-#: ../../../CHANGELOG.md:1873
+#: ../../../CHANGELOG.md:1988
 msgid "Testing and Quality Assurance"
 msgstr "テストと品質保証"
 
-#: ../../../CHANGELOG.md:1874
+#: ../../../CHANGELOG.md:1989
 #, python-format
 msgid "**286 tests** with **93% code coverage**:"
 msgstr "**286件のテスト**、**コードカバレッジ93%**:"
 
-#: ../../../CHANGELOG.md:1875
+#: ../../../CHANGELOG.md:1990
 msgid "Unit tests: builder, translator, template engine, PDF generation"
 msgstr "単体テスト：ビルダー、トランスレーター、テンプレートエンジン、PDF生成"
 
-#: ../../../CHANGELOG.md:1876
+#: ../../../CHANGELOG.md:1991
 msgid "Integration tests: basic, multi-document, advanced features"
 msgstr "統合テスト：基本、複数の文書、高度な機能"
 
-#: ../../../CHANGELOG.md:1877
+#: ../../../CHANGELOG.md:1992
 msgid "Documentation tests: installation, configuration, usage"
 msgstr "ドキュメントのテスト：インストール、設定、使い方"
 
-#: ../../../CHANGELOG.md:1878
+#: ../../../CHANGELOG.md:1993
 msgid "Example tests: basic and advanced examples"
 msgstr "例のテスト：基本的な例と高度な例"
 
-#: ../../../CHANGELOG.md:1879
+#: ../../../CHANGELOG.md:1994
 msgid "**Multi-version testing** via tox:"
 msgstr "toxによる **複数バージョンでのテスト**:"
 
-#: ../../../CHANGELOG.md:1880
+#: ../../../CHANGELOG.md:1995
 msgid "Python 3.9, 3.10, 3.11, 3.12"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1881
+#: ../../../CHANGELOG.md:1996
 msgid "tox environments: py39, py310, py311, py312, lint, type, cov"
 msgstr "toxの環境：py39、py310、py311、py312、lint、type、cov"
 
-#: ../../../CHANGELOG.md:1882
+#: ../../../CHANGELOG.md:1997
 msgid "**CI/CD pipeline** (GitHub Actions):"
 msgstr "**CI/CDパイプライン** （GitHub Actions）："
 
-#: ../../../CHANGELOG.md:1883
+#: ../../../CHANGELOG.md:1998
 msgid "Test matrix: 3 OSes × 4 Python versions"
 msgstr "テストマトリックス：3種類のOS × 4種類のPythonバージョン"
 
-#: ../../../CHANGELOG.md:1884
+#: ../../../CHANGELOG.md:1999
 msgid "Lint (black, ruff), type check (mypy)"
 msgstr "lint（black、ruff）、型チェック（mypy）"
 
-#: ../../../CHANGELOG.md:1885
+#: ../../../CHANGELOG.md:2000
 msgid "Code coverage reporting (Codecov)"
 msgstr "コードカバレッジの報告（Codecov）"
 
-#: ../../../CHANGELOG.md:1886
+#: ../../../CHANGELOG.md:2001
 msgid "Package build validation (twine check)"
 msgstr "パッケージのビルドの検証（twine check）"
 
-#: ../../../CHANGELOG.md:1887
+#: ../../../CHANGELOG.md:2002
 msgid "**Code quality tools**:"
 msgstr "**コード品質のツール**:"
 
-#: ../../../CHANGELOG.md:1888
+#: ../../../CHANGELOG.md:2003
 msgid "black (code formatting)"
 msgstr "black（コードの整形）"
 
-#: ../../../CHANGELOG.md:1889
+#: ../../../CHANGELOG.md:2004
 msgid "ruff (linting)"
 msgstr "ruff（コードの静的検査）"
 
-#: ../../../CHANGELOG.md:1890
+#: ../../../CHANGELOG.md:2005
 msgid "mypy (type checking)"
 msgstr "mypy（型チェック）"
 
-#: ../../../CHANGELOG.md:1894
+#: ../../../CHANGELOG.md:2009
 msgid ""
 "**Requirement 11** (Extensibility and Plugin Support): Custom node "
 "handler registry not yet implemented"
 msgstr "**要件11** （拡張性とプラグインへの対応）：独自ノードのハンドラーのレジストリは未実装"
 
-#: ../../../CHANGELOG.md:1895
+#: ../../../CHANGELOG.md:2010
 msgid "Planned for v0.2.0"
 msgstr "v0.2.0で対応予定"
 
-#: ../../../CHANGELOG.md:1896
+#: ../../../CHANGELOG.md:2011
 msgid "Workaround: Extend TypstTranslator directly"
 msgstr "回避策：TypstTranslatorを直接拡張する"
 
-#: ../../../CHANGELOG.md:1897
+#: ../../../CHANGELOG.md:2012
 msgid "**Bibliography**: BibTeX integration not yet supported"
 msgstr "**参考文献**: BibTeXとの統合は未対応"
 
-#: ../../../CHANGELOG.md:1898
+#: ../../../CHANGELOG.md:2013
 msgid "**Glossary**: Glossary generation not yet supported"
 msgstr "**用語集**: 用語集の生成は未対応"
 
-#: ../../../CHANGELOG.md:1899
+#: ../../../CHANGELOG.md:2014
 msgid "**Index**: Index generation not yet supported"
 msgstr "**索引**: 索引の生成は未対応"
 
-#: ../../../CHANGELOG.md:1901
+#: ../../../CHANGELOG.md:2016
 msgid "Technical Details"
 msgstr "技術的な詳細"
 
-#: ../../../CHANGELOG.md:1903
+#: ../../../CHANGELOG.md:2018
 msgid "Requirements Fulfilled"
 msgstr "満たした要件"
 
-#: ../../../CHANGELOG.md:1914
+#: ../../../CHANGELOG.md:2029
 msgid "⏳ Requirement 11: Extensibility (Planned for v0.2.0)"
 msgstr "⏳ 要件11：拡張性（v0.2.0で対応予定）"
 
-#: ../../../CHANGELOG.md:1918
+#: ../../../CHANGELOG.md:2033
 msgid "**Total: 12 out of 13 requirements fully implemented**"
 msgstr "**合計：13件の要件のうち12件の実装が完了**"
 
-#: ../../../CHANGELOG.md:1921
+#: ../../../CHANGELOG.md:2036
 msgid "Python: ≥3.9"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1922
+#: ../../../CHANGELOG.md:2037
 msgid "Sphinx: ≥5.0"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1923
+#: ../../../CHANGELOG.md:2038
 msgid "docutils: ≥0.18"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1924
+#: ../../../CHANGELOG.md:2039
 msgid "typst (typst-py): ≥0.11.1"
 msgstr ""
 
-#: ../../../CHANGELOG.md:1926
+#: ../../../CHANGELOG.md:2041
 msgid "Typst Packages Used"
 msgstr "使用しているTypstのパッケージ"
 
-#: ../../../CHANGELOG.md:1927
+#: ../../../CHANGELOG.md:2042
 msgid "`@preview/mitex:0.2.4`: LaTeX math rendering"
 msgstr "``@preview/mitex:0.2.4``：LaTeX数式の描画"
 
-#: ../../../CHANGELOG.md:1928
+#: ../../../CHANGELOG.md:2043
 msgid "`@preview/codly:1.3.0`: Code syntax highlighting"
 msgstr "``@preview/codly:1.3.0``：コードのシンタックスハイライト"
 
-#: ../../../CHANGELOG.md:1929
+#: ../../../CHANGELOG.md:2044
 msgid "`@preview/codly-languages:0.1.1`: Language definitions"
 msgstr "``@preview/codly-languages:0.1.1``：言語の定義"
 
-#: ../../../CHANGELOG.md:1930
+#: ../../../CHANGELOG.md:2045
 msgid "`@preview/gentle-clues:1.2.0`: Admonition styling"
 msgstr "``@preview/gentle-clues:1.2.0``：注意書きの装飾"
 
-#: ../../../CHANGELOG.md:1932
+#: ../../../CHANGELOG.md:2047
 msgid "Development Tools"
 msgstr "開発ツール"
 
-#: ../../../CHANGELOG.md:1933
+#: ../../../CHANGELOG.md:2048
 msgid "**uv**: Fast package management and dependency resolution"
 msgstr "**uv**: 高速なパッケージ管理と依存関係の解決"
 
-#: ../../../CHANGELOG.md:1934
+#: ../../../CHANGELOG.md:2049
 msgid "**pytest**: Testing framework (286 tests)"
 msgstr "**pytest**: テストフレームワーク（286件のテスト）"
 
-#: ../../../CHANGELOG.md:1935
+#: ../../../CHANGELOG.md:2050
 msgid "**tox**: Multi-version testing automation"
 msgstr "**tox**: 複数バージョンでのテストの自動化"
 
-#: ../../../CHANGELOG.md:1936
+#: ../../../CHANGELOG.md:2051
 msgid "**black**: Code formatting"
 msgstr "**black**: コードの整形"
 
-#: ../../../CHANGELOG.md:1937
+#: ../../../CHANGELOG.md:2052
 msgid "**ruff**: Linting"
 msgstr "**ruff**: コードの静的検査"
 
-#: ../../../CHANGELOG.md:1938
+#: ../../../CHANGELOG.md:2053
 msgid "**mypy**: Type checking"
 msgstr "**mypy**: 型チェック"
 
-#: ../../../CHANGELOG.md:1939
+#: ../../../CHANGELOG.md:2054
 msgid "**sphinx-testing**: Sphinx extension testing helpers"
 msgstr "**sphinx-testing**: Sphinx拡張のテストを補助するツール"
 
@@ -6294,4 +6556,7 @@ msgstr "開発の指針は :doc:`contributing` を参照"
 
 #~ msgid "Warned about at build time wherever typsphinx can detect their use"
 #~ msgstr "typsphinxが使用を検出できる場合は、必ずビルド時に警告します"
+
+#~ msgid "Index generation"
+#~ msgstr "索引の生成"
 
