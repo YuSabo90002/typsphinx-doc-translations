@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: typsphinx 0.4.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-31 14:06+0000\n"
+"POT-Creation-Date: 2027-01-01 14:43+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: ja\n"
@@ -535,58 +535,112 @@ msgid ""
 " this file."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:337
-msgid "Stub Columns of Tables"
+#: ../../source/user_guide/templates.rst:338
+msgid "Default Styles (``style.typ``)"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:339
+#: ../../source/user_guide/templates.rst:340
 msgid ""
-"The option ``:stub-columns:`` of a table marks the first columns as the "
-"headings of the rows. The text in these cells is bold. Each of them has "
-"the label ``<typsphinx-stub>``, so a template can change the look of the "
-"text with a ``show`` rule:"
+"Some elements have a default style, whichever template you use. typsphinx"
+" writes the styles to ``<outdir>/_typsphinx/style.typ``, and every "
+"wrapper applies them before your template. Each of these elements has a "
+"label:"
 msgstr ""
+
+#: ../../source/user_guide/templates.rst:347
+msgid "Label"
+msgstr ""
+
+#: ../../source/user_guide/templates.rst:348
+msgid "Element"
+msgstr ""
+
+#: ../../source/user_guide/templates.rst:349
+#, fuzzy
+msgid "Default style"
+msgstr "既定のテンプレート"
+
+#: ../../source/user_guide/templates.rst:350
+#, fuzzy
+msgid "``<typsphinx-external-link>``"
+msgstr "``typsphinx-init``"
+
+#: ../../source/user_guide/templates.rst:351
+msgid "Links to a URL"
+msgstr ""
+
+#: ../../source/user_guide/templates.rst:352
+msgid "Blue and underlined"
+msgstr ""
+
+#: ../../source/user_guide/templates.rst:353
+#, fuzzy
+msgid "``<typsphinx-stub>``"
+msgstr "``typsphinx-init``"
 
 #: ../../source/user_guide/templates.rst:354
-msgid ""
-"To change the weight, use a function as above: ``show <typsphinx-stub>: "
-"set text(weight: \"regular\")`` has no effect, because the rule of "
-"typsphinx is applied after it. Typst does not apply settings of the cell "
-"itself, such as ``set table.cell(fill: gray)``, in such a rule."
+msgid "Cells in the stub columns of tables (``:stub-columns:``)"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:359
-msgid ""
-"The label is a public contract like the names in ``deps.typ``. The cells "
-"of the header rows (``:header-rows:``) outside of the stub columns have "
-"no style of their own."
+#: ../../source/user_guide/templates.rst:355
+msgid "Bold"
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:363
+#: ../../source/user_guide/templates.rst:357
+msgid ""
+"The rules of your template are stronger. Put them inside the template "
+"function:"
+msgstr ""
+
+#: ../../source/user_guide/templates.rst:371
+msgid ""
+"A rule for all links, such as ``show link: set text(fill: purple)``, also"
+" replaces the blue of the external links, but keeps their underline. "
+"Typst does not apply settings of the cell itself, such as ``set "
+"table.cell(fill: gray)``, in a rule for ``<typsphinx-stub>``."
+msgstr ""
+
+#: ../../source/user_guide/templates.rst:375
+msgid ""
+"Links that you write in Typst yourself, in a template or in a ``.. raw:: "
+"typst`` directive, do not have the label and get no style. The cells of "
+"the header rows (``:header-rows:``) outside of the stub columns have no "
+"style of their own."
+msgstr ""
+
+#: ../../source/user_guide/templates.rst:379
+msgid ""
+"The path ``/_typsphinx/style.typ``, the function ``typsphinx-style`` in "
+"it and the two labels are a public contract like the names in "
+"``deps.typ``. ``typst_dependencies`` does not replace this file. If you "
+"compile a content file without its wrapper, apply the styles yourself:"
+msgstr ""
+
+#: ../../source/user_guide/templates.rst:389
 msgid "Basic Structure"
 msgstr "基本構造"
 
-#: ../../source/user_guide/templates.rst:365
+#: ../../source/user_guide/templates.rst:391
 msgid "Create a file ``_typst/custom.typ``:"
 msgstr "``_typst/custom.typ`` ファイルを作成します："
 
-#: ../../source/user_guide/templates.rst:404
+#: ../../source/user_guide/templates.rst:430
 msgid "Configuration"
 msgstr "設定"
 
-#: ../../source/user_guide/templates.rst:406
+#: ../../source/user_guide/templates.rst:432
 msgid "Reference your custom template in ``conf.py``:"
 msgstr "``conf.py`` でカスタムテンプレートを指定します："
 
-#: ../../source/user_guide/templates.rst:413
+#: ../../source/user_guide/templates.rst:439
 msgid "Template Parameters"
 msgstr "テンプレートのパラメーター"
 
-#: ../../source/user_guide/templates.rst:416
+#: ../../source/user_guide/templates.rst:442
 msgid "Standard Parameters"
 msgstr "標準のパラメーター"
 
-#: ../../source/user_guide/templates.rst:418
+#: ../../source/user_guide/templates.rst:444
 msgid ""
 "When ``typst_template_function[\"params\"]`` is **not** declared (see "
 "`Custom Parameters`_ below for what changes once it is), your template "
@@ -597,7 +651,7 @@ msgstr ""
 "場合、テンプレート関数は最大9個の名前付きパラメーターと、末尾の位置引数 ``body`` を受け取ります（宣言した場合の違いは、後述の "
 "`カスタムパラメーター`_ を参照）。各パラメーターが渡される条件は次のとおりです： # noqa"
 
-#: ../../source/user_guide/templates.rst:423
+#: ../../source/user_guide/templates.rst:449
 msgid ""
 "``title`` -- the document title (from ``typst_documents``, or Sphinx's "
 "``project``). Arrives unconditionally on every non-package route -- the "
@@ -609,7 +663,7 @@ msgstr ""
 "``typst_template``、既定のテンプレートの代わりに使われる ``<srcdir>/_typst/base.typ`` "
 "のいずれでも同じです。"
 
-#: ../../source/user_guide/templates.rst:426
+#: ../../source/user_guide/templates.rst:452
 msgid ""
 "``authors`` -- always a Typst **array**, never a bare string. A string "
 "source (Sphinx's ``author``, or the entry's own author element) is split "
@@ -621,21 +675,21 @@ msgstr ""
 "``author``、またはエントリ自体の著者の要素）は、カンマで分割されます。名前が1つなら要素が1つの配列になり、``\"Alice "
 "Smith, Bob Jones\"`` なら要素が2つの配列になります。``title`` と同じ経路で、無条件に渡されます。"
 
-#: ../../source/user_guide/templates.rst:430
+#: ../../source/user_guide/templates.rst:456
 msgid ""
 "``date`` -- the document date (Sphinx's ``release``). Arrives "
 "unconditionally, on the same routes as ``title``."
 msgstr "``date``：文書の日付（Sphinxの ``release``）。``title`` と同じ経路で、無条件に渡されます。"
 
-#: ../../source/user_guide/templates.rst:432
+#: ../../source/user_guide/templates.rst:458
 msgid "``papersize`` -- only when ``papersize`` is set in ``typst_elements``."
 msgstr "``papersize``：``typst_elements`` で ``papersize`` を設定した場合にのみ渡されます。"
 
-#: ../../source/user_guide/templates.rst:433
+#: ../../source/user_guide/templates.rst:459
 msgid "``fontsize`` -- only when ``fontsize`` is set in ``typst_elements``."
 msgstr "``fontsize``：``typst_elements`` で ``fontsize`` を設定した場合にのみ渡されます。"
 
-#: ../../source/user_guide/templates.rst:434
+#: ../../source/user_guide/templates.rst:460
 msgid ""
 "``lang`` -- on every non-package route, auto-derived from Sphinx's own "
 "``language`` setting; an explicit ``typst_elements[\"lang\"]`` value "
@@ -647,7 +701,7 @@ msgstr ""
 "を明示的に設定すると、導出された値よりも常に優先されます。導出の規則の詳細は :doc:`configuration` "
 "（「文書の言語」セクション）を参照してください。"
 
-#: ../../source/user_guide/templates.rst:438
+#: ../../source/user_guide/templates.rst:464
 msgid ""
 "``toctree_maxdepth``, ``toctree_numbered``, ``toctree_caption`` -- only "
 "when the master document's own toctree is present. A master with no "
@@ -658,7 +712,7 @@ msgid ""
 " of ``outline()``."
 msgstr ""
 
-#: ../../source/user_guide/templates.rst:445
+#: ../../source/user_guide/templates.rst:471
 msgid ""
 "A master document with **no toctree and no** ``typst_elements`` therefore"
 " receives only the unconditional subset: ``title``, ``authors``, "
@@ -678,7 +732,7 @@ msgstr ""
 " ``body`` "
 "を宣言し、渡されない可能性のあるパラメーターすべてに既定値を設けています。そのため、ビルドで条件付きのパラメーターのどれが渡されても動作します。カスタムテンプレートも、プロジェクトがビルドするすべての文書で動作させる必要があるなら、同じようにしてください。そうでなければ、必ず渡されるとわかっているものだけを宣言します。"
 
-#: ../../source/user_guide/templates.rst:456
+#: ../../source/user_guide/templates.rst:482
 msgid ""
 "Adding a template parameter is a **breaking change** for a correctly-"
 "written custom template. Typst rejects a named argument a function never "
@@ -690,7 +744,7 @@ msgstr ""
 "テンプレートのパラメーターの追加は、正しく書かれたカスタムテンプレートにとって **破壊的変更** "
 "です。Typstは、関数が宣言していない名前付き引数を受け付けません。そのため、typsphinxが10個目のパラメーターを渡すようになると、現在の9個だけを宣言している既存のカスタムテンプレートは、すべてコンパイルできなくなります。したがって、次にパラメーターを追加するときは、日常的な変更としてではなく、慎重に判断することになります。"
 
-#: ../../source/user_guide/templates.rst:462
+#: ../../source/user_guide/templates.rst:488
 msgid ""
 "On the ``typst_template_package`` route with no ``params`` declared, the "
 "picture is different again: ``title``/``authors``/``date`` are **not** "
@@ -703,19 +757,19 @@ msgstr ""
 "Universeの関数が何を受け付けるかは、その関数自身のシグネチャで決まるため、``title``/``authors``/``date`` は"
 " **補われません**。``lang`` も同じ理由で渡されません。前述の `設定によるテンプレート`_ を参照してください。 # noqa"
 
-#: ../../source/user_guide/templates.rst:468
+#: ../../source/user_guide/templates.rst:494
 msgid "Custom Parameters"
 msgstr "カスタムパラメーター"
 
-#: ../../source/user_guide/templates.rst:470
+#: ../../source/user_guide/templates.rst:496
 msgid "Add custom parameters using ``typst_template_function``:"
 msgstr "``typst_template_function`` を使って、カスタムパラメーターを追加します："
 
-#: ../../source/user_guide/templates.rst:483
+#: ../../source/user_guide/templates.rst:509
 msgid "Access in template:"
 msgstr "テンプレートでの利用："
 
-#: ../../source/user_guide/templates.rst:501
+#: ../../source/user_guide/templates.rst:527
 msgid ""
 "Once ``params`` is declared -- even naming a single key -- it is the "
 "**complete** parameter set: none of ``title``/``authors``/``date``, "
@@ -735,39 +789,39 @@ msgstr ""
 "パラメーターには値が渡されないため、テンプレート側の既定値（``\"\"``）のままになります。排他の規則の詳細は、:doc:`configuration`"
 " の優先順位に関する説明を参照してください。"
 
-#: ../../source/user_guide/templates.rst:510
+#: ../../source/user_guide/templates.rst:536
 msgid "Wrapping External Packages"
 msgstr "外部パッケージのラップ"
 
-#: ../../source/user_guide/templates.rst:512
+#: ../../source/user_guide/templates.rst:538
 msgid "You can wrap Typst Universe packages in custom templates:"
 msgstr "Typst Universeのパッケージを、カスタムテンプレートで包むことができます："
 
-#: ../../source/user_guide/templates.rst:546
+#: ../../source/user_guide/templates.rst:572
 msgid "This approach gives you:"
 msgstr "この方法では、次のことができます："
 
-#: ../../source/user_guide/templates.rst:548
+#: ../../source/user_guide/templates.rst:574
 msgid "Parameter transformation"
 msgstr "パラメーターの変換"
 
-#: ../../source/user_guide/templates.rst:549
+#: ../../source/user_guide/templates.rst:575
 msgid "Custom preprocessing"
 msgstr "独自の前処理"
 
-#: ../../source/user_guide/templates.rst:550
+#: ../../source/user_guide/templates.rst:576
 msgid "Multiple package integration"
 msgstr "複数のパッケージの統合"
 
-#: ../../source/user_guide/templates.rst:553
+#: ../../source/user_guide/templates.rst:579
 msgid "Examples"
 msgstr "例"
 
-#: ../../source/user_guide/templates.rst:556
+#: ../../source/user_guide/templates.rst:582
 msgid "Minimal Template"
 msgstr "最小限のテンプレート"
 
-#: ../../source/user_guide/templates.rst:558
+#: ../../source/user_guide/templates.rst:584
 msgid ""
 "This template declares only ``title``. Without ``params``, typsphinx "
 "would also pass ``authors``, ``date`` and ``lang``, and Typst would stop "
@@ -779,11 +833,11 @@ msgstr ""
 "も渡します。その場合、Typstは、テンプレートが宣言していない最初の引数で停止します。そのため、この例では、``title`` だけを書いた "
 "``params`` 辞書が必要です。"
 
-#: ../../source/user_guide/templates.rst:587
+#: ../../source/user_guide/templates.rst:613
 msgid "Academic Paper Template"
 msgstr "学術論文のテンプレート"
 
-#: ../../source/user_guide/templates.rst:589
+#: ../../source/user_guide/templates.rst:615
 msgid ""
 "This template declares ``title``, ``authors``, ``abstract`` and "
 "``keywords``. typsphinx does not know ``abstract`` and ``keywords``, and "
@@ -794,57 +848,57 @@ msgstr ""
 "を宣言しています。typsphinxは ``abstract`` と ``keywords`` を知りません。また、テンプレートは "
 "``date`` と ``lang`` を宣言していません。そのため、4つのパラメーターをすべて書いた ``params`` 辞書が必要です。"
 
-#: ../../source/user_guide/templates.rst:654
+#: ../../source/user_guide/templates.rst:680
 msgid "Best Practices"
 msgstr "ベストプラクティス"
 
-#: ../../source/user_guide/templates.rst:656
+#: ../../source/user_guide/templates.rst:682
 msgid ""
 "**Start simple**: Use the default template or configuration-based "
 "approach first"
 msgstr "**簡単なものから始める**: まず、既定のテンプレートか、設定による方法を使います"
 
-#: ../../source/user_guide/templates.rst:657
+#: ../../source/user_guide/templates.rst:683
 msgid "**Reuse packages**: Leverage Typst Universe packages when possible"
 msgstr "**パッケージを再利用する**: 可能であれば、Typst Universeのパッケージを活用します"
 
-#: ../../source/user_guide/templates.rst:658
+#: ../../source/user_guide/templates.rst:684
 msgid "**Test incrementally**: Build frequently to catch errors early"
 msgstr "**少しずつ試す**: こまめにビルドして、エラーを早めに見つけます"
 
-#: ../../source/user_guide/templates.rst:659
+#: ../../source/user_guide/templates.rst:685
 msgid "**Document parameters**: Comment your template parameters clearly"
 msgstr "**パラメーターを説明する**: テンプレートのパラメーターに、わかりやすいコメントを付けます"
 
-#: ../../source/user_guide/templates.rst:660
+#: ../../source/user_guide/templates.rst:686
 msgid "**Keep it maintainable**: Don't over-complicate templates"
 msgstr "**保守しやすくする**: テンプレートを複雑にしすぎないようにします"
 
-#: ../../source/user_guide/templates.rst:663
+#: ../../source/user_guide/templates.rst:689
 msgid "Debugging Templates"
 msgstr "テンプレートのデバッグ"
 
-#: ../../source/user_guide/templates.rst:665
+#: ../../source/user_guide/templates.rst:691
 msgid "If you encounter errors:"
 msgstr "エラーが発生した場合："
 
-#: ../../source/user_guide/templates.rst:667
+#: ../../source/user_guide/templates.rst:693
 msgid "**Check syntax**: Typst errors are reported in build output"
 msgstr "**構文を確認する**: Typstのエラーはビルドの出力に表示されます"
 
-#: ../../source/user_guide/templates.rst:668
+#: ../../source/user_guide/templates.rst:694
 msgid "**Test standalone**: Compile your template with test data"
 msgstr "**単独で試す**: テスト用のデータを使って、テンプレートをコンパイルします"
 
-#: ../../source/user_guide/templates.rst:669
+#: ../../source/user_guide/templates.rst:695
 msgid "**Use typst builder**: Generate ``.typ`` files to inspect output"
 msgstr "**typstビルダーを使う**: ``.typ`` ファイルを生成して、出力を確認します"
 
-#: ../../source/user_guide/templates.rst:670
+#: ../../source/user_guide/templates.rst:696
 msgid "**Simplify**: Remove customizations until it works"
 msgstr "**単純にする**: 動作するようになるまで、カスタマイズを取り除きます"
 
-#: ../../source/user_guide/templates.rst:681
+#: ../../source/user_guide/templates.rst:707
 msgid ""
 "The docname-named content file (``index.typ`` in this example) holds the "
 "body only and carries no template application at all, so a template "
@@ -855,27 +909,27 @@ msgstr ""
 "``index.typ``）には本文だけが含まれ、テンプレートは一切適用されません。したがって、テンプレートの問題は必ずラッパーに現れます。ラッパーとコンテンツファイルの取り決めの詳細は、:doc:`output_layout`"
 " を参照してください。"
 
-#: ../../source/user_guide/templates.rst:687
+#: ../../source/user_guide/templates.rst:713
 msgid "See Also"
 msgstr "関連項目"
 
-#: ../../source/user_guide/templates.rst:689
+#: ../../source/user_guide/templates.rst:715
 msgid ":doc:`output_layout` - The wrapper/content output contract"
 msgstr ":doc:`output_layout` - ラッパーとコンテンツファイルの出力に関する取り決め"
 
-#: ../../source/user_guide/templates.rst:690
+#: ../../source/user_guide/templates.rst:716
 msgid ":doc:`configuration` - Template configuration options"
 msgstr ":doc:`configuration` - テンプレートの設定オプション"
 
-#: ../../source/user_guide/templates.rst:691
+#: ../../source/user_guide/templates.rst:717
 msgid ":doc:`/examples/advanced` - Advanced template examples"
 msgstr ":doc:`/examples/advanced` - 高度なテンプレートの例"
 
-#: ../../source/user_guide/templates.rst:692
+#: ../../source/user_guide/templates.rst:718
 msgid "`Typst Documentation <https://typst.app/docs>`_ - Official Typst docs"
 msgstr "`Typstのドキュメント <https://typst.app/docs>`_ - Typstの公式ドキュメント"
 
-#: ../../source/user_guide/templates.rst:693
+#: ../../source/user_guide/templates.rst:719
 msgid "`Typst Universe <https://typst.app/universe>`_ - Template packages"
 msgstr "`Typst Universe <https://typst.app/universe>`_ - テンプレートパッケージ"
 
@@ -1033,4 +1087,38 @@ msgstr "`Typst Universe <https://typst.app/universe>`_ - テンプレートパ�
 #~ "present. A master with no toctree "
 #~ "receives none of these three."
 #~ msgstr "``toctree_maxdepth``、``toctree_numbered``、``toctree_caption``：マスター文書自体にtoctreeがある場合にのみ渡されます。toctreeのないマスター文書には、この3つはどれも渡されません。"
+
+#~ msgid "Stub Columns of Tables"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The option ``:stub-columns:`` of a "
+#~ "table marks the first columns as "
+#~ "the headings of the rows. The text"
+#~ " in these cells is bold. Each "
+#~ "of them has the label ``<typsphinx-"
+#~ "stub>``, so a template can change "
+#~ "the look of the text with a "
+#~ "``show`` rule:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "To change the weight, use a "
+#~ "function as above: ``show <typsphinx-"
+#~ "stub>: set text(weight: \"regular\")`` has "
+#~ "no effect, because the rule of "
+#~ "typsphinx is applied after it. Typst "
+#~ "does not apply settings of the "
+#~ "cell itself, such as ``set "
+#~ "table.cell(fill: gray)``, in such a "
+#~ "rule."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The label is a public contract "
+#~ "like the names in ``deps.typ``. The "
+#~ "cells of the header rows (``:header-"
+#~ "rows:``) outside of the stub columns "
+#~ "have no style of their own."
+#~ msgstr ""
 
