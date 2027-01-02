@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: typsphinx 0.9.8\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-31 14:06+0000\n"
+"POT-Creation-Date: 2027-01-02 13:17+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: ja\n"
@@ -125,10 +125,20 @@ msgstr ""
 "True`` を設定した場合だけです。numfigが既定値のままだと、番号付けが無効であるという警告をSphinxが出し、番号は付きません。"
 
 #: ../../source/user_guide/diagrams.rst:81
+msgid "Alignment"
+msgstr ""
+
+#: ../../source/user_guide/diagrams.rst:83
+msgid ""
+"``:align:`` with ``left``, ``center`` or ``right`` moves the diagram, "
+"together with its caption if it has one. See :doc:`images_and_tables`."
+msgstr ""
+
+#: ../../source/user_guide/diagrams.rst:87
 msgid "Size"
 msgstr "サイズ"
 
-#: ../../source/user_guide/diagrams.rst:83
+#: ../../source/user_guide/diagrams.rst:89
 msgid ""
 "A diagram that fits is drawn at its natural size and is never enlarged. A"
 " diagram that is wider than the space it is in (the text area, a list "
@@ -139,7 +149,7 @@ msgstr ""
 "収まる図は本来のサイズで描画され、拡大されることはありません。図が置かれた場所（本文領域、リスト項目、表のセルなど）より幅が広い場合や、ページより高い場合は、縦横比を保ったまま、収まるまで"
 " **縮小** されます。キャプションは図と同じページに置かれます。"
 
-#: ../../source/user_guide/diagrams.rst:88
+#: ../../source/user_guide/diagrams.rst:94
 msgid ""
 "The text in a diagram shrinks with it, so a very large diagram gets very "
 "small text, possibly too small to read. **No warning is given** when that"
@@ -152,7 +162,7 @@ msgstr ""
 " ので、大きな図は完成したPDFで確認してください。小さすぎる場合は、グラフを複数の図に分けるか、``rankdir`` "
 "で向きを変えます。長く連なるグラフは、``rankdir=TB`` では上から下へ、``rankdir=LR`` では左から右へ並びます。"
 
-#: ../../source/user_guide/diagrams.rst:94
+#: ../../source/user_guide/diagrams.rst:100
 msgid ""
 "An admonition, a captioned table or a figure with a legend normally stays"
 " on one page. If it contains a diagram and is too tall for that, it "
@@ -161,11 +171,11 @@ msgid ""
 "repeated on every page: a tall header makes the diagram smaller."
 msgstr "注意書き（admonition）、キャプション付きの表、凡例付きの図は、通常は1ページに収められます。その中に図表があり、1ページに収まらない高さになる場合は、図表が分割されないように次のページへ続きます。ヘッダー行のある表では、各ページで繰り返されるヘッダーの分の余白も確保されるため、ヘッダーが高いほど図表は小さくなります。"
 
-#: ../../source/user_guide/diagrams.rst:101
+#: ../../source/user_guide/diagrams.rst:107
 msgid "Layout Engine"
 msgstr "レイアウトエンジン"
 
-#: ../../source/user_guide/diagrams.rst:103
+#: ../../source/user_guide/diagrams.rst:109
 msgid ""
 "``:layout:`` selects the Graphviz layout engine, and reaches diagraph's "
 "``engine:`` parameter directly. Sphinx's older spelling "
@@ -178,7 +188,7 @@ msgstr ""
 "も、同じオプションの別名として使えます。テストスイートで一連の処理を通して確認しているエンジンは ``neato`` "
 "です。Graphvizが提供する他のエンジンも、同じ方法で利用できます。"
 
-#: ../../source/user_guide/diagrams.rst:108
+#: ../../source/user_guide/diagrams.rst:114
 msgid ""
 "Engine strings are passed through **unvalidated**. A misspelled engine "
 "name produces no Sphinx-side warning at all; it surfaces later as a Typst"
@@ -188,11 +198,11 @@ msgstr ""
 "エンジン名の文字列は、**検証されずに** "
 "そのまま渡されます。エンジン名のつづりを間違えても、Sphinx側では警告が一切出ず、文書をビルドするときにTypstのコンパイルエラーとして現れます。正しく見える図でPDFのビルドが失敗する場合は、つづりを確認してください。"
 
-#: ../../source/user_guide/diagrams.rst:114
+#: ../../source/user_guide/diagrams.rst:120
 msgid "Alternative Text"
 msgstr "代替テキスト"
 
-#: ../../source/user_guide/diagrams.rst:116
+#: ../../source/user_guide/diagrams.rst:122
 msgid ""
 "``:alt:`` reaches diagraph's ``alt:`` parameter, so the alternative text "
 "you write for the HTML side is carried into the Typst output too."
@@ -200,82 +210,68 @@ msgstr ""
 "``:alt:`` はdiagraphの ``alt:`` "
 "パラメーターに渡されます。そのため、HTML向けに書いた代替テキストは、Typstの出力にも引き継がれます。"
 
-#: ../../source/user_guide/diagrams.rst:120
+#: ../../source/user_guide/diagrams.rst:126
 #, fuzzy
 msgid "Inheritance Diagrams"
 msgstr "``.. inheritance-diagram::``"
 
-#: ../../source/user_guide/diagrams.rst:122
+#: ../../source/user_guide/diagrams.rst:128
 msgid ""
 "The ``.. inheritance-diagram::`` directive of "
 "``sphinx.ext.inheritance_diagram`` is drawn in the same way, without a "
 "Graphviz installation:"
 msgstr ""
 
-#: ../../source/user_guide/diagrams.rst:129
+#: ../../source/user_guide/diagrams.rst:135
 msgid ""
 "A class name links to the description of the class if that is in the same"
 " PDF, or to the documentation of another project that "
 "``sphinx.ext.intersphinx`` finds."
 msgstr ""
 
-#: ../../source/user_guide/diagrams.rst:131
+#: ../../source/user_guide/diagrams.rst:137
 msgid ""
 "The settings ``inheritance_graph_attrs``, ``inheritance_node_attrs`` and "
 "``inheritance_edge_attrs`` apply. The ``size`` attribute has no effect: "
 "the diagram is scaled down only as described in `Size`_."
 msgstr ""
 
-#: ../../source/user_guide/diagrams.rst:134
+#: ../../source/user_guide/diagrams.rst:140
 msgid ""
 "The labels have the font of the document unless "
 "``inheritance_node_attrs`` sets a ``fontname``."
 msgstr ""
 
-#: ../../source/user_guide/diagrams.rst:136
+#: ../../source/user_guide/diagrams.rst:142
 msgid ""
 "The alternative text is \"Inheritance diagram of\" and the names in the "
 "directive, as in the HTML output."
 msgstr ""
 
-#: ../../source/user_guide/diagrams.rst:140
+#: ../../source/user_guide/diagrams.rst:146
 msgid "What Is Not Supported"
 msgstr "サポートされないもの"
 
-#: ../../source/user_guide/diagrams.rst:142
+#: ../../source/user_guide/diagrams.rst:148
 msgid "Each of the exclusions below is deliberate, not an oversight."
 msgstr "以下の対象外の項目は、いずれも見落としではなく、意図的なものです。"
 
-#: ../../source/user_guide/diagrams.rst:145
-msgid "``:align:`` Is Discarded"
-msgstr "``:align:`` は無視される"
-
-#: ../../source/user_guide/diagrams.rst:147
-msgid ""
-"``:align:`` is discarded silently, with no warning. This matches the "
-"project-wide state of alignment in typsphinx: alignment options are not "
-"carried into Typst output for any node type, and diagrams are not treated"
-" as a special case."
-msgstr ""
-"``:align:`` "
-"は警告なしに無視されます。これは、typsphinx全体での配置の扱いと同じです。配置のオプションは、どの種類のノードでもTypstの出力に引き継がれず、図も特別扱いされません。"
-
-#: ../../source/user_guide/diagrams.rst:152
+#: ../../source/user_guide/diagrams.rst:151
 msgid "Images in a Diagram"
 msgstr ""
 
-#: ../../source/user_guide/diagrams.rst:154
+#: ../../source/user_guide/diagrams.rst:153
 msgid ""
 "An image that the DOT code names, as in ``image=\"logo.png\"``, is left "
 "out without a warning, both in inline code and in an external file: the "
 "diagram is drawn without it."
 msgstr ""
 
-#: ../../source/user_guide/diagrams.rst:158
+#: ../../source/user_guide/diagrams.rst:157
 msgid "Malformed DOT Fails the Build"
 msgstr "不正なDOTによるビルドの失敗"
 
-#: ../../source/user_guide/diagrams.rst:160
+#: ../../source/user_guide/diagrams.rst:159
 msgid ""
 "If the DOT source is syntactically broken, typsphinx's own translation "
 "stays clean -- it writes the diagram out with no warning -- but the "
@@ -285,7 +281,7 @@ msgstr ""
 "DOTのソースに構文エラーがあっても、typsphinx自体の変換は問題なく終わり、警告なしで図が書き出されます。しかし、その後のTypstのコンパイルは"
 " **失敗し**、次のようにGraphviz自身の診断メッセージが表示されます："
 
-#: ../../source/user_guide/diagrams.rst:167
+#: ../../source/user_guide/diagrams.rst:166
 #, fuzzy
 msgid ""
 "So a syntactically broken diagram currently fails the whole PDF build "
@@ -299,11 +295,11 @@ msgstr ""
 "つまり現在は、図に構文エラーがあると、ページ内のエラー表示に置き換わるのではなく、PDFのビルド全体が失敗します。この場合をどう扱うべきかは、まだ決まっていません。動作が変わるまでは、``Diagraph"
 " error`` を含むTypstのコンパイルの失敗は、診断メッセージが示す行にある、自分のソースのDOT構文エラーと考えてください。"
 
-#: ../../source/user_guide/diagrams.rst:175
+#: ../../source/user_guide/diagrams.rst:174
 msgid "HTML Output"
 msgstr "HTML出力"
 
-#: ../../source/user_guide/diagrams.rst:177
+#: ../../source/user_guide/diagrams.rst:176
 msgid ""
 "HTML output remains ``sphinx.ext.graphviz``'s responsibility, and the "
 "HTML side **does** require a real ``dot`` binary on the build machine. "
@@ -314,11 +310,11 @@ msgstr ""
 "バイナリが **必要です**。また、ディレクティブが認識されるためには、``extensions`` リストに "
 "``sphinx.ext.graphviz`` が含まれている必要があります："
 
-#: ../../source/user_guide/diagrams.rst:189
+#: ../../source/user_guide/diagrams.rst:188
 msgid "On a machine without Graphviz installed, the HTML build logs::"
 msgstr "Graphvizがインストールされていないマシンでは、HTMLのビルドで次のログが出力されます："
 
-#: ../../source/user_guide/diagrams.rst:193
+#: ../../source/user_guide/diagrams.rst:192
 msgid ""
 "and the diagram is missing from the HTML pages, while the Typst and PDF "
 "build of the very same sources is unaffected and renders the diagram "
@@ -355,4 +351,19 @@ msgstr "このとき、HTMLのページには図が表示されません。一�
 #~ msgstr ""
 #~ "``.. inheritance-diagram::`` は、diagraphでは "
 #~ "**処理されません**。図の描画機能が追加される前とまったく同じように、専用の警告が1件出て、枠付きのプレースホルダーになります。"
+
+#~ msgid "``:align:`` Is Discarded"
+#~ msgstr "``:align:`` は無視される"
+
+#~ msgid ""
+#~ "``:align:`` is discarded silently, with "
+#~ "no warning. This matches the project-"
+#~ "wide state of alignment in typsphinx:"
+#~ " alignment options are not carried "
+#~ "into Typst output for any node "
+#~ "type, and diagrams are not treated "
+#~ "as a special case."
+#~ msgstr ""
+#~ "``:align:`` "
+#~ "は警告なしに無視されます。これは、typsphinx全体での配置の扱いと同じです。配置のオプションは、どの種類のノードでもTypstの出力に引き継がれず、図も特別扱いされません。"
 
